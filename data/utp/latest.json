@@ -1,15 +1,15 @@
 {
-  "date": "2026-10-30",
-  "checked_at": "2026-10-30T16:02:34.217Z",
-  "previous_date": "2026-10-29",
-  "total_seconds": 323,
+  "date": "2026-11-01",
+  "checked_at": "2026-11-01T04:40:04.751Z",
+  "previous_date": "2026-10-30",
+  "total_seconds": 154,
   "parallel": 3,
   "summary": {
-    "Не изменилось": 0,
+    "Не изменилось": 2,
     "Изменилось": 0,
     "Требует проверки": 4,
     "Ошибка доступа": 0,
-    "Первая проверка": 2,
+    "Первая проверка": 0,
     "Нет сценария": 4
   },
   "sites": [
@@ -49,7 +49,7 @@
       "comment": "Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 98,
+      "seconds": 24,
       "pages_opened": 6,
       "change": "Требует проверки",
       "changes": []
@@ -122,7 +122,7 @@
       "comment": "Не нашлась цена: НОВЫЙ AION V, S7, НОВЫЙ GAC HYPTEC HT, Empow; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 173,
+      "seconds": 111,
       "pages_opened": 11,
       "change": "Требует проверки",
       "changes": []
@@ -136,7 +136,7 @@
       "models": [
         {
           "model": "Флагманский кроссовер VOLGA K50",
-          "price": 4349000,
+          "price": 3999000,
           "max_benefit": "-",
           "source_url": "https://volga-avtomarket.ru/models/volga-k50"
         },
@@ -159,7 +159,7 @@
       "comment": "Не нашлась цена: Универсальный среднеразмерный кроссовер VOLGA K40, Комфортный и технологичный седан бизнес-класса VOLGA С50; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 46,
+      "seconds": 52,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -179,7 +179,7 @@
         },
         {
           "model": "X50+",
-          "price": 2219990,
+          "price": 2169990,
           "max_benefit": "-",
           "source_url": "https://belgee-aem.ru/"
         },
@@ -200,7 +200,7 @@
       "comment": "Обход моделей: На https://belgee-aem.ru/ не нашлось ссылок на модели; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 32,
+      "seconds": 17,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -255,12 +255,11 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 133,
+      "seconds": 55,
       "pages_opened": 8,
-      "change": "Первая проверка",
-      "changes": [
-        "Записано моделей: 6"
-      ]
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
     },
     {
       "id": 10,
@@ -324,12 +323,11 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 155,
+      "seconds": 57,
       "pages_opened": 10,
-      "change": "Первая проверка",
-      "changes": [
-        "Записано моделей: 8"
-      ]
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
     },
     {
       "id": 1,
@@ -356,7 +354,7 @@
       "screens": [],
       "comment": "Для движка «Tilda» ещё нет шаблона, запасной не нашёл модели",
       "status": "no_scenario",
-      "seconds": 41,
+      "seconds": 26,
       "pages_opened": 2,
       "change": "Нет сценария",
       "changes": []
@@ -371,7 +369,7 @@
       "screens": [],
       "comment": "Для движка «Nuxt» ещё нет шаблона, запасной не нашёл модели",
       "status": "no_scenario",
-      "seconds": 35,
+      "seconds": 24,
       "pages_opened": 2,
       "change": "Нет сценария",
       "changes": []
@@ -386,7 +384,7 @@
       "screens": [],
       "comment": "Для движка «Платформа rqch.ru» ещё нет шаблона, запасной не нашёл модели",
       "status": "no_scenario",
-      "seconds": 35,
+      "seconds": 24,
       "pages_opened": 2,
       "change": "Нет сценария",
       "changes": []
