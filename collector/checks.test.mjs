@@ -197,3 +197,24 @@ test('шаблоны движков читаются и у каждого ест
   assert.ok(files.length >= 4);
   for (const f of files) assert.ok(load(fs.readFileSync(path.join(dir, f), 'utf8')).engine, f);
 });
+
+test('ИИ: принимаем только числа, которые есть на странице', async () => {
+  const { parseAiAnswer, askAi, trimPageText } = await import('./ai.mjs');
+  const page = 'TIGGO 9 от 3 635 000 ₽\nВыгода до 500 000 ₽\nARRIZO 8 от 2 499 000 ₽';
+  const answer = '```json\n[{"model":"TIGGO 9","price":3635000,"max_benefit":500000},'
+    + '{"model":"ARRIZO 8","price":2499000,"max_benefit":900000},{"model":"Выдумка","price":4100000,"max_benefit":null},'
+    + '{"model":"Платёж","price":25000,"max_benefit":null}]\n```';
+  assert.deepEqual(parseAiAnswer(answer, page), [
+    { model: 'TIGGO 9', price: 3635000, max_benefit: 500000 },
+    { model: 'ARRIZO 8', price: 2499000, max_benefit: '-' },
+  ]);
+  assert.deepEqual(parseAiAnswer('нет моделей', page), []);
+  const fake = async (url, init) => {
+    assert.match(url, /chat\/completions$/);
+    assert.equal(JSON.parse(init.body).model, 'm1');
+    return { ok: true, json: async () => ({ choices: [{ message: { content: answer } }] }) };
+  };
+  const got = await askAi({ brand: 'Chery', site: 'a.ru', pageText: page }, { env: { AI_API_KEY: 'k', AI_MODEL: 'm1' }, fetchImpl: fake });
+  assert.equal(got.length, 2);
+  assert.ok(trimPageText('Меню\nTIGGO 9 от 3 635 000 ₽').includes('3 635 000'));
+});

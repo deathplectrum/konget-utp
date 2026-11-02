@@ -40,6 +40,10 @@ jobs:
           # Список сайтов — из листа «Сайты» Google-таблицы.
           GOOGLE_SERVICE_ACCOUNT: ${{ secrets.GOOGLE_SERVICE_ACCOUNT }}
           SHEET_ID: ${{ secrets.SHEET_ID }}
+          # ИИ для лендингов без шаблона (необязательно). Без ключа остаётся общая цена по сайту.
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
         run: |
           if [ -n "$SITE" ]; then
             exec node collector/collect.mjs --site "$SITE"
