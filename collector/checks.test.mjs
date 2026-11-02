@@ -11,14 +11,22 @@ import { host } from './common.mjs';
 const LIVE = 'Официальный дилер. Модели, цены, тест-драйв, кредит, трейд-ин, сервис и запчасти. '.repeat(3);
 
 test('сайт работает, медленный, сломан или заглушка', () => {
-  assert.equal(healthVerdict({ status: 200, seconds: 2, text: LIVE }).health, HEALTH.ok);
-  assert.equal(healthVerdict({ status: 200, seconds: 14, text: LIVE }).health, HEALTH.slow);
-  assert.equal(healthVerdict({ status: 503, seconds: 1, text: LIVE }).health, HEALTH.down);
+  assert.equal(healthVerdict({ status: 200, seconds: 2, text: LIVE, title: 'Дилер' }).health, HEALTH.ok);
+  assert.equal(healthVerdict({ status: 200, seconds: 14, text: LIVE, title: 'Дилер' }).health, HEALTH.slow);
+  assert.equal(healthVerdict({ status: 503, seconds: 1, text: LIVE, title: 'Дилер' }).health, HEALTH.down);
   assert.equal(healthVerdict({ error: 'net::ERR_NAME_NOT_RESOLVED' }).health, HEALTH.down);
-  assert.equal(healthVerdict({ status: 200, seconds: 1, text: '' }).health, HEALTH.stub);
-  assert.equal(healthVerdict({ status: 200, seconds: 1, text: `Web Page Blocked! The page cannot be displayed. ${LIVE}` }).health, HEALTH.down);
-  assert.equal(healthVerdict({ status: 200, seconds: 1, text: `Сайт находится в разработке. ${LIVE}` }).health, HEALTH.stub);
+  assert.equal(healthVerdict({ error: 'page.goto: Timeout 30000ms exceeded.' }).health, HEALTH.manual);
+  assert.equal(healthVerdict({ status: 200, seconds: 1, text: '', title: 'Дилер' }).health, HEALTH.stub);
+  assert.equal(healthVerdict({ status: 200, seconds: 1, title: 'Дилер', text: `Web Page Blocked! The page cannot be displayed. ${LIVE}` }).health, HEALTH.manual);
+  assert.equal(healthVerdict({ status: 200, seconds: 1, title: 'Дилер', text: `Сайт находится в разработке. ${LIVE}` }).health, HEALTH.stub);
   assert.equal(healthVerdict({ status: 200, seconds: 1, title: 'Домен example.ru продаётся', text: LIVE }).health, HEALTH.stub);
+});
+
+test('переадресация на другой сайт и страница без заголовка просят проверить вручную', () => {
+  const ok = { status: 200, seconds: 1, text: LIVE, title: 'Дилер' };
+  assert.equal(healthVerdict({ ...ok, site: 'a.agat-group.com', finalUrl: 'https://xn--80aai5d.xn--p1ai/' }).health, HEALTH.manual);
+  assert.equal(healthVerdict({ ...ok, site: 'lada42.ru', finalUrl: 'https://www.lada42.ru/' }).health, HEALTH.ok);
+  assert.equal(healthVerdict({ ...ok, title: '' }).health, HEALTH.manual);
 });
 
 test('токен Конгет в разных записях', () => {

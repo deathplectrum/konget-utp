@@ -57,4 +57,4 @@ export const JOB = Object.fromEntries(JOBS.map((j) => [j.key, j]));
 
 // Статусы, которые требуют внимания (названия совпадают с теми, что пишут проверки).
 export const KONGET_PROBLEMS = ['Скрипта нет', 'Токен не тот', 'Скрипт без токена', 'Проверить вручную'];
-export const HEALTH_PROBLEMS = ['Не работает', 'Заглушка'];
+export const HEALTH_PROBLEMS = ['Не работает', 'Проверить вручную', 'Заглушка'];

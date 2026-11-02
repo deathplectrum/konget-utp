@@ -12,6 +12,8 @@ const yes = (v) => (v ? 'Да' : 'Нет');
 const col = (title) => ({ title });
 
 // Что выгружаем: имя листа → { columns, rows }.
+const workState = (h) => ([HEALTH.ok, HEALTH.slow].includes(h) ? 'Работает' : h === HEALTH.manual ? HEALTH.manual : 'Не работает');
+
 export function buildSheets({ health, konget, utp }) {
   const byId = (report) => new Map((report?.sites || []).map((s) => [String(s.id), s]));
   const h = byId(health);
@@ -54,7 +56,7 @@ export function buildSheets({ health, konget, utp }) {
         col('Было'), col('Движок'),
       ],
       rows: sites(health).map((s) => [
-        s.id, s.site, s.health, s.code ?? '', [HEALTH.ok, HEALTH.slow].includes(s.health) ? 'Работает' : 'Не работает',
+        s.id, s.site, s.health, s.code ?? '', workState(s.health),
         s.load_seconds ?? '', s.reason || '', (s.was || '').replace('Было: ', ''), s.engine || '',
       ]),
     },
@@ -91,6 +93,7 @@ export function sheetValues({ columns, rows }) {
 export const FALLBACK = {
   [KONGET.wrong]: KONGET.manual,
   [KONGET.noToken]: KONGET.manual,
+  [HEALTH.manual]: 'Не работает',
 };
 
 const norm = (v) => String(v ?? '').trim().toLowerCase();
