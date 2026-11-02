@@ -1,8 +1,8 @@
 {
   "date": "2026-11-02",
-  "checked_at": "2026-11-02T14:41:51.119Z",
+  "checked_at": "2026-11-02T16:42:12.527Z",
   "previous_date": "2026-11-01",
-  "total_seconds": 3992,
+  "total_seconds": 1933,
   "parallel": 3,
   "summary": {
     "Не изменилось": 2,
@@ -25,7 +25,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 12,
@@ -39,7 +40,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 29,
@@ -53,7 +55,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 30,
@@ -67,7 +70,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 36,
@@ -81,7 +85,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 43,
@@ -95,7 +100,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 64,
@@ -109,7 +115,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 66,
@@ -123,7 +130,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 68,
@@ -137,7 +145,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 70,
@@ -151,7 +160,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 72,
@@ -165,7 +175,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 74,
@@ -179,7 +190,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 76,
@@ -193,7 +205,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 78,
@@ -207,7 +220,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 80,
@@ -221,7 +235,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 82,
@@ -235,7 +250,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 84,
@@ -249,7 +265,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 86,
@@ -263,7 +280,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 88,
@@ -277,7 +295,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 97,
@@ -291,7 +310,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 98,
@@ -305,7 +325,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 99,
@@ -319,7 +340,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 100,
@@ -333,7 +355,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 110,
@@ -347,7 +370,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 132,
@@ -361,7 +385,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 133,
@@ -375,7 +400,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 135,
@@ -389,7 +415,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 143,
@@ -403,7 +430,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 144,
@@ -417,7 +445,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 153,
@@ -446,7 +475,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 157,
@@ -460,7 +490,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 158,
@@ -474,7 +505,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 164,
@@ -488,7 +520,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 165,
@@ -502,7 +535,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 171,
@@ -516,7 +550,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 172,
@@ -530,7 +565,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 173,
@@ -544,7 +580,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 177,
@@ -558,7 +595,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 178,
@@ -572,7 +610,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 180,
@@ -586,7 +625,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 182,
@@ -600,7 +640,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 185,
@@ -614,7 +655,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 201,
@@ -628,7 +670,8 @@
       "change": "Ошибка доступа",
       "changes": [],
       "seconds": 0,
-      "pages_opened": 0
+      "pages_opened": 0,
+      "screens": []
     },
     {
       "id": 4,
@@ -679,18 +722,36 @@
       "brand": "Li Auto",
       "models": [
         {
-          "model": "Весь сайт",
-          "price": "-",
+          "model": "Ли Л6 / Li L6",
+          "price": 6490000,
+          "max_benefit": "-",
+          "source_url": "https://lixiang-avangard.ru"
+        },
+        {
+          "model": "Ли Л7 / Li L7",
+          "price": 8990000,
+          "max_benefit": "-",
+          "source_url": "https://lixiang-avangard.ru"
+        },
+        {
+          "model": "Ли Л9 / Li L9",
+          "price": 10200000,
+          "max_benefit": "-",
+          "source_url": "https://lixiang-avangard.ru"
+        },
+        {
+          "model": "Ли Л6 Макс / Li L6 Max",
+          "price": 7200000,
           "max_benefit": "-",
           "source_url": "https://lixiang-avangard.ru"
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://lixiang-avangard.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Обход моделей: На https://lixiang-avangard.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 158,
-      "pages_opened": 4,
+      "seconds": 162,
+      "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
     },
@@ -823,10 +884,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://jacsm.rqch.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Платформа rqch.ru), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://jacsm.rqch.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Платформа rqch.ru), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 146,
+      "seconds": 155,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -839,18 +900,54 @@
       "brand": "Хончи",
       "models": [
         {
-          "model": "Весь сайт",
-          "price": "-",
+          "model": "H5",
+          "price": 3490000,
+          "max_benefit": "-",
+          "source_url": "https://hongqi-avangard.ru"
+        },
+        {
+          "model": "HS3",
+          "price": 2490000,
+          "max_benefit": "-",
+          "source_url": "https://hongqi-avangard.ru"
+        },
+        {
+          "model": "НОВЫЙ HS5",
+          "price": 3390000,
+          "max_benefit": "-",
+          "source_url": "https://hongqi-avangard.ru"
+        },
+        {
+          "model": "H6",
+          "price": 3790000,
+          "max_benefit": "-",
+          "source_url": "https://hongqi-avangard.ru"
+        },
+        {
+          "model": "H9",
+          "price": 4300000,
+          "max_benefit": "-",
+          "source_url": "https://hongqi-avangard.ru"
+        },
+        {
+          "model": "НОВЫЙ HS7",
+          "price": 4770000,
+          "max_benefit": "-",
+          "source_url": "https://hongqi-avangard.ru"
+        },
+        {
+          "model": "HQ9",
+          "price": 5835000,
           "max_benefit": "-",
           "source_url": "https://hongqi-avangard.ru"
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://hongqi-avangard.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Обход моделей: На https://hongqi-avangard.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 148,
-      "pages_opened": 4,
+      "seconds": 164,
+      "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
     },
@@ -862,18 +959,36 @@
       "brand": "Belgee",
       "models": [
         {
-          "model": "Весь сайт",
-          "price": "-",
-          "max_benefit": "-",
+          "model": "X50+",
+          "price": 2219990,
+          "max_benefit": 596000,
+          "source_url": "https://belgee-lahta.ru"
+        },
+        {
+          "model": "S50",
+          "price": 1699990,
+          "max_benefit": 596000,
+          "source_url": "https://belgee-lahta.ru"
+        },
+        {
+          "model": "X70",
+          "price": 2499990,
+          "max_benefit": 596000,
+          "source_url": "https://belgee-lahta.ru"
+        },
+        {
+          "model": "X50",
+          "price": 2079990,
+          "max_benefit": 596000,
           "source_url": "https://belgee-lahta.ru"
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://belgee-lahta.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Обход моделей: На https://belgee-lahta.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 160,
-      "pages_opened": 4,
+      "seconds": 204,
+      "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
     },
@@ -926,18 +1041,36 @@
       "brand": "TANK",
       "models": [
         {
-          "model": "Весь сайт",
-          "price": "-",
-          "max_benefit": "-",
+          "model": "TANK 300",
+          "price": 3749000,
+          "max_benefit": 450000,
+          "source_url": "https://avangard-spb-tank.ru"
+        },
+        {
+          "model": "TANK 400",
+          "price": 5049000,
+          "max_benefit": 350000,
+          "source_url": "https://avangard-spb-tank.ru"
+        },
+        {
+          "model": "TANK 500",
+          "price": 5999000,
+          "max_benefit": 800000,
+          "source_url": "https://avangard-spb-tank.ru"
+        },
+        {
+          "model": "TANK 700",
+          "price": 7999000,
+          "max_benefit": 900000,
           "source_url": "https://avangard-spb-tank.ru"
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://avangard-spb-tank.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Обход моделей: На https://avangard-spb-tank.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 145,
-      "pages_opened": 4,
+      "seconds": 189,
+      "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
     },
@@ -949,18 +1082,30 @@
       "brand": "Deepal",
       "models": [
         {
-          "model": "Весь сайт",
-          "price": "-",
-          "max_benefit": "-",
+          "model": "DEEPAL S09",
+          "price": 6589900,
+          "max_benefit": 80000,
+          "source_url": "https://deepal-avtoban.ru"
+        },
+        {
+          "model": "DEEPAL S07",
+          "price": 5289900,
+          "max_benefit": 80000,
+          "source_url": "https://deepal-avtoban.ru"
+        },
+        {
+          "model": "DEEPAL G318",
+          "price": 5660000,
+          "max_benefit": 80000,
           "source_url": "https://deepal-avtoban.ru"
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://deepal-avtoban.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Обход моделей: На https://deepal-avtoban.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 148,
-      "pages_opened": 4,
+      "seconds": 164,
+      "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1243,18 +1388,42 @@
       "brand": "УАЗ",
       "models": [
         {
-          "model": "Весь сайт",
-          "price": "-",
+          "model": "Буханка Фургон 5 мест",
+          "price": 1545000,
+          "max_benefit": 200000,
+          "source_url": "https://uaz-avtomarket.ru"
+        },
+        {
+          "model": "Буханка Комби 7 мест",
+          "price": 1770000,
           "max_benefit": "-",
+          "source_url": "https://uaz-avtomarket.ru"
+        },
+        {
+          "model": "Буханка Двухрядная кабина",
+          "price": 1595000,
+          "max_benefit": "-",
+          "source_url": "https://uaz-avtomarket.ru"
+        },
+        {
+          "model": "Хантер Классик",
+          "price": 2060000,
+          "max_benefit": "-",
+          "source_url": "https://uaz-avtomarket.ru"
+        },
+        {
+          "model": "Патриот Классик Икар",
+          "price": 1820000,
+          "max_benefit": 250000,
           "source_url": "https://uaz-avtomarket.ru"
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://uaz-avtomarket.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Обход моделей: На https://uaz-avtomarket.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 189,
-      "pages_opened": 4,
+      "seconds": 201,
+      "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1345,10 +1514,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://uaz-agas.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://uaz-agas.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 159,
+      "seconds": 248,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -1361,18 +1530,36 @@
       "brand": "HAVAL PRO",
       "models": [
         {
-          "model": "Весь сайт",
-          "price": "-",
+          "model": "HAVAL H3",
+          "price": 2499000,
+          "max_benefit": 200000,
+          "source_url": "https://kmv-havalpro.ru"
+        },
+        {
+          "model": "HAVAL H5",
+          "price": 4049000,
+          "max_benefit": "-",
+          "source_url": "https://kmv-havalpro.ru"
+        },
+        {
+          "model": "HAVAL H7",
+          "price": 3799000,
+          "max_benefit": "-",
+          "source_url": "https://kmv-havalpro.ru"
+        },
+        {
+          "model": "HAVAL H9",
+          "price": 4799000,
           "max_benefit": "-",
           "source_url": "https://kmv-havalpro.ru"
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://kmv-havalpro.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Обход моделей: На https://kmv-havalpro.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 142,
-      "pages_opened": 4,
+      "seconds": 200,
+      "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1391,10 +1578,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://promo.aem-tank.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://promo.aem-tank.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 149,
+      "seconds": 161,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -1552,18 +1739,36 @@
       "brand": "Bestune",
       "models": [
         {
-          "model": "Весь сайт",
-          "price": "-",
-          "max_benefit": "-",
+          "model": "T77",
+          "price": 1798000,
+          "max_benefit": 850000,
+          "source_url": "https://bestune-betaonego.ru"
+        },
+        {
+          "model": "T55",
+          "price": 1451000,
+          "max_benefit": 1000000,
+          "source_url": "https://bestune-betaonego.ru"
+        },
+        {
+          "model": "T90",
+          "price": 2029990,
+          "max_benefit": 1200000,
+          "source_url": "https://bestune-betaonego.ru"
+        },
+        {
+          "model": "B70",
+          "price": 1624000,
+          "max_benefit": 850000,
           "source_url": "https://bestune-betaonego.ru"
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://bestune-betaonego.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Обход моделей: На https://bestune-betaonego.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 154,
-      "pages_opened": 4,
+      "seconds": 205,
+      "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1575,18 +1780,18 @@
       "brand": "JAC",
       "models": [
         {
-          "model": "Весь сайт",
-          "price": "-",
-          "max_benefit": "-",
+          "model": "J7",
+          "price": 1749000,
+          "max_benefit": 200000,
           "source_url": "https://jac-beta.ru"
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://jac-beta.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Обход моделей: На https://jac-beta.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 154,
-      "pages_opened": 4,
+      "seconds": 169,
+      "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1672,10 +1877,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://chery-center-pulkovo.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Creatium), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://chery-center-pulkovo.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Creatium), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 149,
+      "seconds": 136,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -1688,18 +1893,18 @@
       "brand": "Chery",
       "models": [
         {
-          "model": "Весь сайт",
-          "price": "-",
-          "max_benefit": "-",
+          "model": "TIGGO 4",
+          "price": 1400000,
+          "max_benefit": 950000,
           "source_url": "https://chery-center-spb.ru"
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://chery-center-spb.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Обход моделей: На https://chery-center-spb.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 166,
-      "pages_opened": 4,
+      "seconds": 225,
+      "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1747,10 +1952,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://chery-spb-pulkovo.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://chery-spb-pulkovo.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 164,
+      "seconds": 179,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -1770,10 +1975,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://amg-commerce.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://amg-commerce.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 150,
+      "seconds": 154,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -1793,10 +1998,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://lider-topping.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://lider-topping.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 156,
+      "seconds": 149,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -1816,10 +2021,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://am-fundament.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://am-fundament.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 151,
+      "seconds": 155,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -1839,10 +2044,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://amg-remont.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://amg-remont.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 149,
+      "seconds": 151,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -1917,10 +2122,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://jetour-64.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://jetour-64.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 149,
+      "seconds": 159,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -2173,10 +2378,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://sales-voyah-bolivar.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://sales-voyah-bolivar.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 141,
+      "seconds": 158,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -2196,10 +2401,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://sales-uspehauto-esteo.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://sales-uspehauto-esteo.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 140,
+      "seconds": 185,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -2219,10 +2424,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://tcm-russia.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Joomla), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://tcm-russia.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Joomla), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 146,
+      "seconds": 154,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -2265,10 +2470,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://traktor-velikan.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Joomla), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://traktor-velikan.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Joomla), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 155,
+      "seconds": 173,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -2288,10 +2493,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://mtz.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Joomla), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://mtz.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Joomla), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 157,
+      "seconds": 164,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -2304,18 +2509,108 @@
       "brand": "Changan",
       "models": [
         {
-          "model": "Весь сайт",
-          "price": "-",
+          "model": "UNI-S-NEW",
+          "price": 2779900,
           "max_benefit": "-",
+          "source_url": "https://sales.izmailovo-changanauto.ru"
+        },
+        {
+          "model": "UNI-S",
+          "price": 2229900,
+          "max_benefit": 950000,
+          "source_url": "https://sales.izmailovo-changanauto.ru"
+        },
+        {
+          "model": "CS35MAX",
+          "price": 2599900,
+          "max_benefit": "-",
+          "source_url": "https://sales.izmailovo-changanauto.ru"
+        },
+        {
+          "model": "CS75PLUS",
+          "price": 3949900,
+          "max_benefit": 300000,
+          "source_url": "https://sales.izmailovo-changanauto.ru"
+        },
+        {
+          "model": "CS75PLUS-NEW",
+          "price": 3089900,
+          "max_benefit": 1250000,
+          "source_url": "https://sales.izmailovo-changanauto.ru"
+        },
+        {
+          "model": "CS75PRO",
+          "price": 2775000,
+          "max_benefit": "-",
+          "source_url": "https://sales.izmailovo-changanauto.ru"
+        },
+        {
+          "model": "CS35PLUS",
+          "price": 1959900,
+          "max_benefit": 750000,
+          "source_url": "https://sales.izmailovo-changanauto.ru"
+        },
+        {
+          "model": "UNI-K",
+          "price": 3349900,
+          "max_benefit": 1350000,
+          "source_url": "https://sales.izmailovo-changanauto.ru"
+        },
+        {
+          "model": "UNI-T",
+          "price": 2309900,
+          "max_benefit": 1000000,
+          "source_url": "https://sales.izmailovo-changanauto.ru"
+        },
+        {
+          "model": "HUNTERplus",
+          "price": 2919900,
+          "max_benefit": "-",
+          "source_url": "https://sales.izmailovo-changanauto.ru"
+        },
+        {
+          "model": "CS95",
+          "price": 3409900,
+          "max_benefit": 1050000,
+          "source_url": "https://sales.izmailovo-changanauto.ru"
+        },
+        {
+          "model": "UNI-V-NEW",
+          "price": 3199900,
+          "max_benefit": 1300000,
+          "source_url": "https://sales.izmailovo-changanauto.ru"
+        },
+        {
+          "model": "UNI-V",
+          "price": 2279900,
+          "max_benefit": "-",
+          "source_url": "https://sales.izmailovo-changanauto.ru"
+        },
+        {
+          "model": "Lamore",
+          "price": 2569900,
+          "max_benefit": "-",
+          "source_url": "https://sales.izmailovo-changanauto.ru"
+        },
+        {
+          "model": "EADOplus",
+          "price": 1889900,
+          "max_benefit": 700000,
+          "source_url": "https://sales.izmailovo-changanauto.ru"
+        },
+        {
+          "model": "ALSVIN",
+          "price": 1620000,
+          "max_benefit": 320000,
           "source_url": "https://sales.izmailovo-changanauto.ru"
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://sales.izmailovo-changanauto.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Обход моделей: На https://sales.izmailovo-changanauto.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 150,
-      "pages_opened": 4,
+      "seconds": 313,
+      "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
     },
@@ -2411,18 +2706,90 @@
       "brand": "Мультибренд",
       "models": [
         {
-          "model": "Весь сайт",
-          "price": "-",
+          "model": "Toyota Highlander",
+          "price": 5599000,
+          "max_benefit": "-",
+          "source_url": "https://vip-auto-tver.ru"
+        },
+        {
+          "model": "Kia Sportage",
+          "price": 4690000,
+          "max_benefit": "-",
+          "source_url": "https://vip-auto-tver.ru"
+        },
+        {
+          "model": "Toyota Land Cruiser",
+          "price": 15900000,
+          "max_benefit": "-",
+          "source_url": "https://vip-auto-tver.ru"
+        },
+        {
+          "model": "Mazda CX-5",
+          "price": 3799000,
+          "max_benefit": "-",
+          "source_url": "https://vip-auto-tver.ru"
+        },
+        {
+          "model": "Jetour T2",
+          "price": 4079000,
+          "max_benefit": "-",
+          "source_url": "https://vip-auto-tver.ru"
+        },
+        {
+          "model": "Jetour Dashing",
+          "price": 2629900,
+          "max_benefit": "-",
+          "source_url": "https://vip-auto-tver.ru"
+        },
+        {
+          "model": "Hyundai Tucson",
+          "price": 4300000,
+          "max_benefit": "-",
+          "source_url": "https://vip-auto-tver.ru"
+        },
+        {
+          "model": "Jetour X70+",
+          "price": 2869900,
+          "max_benefit": "-",
+          "source_url": "https://vip-auto-tver.ru"
+        },
+        {
+          "model": "BMW X3",
+          "price": 7899000,
+          "max_benefit": "-",
+          "source_url": "https://vip-auto-tver.ru"
+        },
+        {
+          "model": "Jetour T1",
+          "price": 3799900,
+          "max_benefit": "-",
+          "source_url": "https://vip-auto-tver.ru"
+        },
+        {
+          "model": "Geely Monjaro",
+          "price": 4250000,
+          "max_benefit": "-",
+          "source_url": "https://vip-auto-tver.ru"
+        },
+        {
+          "model": "Kia Rio",
+          "price": 2175000,
+          "max_benefit": "-",
+          "source_url": "https://vip-auto-tver.ru"
+        },
+        {
+          "model": "Toyota Land Cruiser Prado",
+          "price": 9900000,
           "max_benefit": "-",
           "source_url": "https://vip-auto-tver.ru"
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://vip-auto-tver.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Обход моделей: На https://vip-auto-tver.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 146,
-      "pages_opened": 4,
+      "seconds": 248,
+      "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
     },
@@ -2533,10 +2900,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://promo.garant18.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://promo.garant18.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 136,
+      "seconds": 152,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -2549,18 +2916,132 @@
       "brand": "LADA",
       "models": [
         {
-          "model": "Весь сайт",
-          "price": "-",
+          "model": "SKM M7 ФУРГОН",
+          "price": 2758000,
           "max_benefit": "-",
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Granta седан",
+          "price": 710000,
+          "max_benefit": 376000,
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Granta Sport седан",
+          "price": 1194000,
+          "max_benefit": 443000,
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Granta лифтбек",
+          "price": 813600,
+          "max_benefit": 223000,
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Granta Sport лифтбек",
+          "price": 1226400,
+          "max_benefit": 450000,
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Granta Cross [КРОСС]",
+          "price": 956800,
+          "max_benefit": 238000,
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Granta ВИС Avto",
+          "price": 1127000,
+          "max_benefit": 338000,
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Iskra",
+          "price": 1021000,
+          "max_benefit": 370000,
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Largus",
+          "price": 1165000,
+          "max_benefit": 840000,
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Niva Legend",
+          "price": 815000,
+          "max_benefit": 400000,
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Vesta седан",
+          "price": 1186000,
+          "max_benefit": 700000,
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Vesta Cross",
+          "price": 1407200,
+          "max_benefit": 385000,
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Vesta SW [УНИВЕРСАЛ]",
+          "price": 1368800,
+          "max_benefit": 447000,
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Vesta SW Cross [УНИВЕРСАЛ КРОСС]",
+          "price": 1550400,
+          "max_benefit": 410000,
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Largus Cross [КРОСС]",
+          "price": 1456000,
+          "max_benefit": 491000,
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Largus фургон",
+          "price": 1016000,
+          "max_benefit": 581000,
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Niva Travel",
+          "price": 1090000,
+          "max_benefit": 329000,
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Niva ВИС Legend",
+          "price": 1120000,
+          "max_benefit": 382000,
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Aura",
+          "price": 1596000,
+          "max_benefit": 445000,
+          "source_url": "https://lada-davauto.ru"
+        },
+        {
+          "model": "Bronto",
+          "price": 1165200,
+          "max_benefit": 445000,
           "source_url": "https://lada-davauto.ru"
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://lada-davauto.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Обход моделей: На https://lada-davauto.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 159,
-      "pages_opened": 4,
+      "seconds": 276,
+      "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
     },
@@ -2579,10 +3060,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://cars.geely-davauto.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://cars.geely-davauto.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 170,
+      "seconds": 219,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -3108,18 +3589,48 @@
       "brand": "Chery",
       "models": [
         {
-          "model": "Весь сайт",
-          "price": "-",
+          "model": "L6",
+          "price": 2490000,
+          "max_benefit": "-",
+          "source_url": "https://demidich.ru"
+        },
+        {
+          "model": "L4",
+          "price": 2140000,
+          "max_benefit": "-",
+          "source_url": "https://demidich.ru"
+        },
+        {
+          "model": "CHANGAN UNI-V",
+          "price": 2709900,
+          "max_benefit": "-",
+          "source_url": "https://demidich.ru"
+        },
+        {
+          "model": "T8",
+          "price": 2699000,
+          "max_benefit": "-",
+          "source_url": "https://demidich.ru"
+        },
+        {
+          "model": "CHANGAN CS35 MAX",
+          "price": 2199900,
+          "max_benefit": "-",
+          "source_url": "https://demidich.ru"
+        },
+        {
+          "model": "T4",
+          "price": 1969000,
           "max_benefit": "-",
           "source_url": "https://demidich.ru"
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://demidich.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: 1С-Битрикс), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Обход моделей: На https://demidich.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: 1С-Битрикс), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 144,
-      "pages_opened": 4,
+      "seconds": 158,
+      "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
     },
