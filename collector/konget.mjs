@@ -8,9 +8,9 @@
 // У себя: npm run konget   (один сайт: npm run konget -- --site 1)
 
 import { chromium } from 'playwright';
-import { KONGET_ORDER, changedSince, countBy, kongetVerdict, sortBy } from './checks.mjs';
+import { KONGET, KONGET_ORDER, changedSince, countBy, kongetVerdict, sortBy } from './checks.mjs';
 import {
-  argValue, keepUnchecked, loadSites, log, previousOf, runQueue, siteBase, siteUrl, store,
+  SKIP_REASON, argValue, keepUnchecked, loadSites, splitUnverified, log, previousOf, runQueue, siteBase, siteUrl, store,
 } from './common.mjs';
 
 const PARALLEL = Number(process.env.PARALLEL) || 6;
@@ -42,7 +42,7 @@ async function checkSite(browser, site) {
 
 async function main() {
   const onlyId = argValue('--site');
-  const sites = await loadSites(onlyId);
+  const { run: sites, skipped } = splitUnverified(await loadSites(onlyId));
   const now = new Date();
   const today = now.toISOString().slice(0, 10);
   const db = store('konget');
@@ -50,7 +50,9 @@ async function main() {
   log(`Сайтов к проверке: ${sites.length}`);
 
   const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined });
-  const results = [];
+  const results = skipped.map(({ site, health }) => ({
+    ...siteBase(site), konget: KONGET.down, tokens: [], reason: SKIP_REASON(health), expected: '', seconds: 0, was: '',
+  }));
   let saved = false;
   const save = (stopped) => {
     if (saved) return;

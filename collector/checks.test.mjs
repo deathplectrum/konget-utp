@@ -153,3 +153,26 @@ test('сценарий подходит к сайту из таблицы, то�
   assert.equal(host('tenet.ru'), host('http://tenet.ru'));
   assert.notEqual(host('tenet.ru'), host('tenet-avtoruss.ru'));
 });
+
+test('сайты, не прошедшие проверку работы, пропускаются до ручной проверки', async () => {
+  const fs = await import('node:fs');
+  const path = await import('node:path');
+  const { DATA, splitUnverified } = await import('./common.mjs');
+  const file = path.join(DATA, 'health', 'latest.json');
+  const backup = fs.existsSync(file) ? fs.readFileSync(file) : null;
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, JSON.stringify({ sites: [
+    { id: 1, site: 'a.ru', health: 'Не работает' }, { id: 2, site: 'b.ru', health: 'Проверить вручную' },
+    { id: 3, site: 'c.ru', health: 'Работает' }, { id: 4, site: 'd.ru', health: 'Проверить вручную' },
+  ] }));
+  try {
+    const { run, skipped } = splitUnverified([
+      { id: 1, site: 'a.ru' }, { id: 2, site: 'b.ru', verified: true }, { id: 3, site: 'c.ru' }, { id: 4, site: 'другой.ru' },
+    ]);
+    assert.deepEqual(run.map((s) => s.id), [2, 3, 4]);
+    assert.deepEqual(skipped.map((s) => s.site.id), [1]);
+    assert.equal(parseSites([['ID', 'Сайт', 'Проверено вручную'], ['1', 'a.ru', 'Да']])[0].verified, true);
+  } finally {
+    if (backup) fs.writeFileSync(file, backup); else fs.rmSync(file);
+  }
+});
