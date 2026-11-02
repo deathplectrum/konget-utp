@@ -69,8 +69,9 @@ export function parseAiAnswer(answer, pageText, { minPrice = 300_000 } = {}) {
 
 // Бесплатные модели OpenRouter меняются: список берём у сервиса в момент запуска и выбираем самые подходящие.
 const PREFER = /gemini|llama-3\.3|llama-4|qwen|deepseek|mistral|gpt-oss|gemma/i;
-export function pickFreeModels(list, count = 4) {
-  const free = (list || []).filter((m) => String(m.id).endsWith(':free') && (m.context_length || 0) >= 16_000);
+export function pickFreeModels(list, count = 6) {
+  // Исключаем модели, которые работают только в «агентских» средах (отвечают 403).
+  const free = (list || []).filter((m) => String(m.id).endsWith(':free') && (m.context_length || 0) >= 16_000 && !/inkling|thinkingmachines/i.test(m.id));
   const score = (m) => (PREFER.test(m.id) ? 1_000_000 : 0) + (m.context_length || 0) / 1000;
   return free.sort((a, b) => score(b) - score(a)).slice(0, count).map((m) => m.id);
 }
@@ -105,6 +106,7 @@ export async function askAi({ brand, site, pageText }, { env = process.env, fetc
   });
   const wait = (i) => new Promise((r) => setTimeout(r, (env.AI_RETRY_MS ? Number(env.AI_RETRY_MS) : 20_000) * i));
   let lastError = 'нет ответа';
+  const errors = [];
   // Пробуем модели по очереди: у бесплатных бывают перебои. При лимите (429) ждём и повторяем.
   for (const model of await modelList(base, env, fetchImpl)) {
     let res = await send(model);
@@ -114,7 +116,8 @@ export async function askAi({ brand, site, pageText }, { env = process.env, fetc
     }
     if (!res.ok) {
       const body = (await res.text?.().catch(() => '') ?? '').replace(/\s+/g, ' ').slice(0, 160);
-      lastError = `ИИ ответил ошибкой ${res.status}${body ? `: ${body}` : ''}`;
+      errors.push(`${model}: ${res.status}${body ? ` ${body}` : ''}`);
+      lastError = `ИИ ответил ошибкой ${errors.length > 1 ? errors.map((e) => e.slice(0, 90)).join(' | ') : errors[0]}`;
       continue;
     }
     const data = await res.json();
