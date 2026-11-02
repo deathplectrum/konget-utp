@@ -176,3 +176,14 @@ test('сайты, не прошедшие проверку работы, про�
     if (backup) fs.writeFileSync(file, backup); else fs.rmSync(file);
   }
 });
+
+test('в «Сводке» нет «Токен есть: Нет» у закрытых сайтов и дублей причины', () => {
+  const site = { id: 1, site: 'a.ru' };
+  const { 'Сводка': sum } = buildSheets({
+    health: { sites: [{ ...site, health: HEALTH.down, reason: 'ERR_NAME_NOT_RESOLVED' }] },
+    konget: { sites: [{ ...site, konget: KONGET.down, tokens: [], reason: 'ERR_NAME_NOT_RESOLVED' }] },
+    utp: { sites: [] },
+  });
+  assert.equal(sum.rows[0][7], '');
+  assert.equal(sum.rows[0][10], 'ERR_NAME_NOT_RESOLVED');
+});

@@ -33,9 +33,10 @@ export function buildSheets({ health, konget, utp }) {
       problems,
       row: [
         Number(id), site.company || '', site.site, site.brand || '', site.responsible || '',
-        hs?.health || '', ks?.konget || '', ks ? yes(ks.tokens?.length) : '', us?.change || '',
+        hs?.health || '', ks?.konget || '', ks && ks.konget !== KONGET.down ? yes(ks.tokens?.length) : '', us?.change || '',
         (us?.changes || []).join('; '),
-        [hs?.reason, ks?.reason, us?.comment].filter(Boolean).join('; '),
+        // Если сайт не открылся, причина у проверки работы и у скрипта одна: пишем её один раз.
+        [...new Set([hs?.reason, ks?.konget === KONGET.down && hs?.reason ? '' : ks?.reason, us?.comment].filter(Boolean))].join('; '),
       ],
     };
   }).sort((a, b) => b.problems - a.problems || a.row[0] - b.row[0]).map((x) => x.row);
