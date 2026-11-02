@@ -1,19 +1,16 @@
 {
   "date": "2026-11-02",
-  "checked_at": "2026-11-02T12:58:34.920Z",
+  "checked_at": "2026-11-02T14:41:51.119Z",
   "previous_date": "2026-11-01",
-  "total_seconds": 1335,
+  "total_seconds": 3992,
   "parallel": 3,
-  "stopped": true,
-  "checked": 109,
-  "planned": 145,
   "summary": {
     "Не изменилось": 2,
     "Изменилось": 1,
-    "Требует проверки": 51,
+    "Требует проверки": 63,
     "Ошибка доступа": 44,
-    "Первая проверка": 51,
-    "Нет сценария": 40
+    "Первая проверка": 57,
+    "Нет сценария": 20
   },
   "sites": [
     {
@@ -432,8 +429,8 @@
       "screens": [],
       "comment": "Обход моделей: На https://voyah-bolivar.ru/ не нашлось ссылок на модели",
       "status": "access_error",
-      "seconds": 16,
-      "pages_opened": 2,
+      "seconds": 9,
+      "pages_opened": 1,
       "change": "Ошибка доступа",
       "changes": []
     },
@@ -689,11 +686,11 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://lixiang-avangard.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://lixiang-avangard.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 24,
-      "pages_opened": 3,
+      "seconds": 158,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -765,7 +762,7 @@
       "comment": "Не нашлась цена: GS3; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 115,
+      "seconds": 104,
       "pages_opened": 11,
       "change": "Требует проверки",
       "changes": []
@@ -806,7 +803,7 @@
       "comment": "Обход моделей: На https://belgee-aem.ru/ не нашлось ссылок на модели; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 14,
+      "seconds": 13,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -826,11 +823,11 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://jacsm.rqch.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Платформа rqch.ru), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://jacsm.rqch.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Платформа rqch.ru), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 21,
-      "pages_opened": 3,
+      "seconds": 146,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -849,11 +846,11 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://hongqi-avangard.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://hongqi-avangard.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 22,
-      "pages_opened": 3,
+      "seconds": 148,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -872,11 +869,11 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://belgee-lahta.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://belgee-lahta.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 29,
-      "pages_opened": 3,
+      "seconds": 160,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -916,7 +913,7 @@
       "comment": "Обход моделей: На https://belgee-avangard.ru/ не нашлось ссылок на модели; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 12,
+      "seconds": 13,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -936,34 +933,11 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://avangard-spb-tank.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://avangard-spb-tank.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 18,
-      "pages_opened": 3,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
-      "id": 17,
-      "company": "АВАНГАРД Джили",
-      "responsible": "",
-      "site": "avangard-geely.ru",
-      "brand": "Geely",
-      "models": [
-        {
-          "model": "Обзор",
-          "price": 1000,
-          "max_benefit": "-",
-          "source_url": "https://avangard-geely.ru/models/ex5-em-i"
-        }
-      ],
-      "screens": [],
-      "comment": "Обзор: странная цена 1 000 ₽; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
-      "template": "*",
-      "status": "needs_check",
-      "seconds": 43,
-      "pages_opened": 11,
+      "seconds": 145,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -982,11 +956,11 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://deepal-avtoban.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://deepal-avtoban.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 20,
-      "pages_opened": 3,
+      "seconds": 148,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -999,7 +973,7 @@
       "models": [
         {
           "model": "CS75PLUS NEW",
-          "price": 4099900,
+          "price": 3589900,
           "max_benefit": "-",
           "source_url": "https://avtoban-changanauto.ru/model/cs75plus-gen4"
         },
@@ -1062,7 +1036,7 @@
       "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 58,
+      "seconds": 60,
       "pages_opened": 12,
       "change": "Требует проверки",
       "changes": []
@@ -1103,7 +1077,7 @@
       "comment": "Собрано запасным шаблоном (движок: Next.js), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 46,
+      "seconds": 48,
       "pages_opened": 6,
       "change": "Требует проверки",
       "changes": []
@@ -1158,54 +1132,8 @@
       "comment": "Не нашлась цена: T1 ГИБРИД, T1, T2, DASHING, X70+, X90+; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 57,
+      "seconds": 54,
       "pages_opened": 7,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
-      "id": 25,
-      "company": "Hyundai Автодель",
-      "responsible": "",
-      "site": "hyundai-avtocenter.ru",
-      "brand": "Hyundai",
-      "models": [
-        {
-          "model": "Весь сайт",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://hyundai-avtocenter.ru"
-        }
-      ],
-      "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://hyundai-avtocenter.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: 1С-Битрикс), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
-      "template": "*",
-      "status": "needs_check",
-      "seconds": 20,
-      "pages_opened": 3,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
-      "id": 26,
-      "company": "Гак Автоимпорт Лендинг Рязань",
-      "responsible": "",
-      "site": "sale.gac-autoimport.ru",
-      "brand": "GAC",
-      "models": [
-        {
-          "model": "Весь сайт",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://sale.gac-autoimport.ru"
-        }
-      ],
-      "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://sale.gac-autoimport.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
-      "template": "*",
-      "status": "needs_check",
-      "seconds": 20,
-      "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1247,7 +1175,7 @@
       "comment": "Не нашлась цена: TIVOLI, KORANDO, TORRES, REXTON; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 56,
+      "seconds": 50,
       "pages_opened": 5,
       "change": "Требует проверки",
       "changes": []
@@ -1302,7 +1230,7 @@
       "comment": "Не нашлась цена: T1 ГИБРИД, T1, T2, DASHING, X70+, X90+; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 64,
+      "seconds": 57,
       "pages_opened": 7,
       "change": "Требует проверки",
       "changes": []
@@ -1322,11 +1250,11 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://uaz-avtomarket.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://uaz-avtomarket.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 39,
-      "pages_opened": 3,
+      "seconds": 189,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1368,7 +1296,7 @@
       "comment": "Не нашлась цена: TIVOLI, KORANDO, TORRES, REXTON; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 46,
+      "seconds": 50,
       "pages_opened": 5,
       "change": "Требует проверки",
       "changes": []
@@ -1397,7 +1325,7 @@
       "comment": "VX: странная цена 20 592 ₽; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 21,
+      "seconds": 32,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -1417,11 +1345,11 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://uaz-agas.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://uaz-agas.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 38,
-      "pages_opened": 3,
+      "seconds": 159,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1440,11 +1368,11 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://kmv-havalpro.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://kmv-havalpro.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 39,
-      "pages_opened": 3,
+      "seconds": 142,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1463,11 +1391,11 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://promo.aem-tank.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://promo.aem-tank.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
       "template": "*",
       "status": "needs_check",
-      "seconds": 20,
-      "pages_opened": 3,
+      "seconds": 149,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1481,58 +1409,66 @@
         {
           "model": "GS4",
           "price": 2999000,
-          "max_benefit": 300000,
+          "max_benefit": "-",
           "source_url": "https://gac-barnaul.ru/models/gs4?mobile"
         },
         {
           "model": "GS8",
           "price": 4049000,
-          "max_benefit": 300000,
+          "max_benefit": "-",
           "source_url": "https://gac-barnaul.ru/models/new-gs8?mobile"
         },
         {
           "model": "НОВЫЙ AION V",
-          "price": "-",
-          "max_benefit": 300000,
+          "price": 4099000,
+          "max_benefit": "-",
           "source_url": "https://gac-barnaul.ru/models/aion-v?mobile"
         },
         {
           "model": "S7",
-          "price": "-",
-          "max_benefit": 300000,
+          "price": 5699000,
+          "max_benefit": "-",
           "source_url": "https://gac-barnaul.ru/models/s7?mobile"
         },
         {
           "model": "НОВЫЙ GAC HYPTEC HT",
-          "price": "-",
-          "max_benefit": 300000,
+          "price": 5699000,
+          "max_benefit": "-",
           "source_url": "https://gac-barnaul.ru/models/hyptec-ht?mobile"
         },
         {
           "model": "НОВЫЙ GAC S9",
-          "price": "-",
-          "max_benefit": 300000,
+          "price": 6599000,
+          "max_benefit": "-",
           "source_url": "https://gac-barnaul.ru/models/s9?mobile"
         },
         {
           "model": "Empow",
-          "price": "-",
-          "max_benefit": 300000,
+          "price": 2799000,
+          "max_benefit": "-",
           "source_url": "https://gac-barnaul.ru/models/empow?mobile"
         },
         {
+          "model": "M8",
+          "price": 6249999,
+          "max_benefit": "-",
+          "source_url": "https://gac-barnaul.ru/models/m8?mobile"
+        },
+        {
           "model": "GS3",
-          "price": 2799000,
+          "price": "-",
           "max_benefit": "-",
           "source_url": "https://gac-barnaul.ru/models/gs3?main_menu"
         }
       ],
-      "screens": [],
-      "comment": "Не нашлась цена: НОВЫЙ AION V, S7, НОВЫЙ GAC HYPTEC HT, НОВЫЙ GAC S9, Empow; Не открылась https://gac-barnaul.ru/models/m8?mobile: page.goto: Timeout 45000ms exceeded.; Собрано по общему шаблону движка TradeDealer",
+      "screens": [
+        "data/screens/105/model-8.jpg"
+      ],
+      "comment": "Не нашлась цена: GS3; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 160,
-      "pages_opened": 12,
+      "seconds": 108,
+      "pages_opened": 11,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1560,8 +1496,8 @@
       "comment": "Обход моделей: На https://betasever-tenetplus.ru/ не нашлось ссылок на модели; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 20,
-      "pages_opened": 3,
+      "seconds": 12,
+      "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1574,53 +1510,83 @@
       "models": [
         {
           "model": "TIVOLI",
-          "price": 1754,
-          "max_benefit": 350000,
+          "price": "-",
+          "max_benefit": "-",
           "source_url": "https://kgm-betasever.ru/models/tivoli"
         },
         {
           "model": "KORANDO",
-          "price": 1502,
-          "max_benefit": 400000,
+          "price": "-",
+          "max_benefit": "-",
           "source_url": "https://kgm-betasever.ru/models/korando"
         },
         {
           "model": "TORRES",
-          "price": 1502,
-          "max_benefit": 1150000,
+          "price": "-",
+          "max_benefit": "-",
           "source_url": "https://kgm-betasever.ru/models/torres"
         },
         {
           "model": "REXTON",
-          "price": 1859,
-          "max_benefit": 1300000,
+          "price": "-",
+          "max_benefit": "-",
           "source_url": "https://kgm-betasever.ru/models/rexton"
         }
       ],
-      "screens": [],
-      "comment": "TIVOLI: странная цена 1 754 ₽; TIVOLI: выгода больше цены; KORANDO: странная цена 1 502 ₽; KORANDO: выгода больше цены; TORRES: странная цена 1 502 ₽; TORRES: выгода больше цены; REXTON: странная цена 1 859 ₽; REXTON: выгода больше цены; Собрано по общему шаблону движка TradeDealer",
+      "screens": [
+        "data/screens/107/model-0.jpg"
+      ],
+      "comment": "Не нашлась цена: TIVOLI, KORANDO, TORRES, REXTON; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 58,
-      "pages_opened": 6,
+      "seconds": 55,
+      "pages_opened": 5,
       "change": "Требует проверки",
       "changes": []
     },
     {
-      "id": 109,
-      "company": "ОНЕГА ЧЕРИ",
+      "id": 112,
+      "company": "ОНЕГА БЕСТЮН",
       "responsible": "",
-      "site": "chery-betaonego.ru",
-      "brand": "Chery",
-      "models": [],
-      "screens": [
-        "data/screens/109/0.jpg"
+      "site": "bestune-betaonego.ru",
+      "brand": "Bestune",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://bestune-betaonego.ru"
+        }
       ],
-      "comment": "Модели не найдены; Обход моделей: На https://chery-betaonego.ru/ не нашлось ссылок на модели; На странице https://chery-betaonego.ru/ не нашлось ни одной модели; Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://bestune-betaonego.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
       "status": "needs_check",
-      "seconds": 19,
-      "pages_opened": 3,
+      "seconds": 154,
+      "pages_opened": 4,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 114,
+      "company": "ПУЛКОВО ЖАК",
+      "responsible": "",
+      "site": "jac-beta.ru",
+      "brand": "JAC",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://jac-beta.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://jac-beta.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
+      "status": "needs_check",
+      "seconds": 154,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1633,13 +1599,13 @@
       "models": [
         {
           "model": "Т1 ГИБРИД — ЭНЕРГИЯ БЕЗ ГРАНИЦ",
-          "price": 1400,
+          "price": "-",
           "max_benefit": "-",
           "source_url": "https://jetour-beta.ru/models/t1-hybrid"
         },
         {
           "model": "Т1 ЛИМИТИРОВАННАЯ СЕРИЯ",
-          "price": 2026,
+          "price": "-",
           "max_benefit": "-",
           "source_url": "https://jetour-beta.ru/models/t1-elimited-edition"
         },
@@ -1669,7 +1635,7 @@
         },
         {
           "model": "X90+",
-          "price": 2024,
+          "price": 2499900,
           "max_benefit": "-",
           "source_url": "https://jetour-beta.ru/models/x90-plus"
         },
@@ -1680,12 +1646,60 @@
           "source_url": "https://jetour-beta.ru/models/x70"
         }
       ],
-      "screens": [],
-      "comment": "Т1 ГИБРИД — ЭНЕРГИЯ БЕЗ ГРАНИЦ: странная цена 1 400 ₽; Т1 ЛИМИТИРОВАННАЯ СЕРИЯ: странная цена 2 026 ₽; X90+: странная цена 2 024 ₽; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить",
+      "screens": [
+        "data/screens/115/model-0.jpg"
+      ],
+      "comment": "Не нашлась цена: Т1 ГИБРИД — ЭНЕРГИЯ БЕЗ ГРАНИЦ, Т1 ЛИМИТИРОВАННАЯ СЕРИЯ; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 120,
+      "seconds": 111,
       "pages_opened": 11,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 116,
+      "company": "ЧЕРИ ЦЕНТР ПУЛКОВО Лендинг 2",
+      "responsible": "",
+      "site": "chery-center-pulkovo.ru",
+      "brand": "Chery",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://chery-center-pulkovo.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://chery-center-pulkovo.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Creatium), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
+      "status": "needs_check",
+      "seconds": 149,
+      "pages_opened": 4,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 117,
+      "company": "ЧЕРИ ЦЕНТР ПУЛКОВО Лендинг",
+      "responsible": "",
+      "site": "chery-center-spb.ru",
+      "brand": "Chery",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://chery-center-spb.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://chery-center-spb.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
+      "status": "needs_check",
+      "seconds": 166,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1698,59 +1712,138 @@
       "models": [
         {
           "model": "TIGGO 9",
-          "price": 2023,
+          "price": 700000,
           "max_benefit": 700000,
           "source_url": "https://cherypulkovo.ru/models/tiggo_9/"
         },
         {
           "model": "НОВЫЙ CHERY ARRIZO 8",
-          "price": 2023,
+          "price": 500000,
           "max_benefit": 500000,
           "source_url": "https://cherypulkovo.ru/models/arrizo_8/"
         }
       ],
       "screens": [],
-      "comment": "TIGGO 9: странная цена 2 023 ₽; TIGGO 9: выгода больше цены; НОВЫЙ CHERY ARRIZO 8: странная цена 2 023 ₽; НОВЫЙ CHERY ARRIZO 8: выгода больше цены; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
+      "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 44,
+      "seconds": 30,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
     {
-      "id": 120,
-      "company": "Чери Пулково Основной сайт",
+      "id": 121,
+      "company": "ЧЕРИ ПУЛКОВО Санкт-Петербург",
       "responsible": "",
-      "site": "chery-beta-pulkovo.ru",
+      "site": "chery-spb-pulkovo.ru",
       "brand": "Chery",
-      "models": [],
-      "screens": [
-        "data/screens/120/0.jpg"
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://chery-spb-pulkovo.ru"
+        }
       ],
-      "comment": "Модели не найдены; Обход моделей: На https://chery-beta-pulkovo.ru/ не нашлось ссылок на модели; На странице https://chery-beta-pulkovo.ru/ не нашлось ни одной модели; Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://chery-spb-pulkovo.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
       "status": "needs_check",
-      "seconds": 23,
-      "pages_opened": 3,
+      "seconds": 164,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
     {
-      "id": 129,
-      "company": "ЧЕРИ ЦЕНТР АМК ЮГ",
+      "id": 124,
+      "company": "АМ ГРУПП ЗДАНИЯ",
       "responsible": "",
-      "site": "amkcentr-chery.ru",
-      "brand": "Chery",
-      "models": [],
-      "screens": [
-        "data/screens/129/0.jpg"
+      "site": "amg-commerce.ru",
+      "brand": "Застройщик",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://amg-commerce.ru"
+        }
       ],
-      "comment": "Модели не найдены; Обход моделей: На https://amkcentr-chery.ru/ не нашлось ссылок на модели; На странице https://amkcentr-chery.ru/ не нашлось ни одной модели; Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://amg-commerce.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
       "status": "needs_check",
-      "seconds": 20,
-      "pages_opened": 3,
+      "seconds": 150,
+      "pages_opened": 4,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 125,
+      "company": "ЛИДЕР ТОППИНГ",
+      "responsible": "",
+      "site": "lider-topping.ru",
+      "brand": "Застройщик",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://lider-topping.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://lider-topping.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
+      "status": "needs_check",
+      "seconds": 156,
+      "pages_opened": 4,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 126,
+      "company": "АМ ГРУПП ФУНДАМЕНТ",
+      "responsible": "",
+      "site": "am-fundament.ru",
+      "brand": "Застройщик",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://am-fundament.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://am-fundament.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
+      "status": "needs_check",
+      "seconds": 151,
+      "pages_opened": 4,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 127,
+      "company": "АМ ГРУПП РЕМОНТ",
+      "responsible": "",
+      "site": "amg-remont.ru",
+      "brand": "Застройщик",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://amg-remont.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://amg-remont.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
+      "status": "needs_check",
+      "seconds": 149,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1764,36 +1857,36 @@
         {
           "model": "T1 ГИБРИД",
           "price": "-",
-          "max_benefit": 4499900,
+          "max_benefit": 200000,
           "source_url": "https://jetour-amr-saratov.ru/models/t1-hybrid"
         },
         {
           "model": "T1",
-          "price": 50000,
-          "max_benefit": 3699900,
+          "price": "-",
+          "max_benefit": 300000,
           "source_url": "https://jetour-amr-saratov.ru/models/t1"
         },
         {
           "model": "T2",
-          "price": 50000,
-          "max_benefit": 4209000,
+          "price": "-",
+          "max_benefit": 440000,
           "source_url": "https://jetour-amr-saratov.ru/models/t2"
         },
         {
           "model": "DASHING",
-          "price": 2529900,
-          "max_benefit": 2239900,
+          "price": "-",
+          "max_benefit": 600000,
           "source_url": "https://jetour-amr-saratov.ru/models/dashing"
         },
         {
           "model": "X70+",
-          "price": 2649000,
-          "max_benefit": 2839000,
+          "price": "-",
+          "max_benefit": 560000,
           "source_url": "https://jetour-amr-saratov.ru/models/x70plus"
         },
         {
           "model": "X90+",
-          "price": 3999000,
+          "price": "-",
           "max_benefit": 200000,
           "source_url": "https://jetour-amr-saratov.ru/models/x90plus"
         }
@@ -1801,11 +1894,34 @@
       "screens": [
         "data/screens/136/model-0.jpg"
       ],
-      "comment": "T1: странная цена 50 000 ₽; T1: выгода больше цены; T2: странная цена 50 000 ₽; T2: выгода больше цены; X70+: выгода больше цены; Не нашлась цена: T1 ГИБРИД; Собрано по общему шаблону движка TradeDealer",
+      "comment": "Не нашлась цена: T1 ГИБРИД, T1, T2, DASHING, X70+, X90+; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 87,
-      "pages_opened": 8,
+      "seconds": 48,
+      "pages_opened": 7,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 137,
+      "company": "[ct]АМР чат-лендинг Саратов",
+      "responsible": "",
+      "site": "jetour-64.ru",
+      "brand": "Jetour",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://jetour-64.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://jetour-64.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
+      "status": "needs_check",
+      "seconds": 149,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1818,7 +1934,7 @@
       "models": [
         {
           "model": "X70+",
-          "price": 2026,
+          "price": 410086,
           "max_benefit": "-",
           "source_url": "https://jetour-amr.ru/models/x70-plus"
         },
@@ -1830,35 +1946,17 @@
         },
         {
           "model": "X90+",
-          "price": 2026,
+          "price": 410086,
           "max_benefit": "-",
           "source_url": "https://jetour-amr.ru/models/x90-plus"
         }
       ],
       "screens": [],
-      "comment": "X70+: странная цена 2 026 ₽; X90+: странная цена 2 026 ₽; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить",
+      "comment": "Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 59,
+      "seconds": 60,
       "pages_opened": 7,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
-      "id": 140,
-      "company": "АНТИКОР-СЕРВИС ЧЕРИ",
-      "responsible": "",
-      "site": "antikorservis-chery.ru",
-      "brand": "Chery",
-      "models": [],
-      "screens": [
-        "data/screens/140/0.jpg"
-      ],
-      "comment": "Модели не найдены; Обход моделей: На https://antikorservis-chery.ru/ не нашлось ссылок на модели; На странице https://antikorservis-chery.ru/ не нашлось ни одной модели; Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "needs_check",
-      "seconds": 37,
-      "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1872,66 +1970,58 @@
         {
           "model": "GS4",
           "price": 2999000,
-          "max_benefit": 300000,
+          "max_benefit": "-",
           "source_url": "https://gac-artex-rnd.ru/models/gs4?mobile"
         },
         {
           "model": "GS8",
           "price": 4049000,
-          "max_benefit": 300000,
+          "max_benefit": "-",
           "source_url": "https://gac-artex-rnd.ru/models/new-gs8?mobile"
         },
         {
           "model": "НОВЫЙ AION V",
-          "price": "-",
-          "max_benefit": 300000,
+          "price": 4099000,
+          "max_benefit": "-",
           "source_url": "https://gac-artex-rnd.ru/models/aion-v?mobile"
         },
         {
           "model": "S7",
-          "price": "-",
-          "max_benefit": 300000,
+          "price": 5699000,
+          "max_benefit": "-",
           "source_url": "https://gac-artex-rnd.ru/models/s7?mobile"
         },
         {
           "model": "НОВЫЙ GAC HYPTEC HT",
-          "price": "-",
-          "max_benefit": 300000,
+          "price": 5699000,
+          "max_benefit": "-",
           "source_url": "https://gac-artex-rnd.ru/models/hyptec-ht?mobile"
         },
         {
           "model": "НОВЫЙ GAC S9",
-          "price": 6699000,
-          "max_benefit": 300000,
+          "price": 6599000,
+          "max_benefit": "-",
           "source_url": "https://gac-artex-rnd.ru/models/s9?mobile"
         },
         {
           "model": "Empow",
-          "price": "-",
-          "max_benefit": 300000,
+          "price": 2799000,
+          "max_benefit": "-",
           "source_url": "https://gac-artex-rnd.ru/models/empow?mobile"
         },
         {
           "model": "M8",
           "price": 6249999,
-          "max_benefit": 300000,
-          "source_url": "https://gac-artex-rnd.ru/models/m8?mobile"
-        },
-        {
-          "model": "GS3",
-          "price": 2799000,
           "max_benefit": "-",
-          "source_url": "https://gac-artex-rnd.ru/models/gs3?main_menu"
+          "source_url": "https://gac-artex-rnd.ru/models/m8?mobile"
         }
       ],
-      "screens": [
-        "data/screens/142/model-2.jpg"
-      ],
-      "comment": "Не нашлась цена: НОВЫЙ AION V, S7, НОВЫЙ GAC HYPTEC HT, Empow; Собрано по общему шаблону движка TradeDealer",
+      "screens": [],
+      "comment": "Не открылась https://gac-artex-rnd.ru/models/gs3?main_menu: page.goto: Timeout 45000ms exceeded.; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 137,
-      "pages_opened": 12,
+      "seconds": 160,
+      "pages_opened": 11,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1944,19 +2034,19 @@
       "models": [
         {
           "model": "HC",
-          "price": 1620,
+          "price": 2470000,
           "max_benefit": "-",
           "source_url": "https://solaris.artexauto.ru/models/solaris-hc"
         },
         {
           "model": "KRX",
-          "price": 1075,
+          "price": 2465000,
           "max_benefit": 120000,
           "source_url": "https://solaris.artexauto.ru/models/solaris-krx"
         },
         {
           "model": "KRS",
-          "price": 1470,
+          "price": 2245000,
           "max_benefit": 200000,
           "source_url": "https://solaris.artexauto.ru/models/solaris-krs"
         },
@@ -1968,10 +2058,10 @@
         }
       ],
       "screens": [],
-      "comment": "HC: странная цена 1 620 ₽; KRX: странная цена 1 075 ₽; KRX: выгода больше цены; KRS: странная цена 1 470 ₽; KRS: выгода больше цены; Собрано запасным шаблоном (движок: Next.js), цифры надо проверить",
+      "comment": "Собрано запасным шаблоном (движок: Next.js), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 54,
+      "seconds": 58,
       "pages_opened": 6,
       "change": "Требует проверки",
       "changes": []
@@ -1986,31 +2076,31 @@
         {
           "model": "T1 ГИБРИД",
           "price": "-",
-          "max_benefit": 4499900,
+          "max_benefit": 200000,
           "source_url": "https://jetour-artex.ru/models/t1-hybrid"
         },
         {
           "model": "T1",
-          "price": 50000,
-          "max_benefit": 3699900,
+          "price": "-",
+          "max_benefit": 300000,
           "source_url": "https://jetour-artex.ru/models/t1"
         },
         {
           "model": "T2",
-          "price": 50000,
-          "max_benefit": 4209000,
+          "price": "-",
+          "max_benefit": 440000,
           "source_url": "https://jetour-artex.ru/models/t2"
         },
         {
           "model": "DASHING",
-          "price": 2209900,
-          "max_benefit": 2239900,
+          "price": "-",
+          "max_benefit": 600000,
           "source_url": "https://jetour-artex.ru/models/dashing"
         },
         {
           "model": "X70+",
-          "price": 2649000,
-          "max_benefit": 2839000,
+          "price": "-",
+          "max_benefit": 560000,
           "source_url": "https://jetour-artex.ru/models/x70plus"
         },
         {
@@ -2023,121 +2113,209 @@
       "screens": [
         "data/screens/146/model-0.jpg"
       ],
-      "comment": "T1: странная цена 50 000 ₽; T1: выгода больше цены; T2: странная цена 50 000 ₽; T2: выгода больше цены; DASHING: выгода больше цены; X70+: выгода больше цены; Не нашлась цена: T1 ГИБРИД, X90+; Собрано по общему шаблону движка TradeDealer",
+      "comment": "Не нашлась цена: T1 ГИБРИД, T1, T2, DASHING, X70+, X90+; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 112,
-      "pages_opened": 8,
+      "seconds": 58,
+      "pages_opened": 7,
       "change": "Требует проверки",
       "changes": []
     },
     {
-      "id": 148,
-      "company": "Эстео Артекс",
+      "id": 151,
+      "company": "БОЛИВАР EVOLUTE",
       "responsible": "",
-      "site": "artex-esteo.ru",
-      "brand": "ESTEO",
+      "site": "evolute-bolivar.ru",
+      "brand": "EVOLUTE",
       "models": [
         {
-          "model": "ET8",
+          "model": "Обновленный EVOLUTE i‑JOY",
           "price": "-",
           "max_benefit": "-",
-          "source_url": "https://artex-esteo.ru/exlantix/et8/"
+          "source_url": "https://evolute-bolivar.ru/models/i-joy-new"
         },
         {
-          "model": "ET",
+          "model": "Гибридный кроссовер EVOLUTE I-SPACE",
           "price": "-",
           "max_benefit": "-",
-          "source_url": "https://artex-esteo.ru/exlantix/et/"
+          "source_url": "https://evolute-bolivar.ru/models/i-space-new"
         },
         {
-          "model": "ES",
+          "model": "Новый i‑SKY",
           "price": "-",
           "max_benefit": "-",
-          "source_url": "https://artex-esteo.ru/exlantix/es/"
+          "source_url": "https://evolute-bolivar.ru/models/i-sky-new"
         }
       ],
       "screens": [
-        "data/screens/148/model-0.jpg"
+        "data/screens/151/model-0.jpg"
       ],
-      "comment": "Не нашлась цена: ET8, ET, ES; Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
+      "comment": "Не нашлась цена: Обновленный EVOLUTE i‑JOY, Гибридный кроссовер EVOLUTE I-SPACE, Новый i‑SKY; Собрано по общему шаблону движка TradeDealer",
+      "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 57,
-      "pages_opened": 6,
+      "seconds": 25,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
     {
-      "id": 150,
-      "company": "Барс Чери Омск",
+      "id": 152,
+      "company": "БОЛИВАР VOYAH Лендинг",
       "responsible": "",
-      "site": "chery-bars.ru",
-      "brand": "Chery",
-      "models": [],
-      "screens": [
-        "data/screens/150/0.jpg"
+      "site": "sales-voyah-bolivar.ru",
+      "brand": "VOYAH",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://sales-voyah-bolivar.ru"
+        }
       ],
-      "comment": "Модели не найдены; Обход моделей: На https://chery-bars.ru/ не нашлось ссылок на модели; На странице https://chery-bars.ru/ не нашлось ни одной модели; Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://sales-voyah-bolivar.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
       "status": "needs_check",
-      "seconds": 29,
-      "pages_opened": 3,
+      "seconds": 141,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
     {
-      "id": 155,
-      "company": "БОЛИВАР ESTEO",
+      "id": 154,
+      "company": "БОЛИВАР ESTEO Лендинг",
       "responsible": "",
-      "site": "uspehauto-esteo.ru",
+      "site": "sales-uspehauto-esteo.ru",
       "brand": "ESTEO",
       "models": [
         {
-          "model": "ET8",
+          "model": "Весь сайт",
           "price": "-",
           "max_benefit": "-",
-          "source_url": "https://uspehauto-esteo.ru/exlantix/et8/"
-        },
-        {
-          "model": "ET",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://uspehauto-esteo.ru/exlantix/et/"
-        },
-        {
-          "model": "ES",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://uspehauto-esteo.ru/exlantix/es/"
+          "source_url": "https://sales-uspehauto-esteo.ru"
         }
       ],
-      "screens": [
-        "data/screens/155/model-0.jpg"
-      ],
-      "comment": "Не нашлась цена: ET8, ET, ES; Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://sales-uspehauto-esteo.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
       "status": "needs_check",
-      "seconds": 54,
-      "pages_opened": 6,
+      "seconds": 140,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
     {
-      "id": 166,
-      "company": "Vikingi-chery.ru Тольятти",
+      "id": 159,
+      "company": "TCM Вилочные погрузчики",
       "responsible": "",
-      "site": "vikingi-chery.ru",
-      "brand": "Chery",
-      "models": [],
-      "screens": [
-        "data/screens/166/0.jpg"
+      "site": "tcm-russia.ru",
+      "brand": "Спецтехника",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://tcm-russia.ru"
+        }
       ],
-      "comment": "Модели не найдены; Обход моделей: На https://vikingi-chery.ru/ не нашлось ссылок на модели; На странице https://vikingi-chery.ru/ не нашлось ни одной модели; Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://tcm-russia.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Joomla), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
       "status": "needs_check",
-      "seconds": 20,
-      "pages_opened": 3,
+      "seconds": 146,
+      "pages_opened": 4,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 160,
+      "company": "HANGCHA Погрузчики",
+      "responsible": "",
+      "site": "hc-russia.ru",
+      "brand": "Спецтехника",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://hc-russia.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://hc-russia.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Joomla), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
+      "status": "needs_check",
+      "seconds": 124,
+      "pages_opened": 4,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 161,
+      "company": "Тракторы Великан",
+      "responsible": "",
+      "site": "traktor-velikan.ru",
+      "brand": "Спецтехника",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://traktor-velikan.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://traktor-velikan.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Joomla), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
+      "status": "needs_check",
+      "seconds": 155,
+      "pages_opened": 4,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 162,
+      "company": "MTZ Спецтехника Великан",
+      "responsible": "",
+      "site": "mtz.ru",
+      "brand": "Спецтехника",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://mtz.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://mtz.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Joomla), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
+      "status": "needs_check",
+      "seconds": 157,
+      "pages_opened": 4,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 163,
+      "company": "Чанган ИЗМАЙЛОВО",
+      "responsible": "",
+      "site": "sales.izmailovo-changanauto.ru",
+      "brand": "Changan",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://sales.izmailovo-changanauto.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://sales.izmailovo-changanauto.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
+      "status": "needs_check",
+      "seconds": 150,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -2150,19 +2328,19 @@
       "models": [
         {
           "model": "KRS",
-          "price": 1591,
+          "price": 2245000,
           "max_benefit": 200000,
           "source_url": "https://solaris-vip-auto.ru/models/krs"
         },
         {
           "model": "KRX",
-          "price": 1075,
+          "price": 2465000,
           "max_benefit": 200000,
           "source_url": "https://solaris-vip-auto.ru/models/krx"
         },
         {
           "model": "HC",
-          "price": 18889,
+          "price": "-",
           "max_benefit": 200000,
           "source_url": "https://solaris-vip-auto.ru/models/hc"
         },
@@ -2173,11 +2351,13 @@
           "source_url": "https://solaris-vip-auto.ru/models/hs"
         }
       ],
-      "screens": [],
-      "comment": "KRS: странная цена 1 591 ₽; KRS: выгода больше цены; KRX: странная цена 1 075 ₽; KRX: выгода больше цены; HC: странная цена 18 889 ₽; HC: выгода больше цены; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить",
+      "screens": [
+        "data/screens/167/model-2.jpg"
+      ],
+      "comment": "Не нашлась цена: HC; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 44,
+      "seconds": 45,
       "pages_opened": 6,
       "change": "Требует проверки",
       "changes": []
@@ -2218,8 +2398,68 @@
       "comment": "Обход моделей: На https://belgee-vip.ru/ не нашлось ссылок на модели; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 21,
-      "pages_opened": 3,
+      "seconds": 13,
+      "pages_opened": 2,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 169,
+      "company": "ВипАвто Импортерский Чери",
+      "responsible": "",
+      "site": "vip-auto-tver.ru",
+      "brand": "Мультибренд",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://vip-auto-tver.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://vip-auto-tver.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
+      "status": "needs_check",
+      "seconds": 146,
+      "pages_opened": 4,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 174,
+      "company": "ГАРАНТ СОИСТ",
+      "responsible": "",
+      "site": "soueast-automarket.ru",
+      "brand": "Soueast",
+      "models": [
+        {
+          "model": "S06",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://soueast-automarket.ru/models/s06"
+        },
+        {
+          "model": "S07",
+          "price": 2999000,
+          "max_benefit": "-",
+          "source_url": "https://soueast-automarket.ru/models/s07"
+        },
+        {
+          "model": "S09",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://soueast-automarket.ru/models/s09"
+        }
+      ],
+      "screens": [
+        "data/screens/174/model-0.jpg"
+      ],
+      "comment": "Не нашлась цена: S06, S09; Собрано по общему шаблону движка TradeDealer",
+      "template": "TradeDealer",
+      "status": "needs_check",
+      "seconds": 40,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -2233,36 +2473,36 @@
         {
           "model": "T1 ГИБРИД",
           "price": "-",
-          "max_benefit": 4499900,
+          "max_benefit": 200000,
           "source_url": "https://jetour-automarket.ru/models/t1-hybrid"
         },
         {
           "model": "T1",
-          "price": 50000,
-          "max_benefit": 3699900,
+          "price": "-",
+          "max_benefit": 300000,
           "source_url": "https://jetour-automarket.ru/models/t1"
         },
         {
           "model": "T2",
-          "price": 50000,
-          "max_benefit": 4209000,
+          "price": "-",
+          "max_benefit": 440000,
           "source_url": "https://jetour-automarket.ru/models/t2"
         },
         {
           "model": "DASHING",
-          "price": 2529900,
-          "max_benefit": 2239900,
+          "price": "-",
+          "max_benefit": 600000,
           "source_url": "https://jetour-automarket.ru/models/dashing"
         },
         {
           "model": "X70+",
-          "price": 2649000,
-          "max_benefit": 2839000,
+          "price": "-",
+          "max_benefit": 560000,
           "source_url": "https://jetour-automarket.ru/models/x70plus"
         },
         {
           "model": "X90+",
-          "price": 3999000,
+          "price": "-",
           "max_benefit": 200000,
           "source_url": "https://jetour-automarket.ru/models/x90plus"
         }
@@ -2270,11 +2510,80 @@
       "screens": [
         "data/screens/175/model-0.jpg"
       ],
-      "comment": "T1: странная цена 50 000 ₽; T1: выгода больше цены; T2: странная цена 50 000 ₽; T2: выгода больше цены; X70+: выгода больше цены; Не нашлась цена: T1 ГИБРИД; Собрано по общему шаблону движка TradeDealer",
+      "comment": "Не нашлась цена: T1 ГИБРИД, T1, T2, DASHING, X70+, X90+; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 70,
-      "pages_opened": 8,
+      "seconds": 48,
+      "pages_opened": 7,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 176,
+      "company": "Митсубиши Ижевск промо",
+      "responsible": "",
+      "site": "promo.garant18.ru",
+      "brand": "Митсубиши",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://promo.garant18.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://promo.garant18.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
+      "status": "needs_check",
+      "seconds": 136,
+      "pages_opened": 4,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 179,
+      "company": "Дав Авто Лада Лендинг",
+      "responsible": "",
+      "site": "lada-davauto.ru",
+      "brand": "LADA",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://lada-davauto.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://lada-davauto.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
+      "status": "needs_check",
+      "seconds": 159,
+      "pages_opened": 4,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 181,
+      "company": "Дав Авто Джили Витрина",
+      "responsible": "",
+      "site": "cars.geely-davauto.ru",
+      "brand": "Geely",
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://cars.geely-davauto.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://cars.geely-davauto.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
+      "status": "needs_check",
+      "seconds": 170,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -2292,6 +2601,12 @@
           "source_url": "https://uni-demidich02.ru/model/uni-s-gen4"
         },
         {
+          "model": "UNI-Z",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://uni-demidich02.ru/model/uni-z"
+        },
+        {
           "model": "UNI-V",
           "price": 3259900,
           "max_benefit": "-",
@@ -2299,7 +2614,7 @@
         },
         {
           "model": "CHANGAN CS75PLUS NEW",
-          "price": 4099900,
+          "price": 3589900,
           "max_benefit": "-",
           "source_url": "https://demidich02-changanauto.ru/model/cs75plus-gen4"
         },
@@ -2382,12 +2697,14 @@
           "source_url": "https://demidich02-changanauto.ru/model/star-truck"
         }
       ],
-      "screens": [],
-      "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
+      "screens": [
+        "data/screens/187/model-1.jpg"
+      ],
+      "comment": "Не нашлась цена: UNI-Z; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 113,
-      "pages_opened": 20,
+      "seconds": 118,
+      "pages_opened": 21,
       "change": "Требует проверки",
       "changes": []
     },
@@ -2415,8 +2732,8 @@
       "comment": "Обход моделей: На https://demidich-tenetplus.ru/ не нашлось ссылок на модели; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 19,
-      "pages_opened": 3,
+      "seconds": 12,
+      "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
     },
@@ -2429,7 +2746,7 @@
       "models": [
         {
           "model": "CS75PLUS NEW",
-          "price": 4099900,
+          "price": 3589900,
           "max_benefit": "-",
           "source_url": "https://demidich02-changanauto.ru/model/cs75plus-gen4"
         },
@@ -2450,6 +2767,12 @@
           "price": 2379900,
           "max_benefit": "-",
           "source_url": "https://uni-demidich02.ru/model/uni-s-gen4"
+        },
+        {
+          "model": "UNI-Z",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://uni-demidich02.ru/model/uni-z"
         },
         {
           "model": "UNI-V",
@@ -2524,12 +2847,14 @@
           "source_url": "https://uni-demidich02.ru/model/uni-l"
         }
       ],
-      "screens": [],
-      "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
+      "screens": [
+        "data/screens/189/model-4.jpg"
+      ],
+      "comment": "Не нашлась цена: UNI-Z; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 108,
-      "pages_opened": 20,
+      "seconds": 124,
+      "pages_opened": 21,
       "change": "Требует проверки",
       "changes": []
     },
@@ -2542,7 +2867,7 @@
       "models": [
         {
           "model": "CS75PLUS NEW",
-          "price": 4099900,
+          "price": 3589900,
           "max_benefit": "-",
           "source_url": "https://demidich-changanauto.ru/model/cs75plus-gen4"
         },
@@ -2563,6 +2888,12 @@
           "price": 2379900,
           "max_benefit": "-",
           "source_url": "https://uni-demidich.ru/model/uni-s-gen4"
+        },
+        {
+          "model": "UNI-Z",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://uni-demidich.ru/model/uni-z"
         },
         {
           "model": "UNI-V",
@@ -2637,12 +2968,14 @@
           "source_url": "https://uni-demidich.ru/model/uni-l"
         }
       ],
-      "screens": [],
-      "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
+      "screens": [
+        "data/screens/190/model-4.jpg"
+      ],
+      "comment": "Не нашлась цена: UNI-Z; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 119,
-      "pages_opened": 20,
+      "seconds": 142,
+      "pages_opened": 21,
       "change": "Требует проверки",
       "changes": []
     },
@@ -2660,6 +2993,12 @@
           "source_url": "https://uni-demidich.ru/model/uni-s-gen4"
         },
         {
+          "model": "UNI-Z",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://uni-demidich.ru/model/uni-z"
+        },
+        {
           "model": "UNI-V",
           "price": 3259900,
           "max_benefit": "-",
@@ -2667,7 +3006,7 @@
         },
         {
           "model": "CHANGAN CS75PLUS NEW",
-          "price": 4099900,
+          "price": 3589900,
           "max_benefit": "-",
           "source_url": "https://demidich-changanauto.ru/model/cs75plus-gen4"
         },
@@ -2750,30 +3089,37 @@
           "source_url": "https://demidich-changanauto.ru/model/star-truck"
         }
       ],
-      "screens": [],
-      "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
+      "screens": [
+        "data/screens/191/model-1.jpg"
+      ],
+      "comment": "Не нашлась цена: UNI-Z; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 118,
-      "pages_opened": 20,
+      "seconds": 127,
+      "pages_opened": 21,
       "change": "Требует проверки",
       "changes": []
     },
     {
-      "id": 193,
-      "company": "Чери Импортерский",
+      "id": 199,
+      "company": "CHERY Демидыч",
       "responsible": "",
-      "site": "demidich-chery.ru",
+      "site": "demidich.ru",
       "brand": "Chery",
-      "models": [],
-      "screens": [
-        "data/screens/193/0.jpg"
+      "models": [
+        {
+          "model": "Весь сайт",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://demidich.ru"
+        }
       ],
-      "comment": "Модели не найдены; Обход моделей: На https://demidich-chery.ru/ не нашлось ссылок на модели; На странице https://demidich-chery.ru/ не нашлось ни одной модели; Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
+      "screens": [],
+      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://demidich.ru/ не нашлось ссылок на модели; ИИ не помог: ИИ ответил ошибкой 403; Собрано запасным шаблоном (движок: 1С-Битрикс), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
+      "template": "*",
       "status": "needs_check",
-      "seconds": 18,
-      "pages_opened": 3,
+      "seconds": 144,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -2807,7 +3153,7 @@
       "comment": "Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "ok",
-      "seconds": 46,
+      "seconds": 36,
       "pages_opened": 4,
       "change": "Изменилось",
       "changes": [
@@ -2972,7 +3318,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 61,
+      "seconds": 59,
       "pages_opened": 10,
       "change": "Первая проверка",
       "changes": [
@@ -3023,7 +3369,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 55,
+      "seconds": 56,
       "pages_opened": 7,
       "change": "Первая проверка",
       "changes": [
@@ -3060,7 +3406,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 61,
+      "seconds": 80,
       "pages_opened": 5,
       "change": "Первая проверка",
       "changes": [
@@ -3093,7 +3439,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 16,
+      "seconds": 15,
       "pages_opened": 4,
       "change": "Первая проверка",
       "changes": [
@@ -3144,7 +3490,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 42,
+      "seconds": 44,
       "pages_opened": 7,
       "change": "Первая проверка",
       "changes": [
@@ -3213,7 +3559,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 75,
+      "seconds": 63,
       "pages_opened": 10,
       "change": "Первая проверка",
       "changes": [
@@ -3270,7 +3616,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 56,
+      "seconds": 46,
       "pages_opened": 8,
       "change": "Первая проверка",
       "changes": [
@@ -3364,7 +3710,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 54,
+      "seconds": 57,
       "pages_opened": 8,
       "change": "Первая проверка",
       "changes": [
@@ -3421,7 +3767,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 60,
+      "seconds": 58,
       "pages_opened": 8,
       "change": "Первая проверка",
       "changes": [
@@ -3478,7 +3824,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 41,
+      "seconds": 50,
       "pages_opened": 8,
       "change": "Первая проверка",
       "changes": [
@@ -3523,7 +3869,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 95,
+      "seconds": 98,
       "pages_opened": 6,
       "change": "Первая проверка",
       "changes": [
@@ -3568,7 +3914,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 100,
+      "seconds": 102,
       "pages_opened": 6,
       "change": "Первая проверка",
       "changes": [
@@ -3613,7 +3959,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 96,
+      "seconds": 103,
       "pages_opened": 6,
       "change": "Первая проверка",
       "changes": [
@@ -3658,7 +4004,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 96,
+      "seconds": 104,
       "pages_opened": 6,
       "change": "Первая проверка",
       "changes": [
@@ -3703,7 +4049,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 101,
+      "seconds": 98,
       "pages_opened": 6,
       "change": "Первая проверка",
       "changes": [
@@ -3748,7 +4094,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 96,
+      "seconds": 97,
       "pages_opened": 6,
       "change": "Первая проверка",
       "changes": [
@@ -3793,7 +4139,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 96,
+      "seconds": 102,
       "pages_opened": 6,
       "change": "Первая проверка",
       "changes": [
@@ -3838,7 +4184,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 101,
+      "seconds": 102,
       "pages_opened": 6,
       "change": "Первая проверка",
       "changes": [
@@ -3901,7 +4247,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 142,
+      "seconds": 141,
       "pages_opened": 9,
       "change": "Первая проверка",
       "changes": [
@@ -3964,7 +4310,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 142,
+      "seconds": 141,
       "pages_opened": 9,
       "change": "Первая проверка",
       "changes": [
@@ -4027,7 +4373,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 138,
+      "seconds": 148,
       "pages_opened": 9,
       "change": "Первая проверка",
       "changes": [
@@ -4090,7 +4436,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 132,
+      "seconds": 141,
       "pages_opened": 9,
       "change": "Первая проверка",
       "changes": [
@@ -4153,7 +4499,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 149,
+      "seconds": 150,
       "pages_opened": 9,
       "change": "Первая проверка",
       "changes": [
@@ -4222,7 +4568,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 95,
+      "seconds": 87,
       "pages_opened": 10,
       "change": "Первая проверка",
       "changes": [
@@ -4291,62 +4637,11 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 91,
+      "seconds": 81,
       "pages_opened": 10,
       "change": "Первая проверка",
       "changes": [
         "Записано моделей: 8"
-      ]
-    },
-    {
-      "id": 90,
-      "company": "Вей Красноярск Новые автомобили",
-      "responsible": "",
-      "site": "gwm-wey-agat-krsk.ru",
-      "brand": "WEY",
-      "models": [
-        {
-          "model": "V9X",
-          "price": 9349000,
-          "max_benefit": "-",
-          "source_url": "https://gwm-wey-agat-krsk.ru/models/wey-v9x/"
-        },
-        {
-          "model": "05",
-          "price": 5699000,
-          "max_benefit": "-",
-          "source_url": "https://gwm-wey-agat-krsk.ru/models/wey-05/"
-        },
-        {
-          "model": "07",
-          "price": 6149000,
-          "max_benefit": "-",
-          "source_url": "https://gwm-wey-agat-krsk.ru/models/wey-07/"
-        },
-        {
-          "model": "80",
-          "price": 6449000,
-          "max_benefit": "-",
-          "source_url": "https://gwm-wey-agat-krsk.ru/models/wey-80/"
-        },
-        {
-          "model": "80 Лаундж",
-          "price": 8099000,
-          "max_benefit": "-",
-          "source_url": "https://gwm-wey-agat-krsk.ru/models/wey-80-lounge/"
-        }
-      ],
-      "screens": [
-        "data/screens/90/model-0.jpg"
-      ],
-      "comment": "Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 49,
-      "pages_opened": 7,
-      "change": "Первая проверка",
-      "changes": [
-        "Записано моделей: 5"
       ]
     },
     {
@@ -4411,7 +4706,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 89,
+      "seconds": 88,
       "pages_opened": 10,
       "change": "Первая проверка",
       "changes": [
@@ -4517,7 +4812,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 58,
+      "seconds": 69,
       "pages_opened": 5,
       "change": "Первая проверка",
       "changes": [
@@ -4554,7 +4849,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 58,
+      "seconds": 70,
       "pages_opened": 5,
       "change": "Первая проверка",
       "changes": [
@@ -4591,7 +4886,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 46,
+      "seconds": 58,
       "pages_opened": 5,
       "change": "Первая проверка",
       "changes": [
@@ -4628,7 +4923,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 57,
+      "seconds": 58,
       "pages_opened": 5,
       "change": "Первая проверка",
       "changes": [
@@ -4730,7 +5025,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 20,
+      "seconds": 31,
       "pages_opened": 4,
       "change": "Первая проверка",
       "changes": [
@@ -4799,8 +5094,8 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 92,
-      "pages_opened": 11,
+      "seconds": 87,
+      "pages_opened": 10,
       "change": "Первая проверка",
       "changes": [
         "Записано моделей: 8"
@@ -4856,11 +5151,48 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 51,
-      "pages_opened": 9,
+      "seconds": 48,
+      "pages_opened": 8,
       "change": "Первая проверка",
       "changes": [
         "Записано моделей: 6"
+      ]
+    },
+    {
+      "id": 109,
+      "company": "ОНЕГА ЧЕРИ",
+      "responsible": "",
+      "site": "chery-betaonego.ru",
+      "brand": "Chery",
+      "models": [
+        {
+          "model": "TIGGO 9",
+          "price": 3635000,
+          "max_benefit": "-",
+          "source_url": "https://chery-betaonego.ru/models/tiggo9/"
+        },
+        {
+          "model": "TIGGO 7L",
+          "price": 2685000,
+          "max_benefit": "-",
+          "source_url": "https://chery-betaonego.ru/models/tiggo7l/"
+        },
+        {
+          "model": "ARRIZO 8",
+          "price": 2499000,
+          "max_benefit": "-",
+          "source_url": "https://chery-betaonego.ru/models/arrizo8/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 73,
+      "pages_opened": 5,
+      "change": "Первая проверка",
+      "changes": [
+        "Записано моделей: 3"
       ]
     },
     {
@@ -4913,8 +5245,8 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 56,
-      "pages_opened": 9,
+      "seconds": 50,
+      "pages_opened": 8,
       "change": "Первая проверка",
       "changes": [
         "Записано моделей: 6"
@@ -4976,11 +5308,85 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 96,
-      "pages_opened": 10,
+      "seconds": 95,
+      "pages_opened": 9,
       "change": "Первая проверка",
       "changes": [
         "Записано моделей: 7"
+      ]
+    },
+    {
+      "id": 120,
+      "company": "Чери Пулково Основной сайт",
+      "responsible": "",
+      "site": "chery-beta-pulkovo.ru",
+      "brand": "Chery",
+      "models": [
+        {
+          "model": "TIGGO 9",
+          "price": 3635000,
+          "max_benefit": "-",
+          "source_url": "https://chery-beta-pulkovo.ru/models/tiggo9/"
+        },
+        {
+          "model": "TIGGO 7L",
+          "price": 2685000,
+          "max_benefit": "-",
+          "source_url": "https://chery-beta-pulkovo.ru/models/tiggo7l/"
+        },
+        {
+          "model": "ARRIZO 8",
+          "price": 2499000,
+          "max_benefit": "-",
+          "source_url": "https://chery-beta-pulkovo.ru/models/arrizo8/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 62,
+      "pages_opened": 5,
+      "change": "Первая проверка",
+      "changes": [
+        "Записано моделей: 3"
+      ]
+    },
+    {
+      "id": 129,
+      "company": "ЧЕРИ ЦЕНТР АМК ЮГ",
+      "responsible": "",
+      "site": "amkcentr-chery.ru",
+      "brand": "Chery",
+      "models": [
+        {
+          "model": "TIGGO 9",
+          "price": 3635000,
+          "max_benefit": "-",
+          "source_url": "https://amkcentr-chery.ru/models/tiggo9/"
+        },
+        {
+          "model": "TIGGO 7L",
+          "price": 2685000,
+          "max_benefit": "-",
+          "source_url": "https://amkcentr-chery.ru/models/tiggo7l/"
+        },
+        {
+          "model": "ARRIZO 8",
+          "price": 2499000,
+          "max_benefit": "-",
+          "source_url": "https://amkcentr-chery.ru/models/arrizo8/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 49,
+      "pages_opened": 5,
+      "change": "Первая проверка",
+      "changes": [
+        "Записано моделей: 3"
       ]
     },
     {
@@ -5033,8 +5439,8 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 43,
-      "pages_opened": 9,
+      "seconds": 46,
+      "pages_opened": 8,
       "change": "Первая проверка",
       "changes": [
         "Записано моделей: 6"
@@ -5091,10 +5497,47 @@
       "template": "Perxis",
       "status": "ok",
       "seconds": 48,
-      "pages_opened": 9,
+      "pages_opened": 8,
       "change": "Первая проверка",
       "changes": [
         "Записано моделей: 6"
+      ]
+    },
+    {
+      "id": 140,
+      "company": "АНТИКОР-СЕРВИС ЧЕРИ",
+      "responsible": "",
+      "site": "antikorservis-chery.ru",
+      "brand": "Chery",
+      "models": [
+        {
+          "model": "TIGGO 9",
+          "price": 3635000,
+          "max_benefit": "-",
+          "source_url": "https://antikorservis-chery.ru/models/tiggo9/"
+        },
+        {
+          "model": "TIGGO 7L",
+          "price": 2685000,
+          "max_benefit": "-",
+          "source_url": "https://antikorservis-chery.ru/models/tiggo7l/"
+        },
+        {
+          "model": "ARRIZO 8",
+          "price": 2499000,
+          "max_benefit": "-",
+          "source_url": "https://antikorservis-chery.ru/models/arrizo8/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 60,
+      "pages_opened": 5,
+      "change": "Первая проверка",
+      "changes": [
+        "Записано моделей: 3"
       ]
     },
     {
@@ -5141,8 +5584,8 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 48,
-      "pages_opened": 8,
+      "seconds": 34,
+      "pages_opened": 7,
       "change": "Первая проверка",
       "changes": [
         "Записано моделей: 5"
@@ -5210,11 +5653,48 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 81,
-      "pages_opened": 11,
+      "seconds": 62,
+      "pages_opened": 10,
       "change": "Первая проверка",
       "changes": [
         "Записано моделей: 8"
+      ]
+    },
+    {
+      "id": 148,
+      "company": "Эстео Артекс",
+      "responsible": "",
+      "site": "artex-esteo.ru",
+      "brand": "ESTEO",
+      "models": [
+        {
+          "model": "ET8",
+          "price": 7690000,
+          "max_benefit": "-",
+          "source_url": "https://artex-esteo.ru/exlantix/et8/"
+        },
+        {
+          "model": "ET",
+          "price": 6990000,
+          "max_benefit": "-",
+          "source_url": "https://artex-esteo.ru/exlantix/et/"
+        },
+        {
+          "model": "ES",
+          "price": 5670000,
+          "max_benefit": "-",
+          "source_url": "https://artex-esteo.ru/exlantix/es/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 48,
+      "pages_opened": 5,
+      "change": "Первая проверка",
+      "changes": [
+        "Записано моделей: 3"
       ]
     },
     {
@@ -5279,44 +5759,118 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 97,
-      "pages_opened": 11,
+      "seconds": 86,
+      "pages_opened": 10,
       "change": "Первая проверка",
       "changes": [
         "Записано моделей: 8"
       ]
     },
     {
-      "id": 151,
-      "company": "БОЛИВАР EVOLUTE",
+      "id": 150,
+      "company": "Барс Чери Омск",
       "responsible": "",
-      "site": "evolute-bolivar.ru",
-      "brand": "EVOLUTE",
+      "site": "chery-bars.ru",
+      "brand": "Chery",
       "models": [
         {
-          "model": "Обновленный EVOLUTE i‑JOY",
-          "price": 2540000,
-          "max_benefit": 2540000,
-          "source_url": "https://evolute-bolivar.ru/models/i-joy-new"
-        },
-        {
-          "model": "Гибридный кроссовер EVOLUTE I-SPACE",
-          "price": 2899000,
-          "max_benefit": 546000,
-          "source_url": "https://evolute-bolivar.ru/models/i-space-new"
-        },
-        {
-          "model": "Новый i‑SKY",
-          "price": 3255000,
+          "model": "TIGGO 9",
+          "price": 3635000,
           "max_benefit": "-",
-          "source_url": "https://evolute-bolivar.ru/models/i-sky-new"
+          "source_url": "https://chery-bars.ru/models/tiggo9/"
+        },
+        {
+          "model": "TIGGO 7L",
+          "price": 2685000,
+          "max_benefit": "-",
+          "source_url": "https://chery-bars.ru/models/tiggo7l/"
+        },
+        {
+          "model": "ARRIZO 8",
+          "price": 2499000,
+          "max_benefit": "-",
+          "source_url": "https://chery-bars.ru/models/arrizo8/"
         }
       ],
       "screens": [],
-      "comment": "Собрано по общему шаблону движка TradeDealer",
-      "template": "TradeDealer",
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
       "status": "ok",
-      "seconds": 35,
+      "seconds": 69,
+      "pages_opened": 5,
+      "change": "Первая проверка",
+      "changes": [
+        "Записано моделей: 3"
+      ]
+    },
+    {
+      "id": 155,
+      "company": "БОЛИВАР ESTEO",
+      "responsible": "",
+      "site": "uspehauto-esteo.ru",
+      "brand": "ESTEO",
+      "models": [
+        {
+          "model": "ET8",
+          "price": 7690000,
+          "max_benefit": "-",
+          "source_url": "https://uspehauto-esteo.ru/exlantix/et8/"
+        },
+        {
+          "model": "ET",
+          "price": 6990000,
+          "max_benefit": "-",
+          "source_url": "https://uspehauto-esteo.ru/exlantix/et/"
+        },
+        {
+          "model": "ES",
+          "price": 5670000,
+          "max_benefit": "-",
+          "source_url": "https://uspehauto-esteo.ru/exlantix/es/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 48,
+      "pages_opened": 5,
+      "change": "Первая проверка",
+      "changes": [
+        "Записано моделей: 3"
+      ]
+    },
+    {
+      "id": 166,
+      "company": "Vikingi-chery.ru Тольятти",
+      "responsible": "",
+      "site": "vikingi-chery.ru",
+      "brand": "Chery",
+      "models": [
+        {
+          "model": "TIGGO 9",
+          "price": 3635000,
+          "max_benefit": "-",
+          "source_url": "https://vikingi-chery.ru/models/tiggo9/"
+        },
+        {
+          "model": "TIGGO 7L",
+          "price": 2685000,
+          "max_benefit": "-",
+          "source_url": "https://vikingi-chery.ru/models/tiggo7l/"
+        },
+        {
+          "model": "ARRIZO 8",
+          "price": 2499000,
+          "max_benefit": "-",
+          "source_url": "https://vikingi-chery.ru/models/arrizo8/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 61,
       "pages_opened": 5,
       "change": "Первая проверка",
       "changes": [
@@ -5385,48 +5939,11 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 68,
-      "pages_opened": 11,
+      "seconds": 65,
+      "pages_opened": 10,
       "change": "Первая проверка",
       "changes": [
         "Записано моделей: 8"
-      ]
-    },
-    {
-      "id": 174,
-      "company": "ГАРАНТ СОИСТ",
-      "responsible": "",
-      "site": "soueast-automarket.ru",
-      "brand": "Soueast",
-      "models": [
-        {
-          "model": "S06",
-          "price": 2589000,
-          "max_benefit": 2589000,
-          "source_url": "https://soueast-automarket.ru/models/s06"
-        },
-        {
-          "model": "S07",
-          "price": 2999000,
-          "max_benefit": 2999000,
-          "source_url": "https://soueast-automarket.ru/models/s07"
-        },
-        {
-          "model": "S09",
-          "price": 3899000,
-          "max_benefit": "-",
-          "source_url": "https://soueast-automarket.ru/models/s09"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано по общему шаблону движка TradeDealer",
-      "template": "TradeDealer",
-      "status": "ok",
-      "seconds": 68,
-      "pages_opened": 5,
-      "change": "Первая проверка",
-      "changes": [
-        "Записано моделей: 3"
       ]
     },
     {
@@ -5491,8 +6008,8 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 169,
-      "pages_opened": 11,
+      "seconds": 151,
+      "pages_opened": 10,
       "change": "Первая проверка",
       "changes": [
         "Записано моделей: 8"
@@ -5548,11 +6065,48 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 48,
-      "pages_opened": 9,
+      "seconds": 42,
+      "pages_opened": 8,
       "change": "Первая проверка",
       "changes": [
         "Записано моделей: 6"
+      ]
+    },
+    {
+      "id": 193,
+      "company": "Чери Импортерский",
+      "responsible": "",
+      "site": "demidich-chery.ru",
+      "brand": "Chery",
+      "models": [
+        {
+          "model": "TIGGO 9",
+          "price": 3635000,
+          "max_benefit": "-",
+          "source_url": "https://demidich-chery.ru/models/tiggo9/"
+        },
+        {
+          "model": "TIGGO 7L",
+          "price": 2685000,
+          "max_benefit": "-",
+          "source_url": "https://demidich-chery.ru/models/tiggo7l/"
+        },
+        {
+          "model": "ARRIZO 8",
+          "price": 2499000,
+          "max_benefit": "-",
+          "source_url": "https://demidich-chery.ru/models/arrizo8/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 59,
+      "pages_opened": 5,
+      "change": "Первая проверка",
+      "changes": [
+        "Записано моделей: 3"
       ]
     },
     {
@@ -5611,8 +6165,8 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 113,
-      "pages_opened": 10,
+      "seconds": 88,
+      "pages_opened": 9,
       "change": "Первая проверка",
       "changes": [
         "Записано моделей: 7"
@@ -5736,7 +6290,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 51,
+      "seconds": 53,
       "pages_opened": 10,
       "change": "Не изменилось",
       "changes": [],
@@ -5773,6 +6327,36 @@
       "changes": []
     },
     {
+      "id": 25,
+      "company": "Hyundai Автодель",
+      "responsible": "",
+      "site": "hyundai-avtocenter.ru",
+      "brand": "Hyundai",
+      "models": [],
+      "screens": [],
+      "comment": "Для движка «1С-Битрикс» ещё нет шаблона, запасной не нашёл модели",
+      "status": "no_scenario",
+      "seconds": 179,
+      "pages_opened": 4,
+      "change": "Нет сценария",
+      "changes": []
+    },
+    {
+      "id": 26,
+      "company": "Гак Автоимпорт Лендинг Рязань",
+      "responsible": "",
+      "site": "sale.gac-autoimport.ru",
+      "brand": "GAC",
+      "models": [],
+      "screens": [],
+      "comment": "Для движка «Не определён» ещё нет шаблона, запасной не нашёл модели",
+      "status": "no_scenario",
+      "seconds": 180,
+      "pages_opened": 4,
+      "change": "Нет сценария",
+      "changes": []
+    },
+    {
       "id": 39,
       "company": "ЛАДА ДЮК и К",
       "responsible": "",
@@ -5803,92 +6387,17 @@
       "changes": []
     },
     {
-      "id": 112,
-      "company": "ОНЕГА БЕСТЮН",
-      "responsible": "",
-      "site": "bestune-betaonego.ru",
-      "brand": "Bestune",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Nuxt» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 22,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 114,
-      "company": "ПУЛКОВО ЖАК",
-      "responsible": "",
-      "site": "jac-beta.ru",
-      "brand": "JAC",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Nuxt» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 24,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 116,
-      "company": "ЧЕРИ ЦЕНТР ПУЛКОВО Лендинг 2",
-      "responsible": "",
-      "site": "chery-center-pulkovo.ru",
-      "brand": "Chery",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Creatium» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 7,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 117,
-      "company": "ЧЕРИ ЦЕНТР ПУЛКОВО Лендинг",
-      "responsible": "",
-      "site": "chery-center-spb.ru",
-      "brand": "Chery",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Не определён» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 19,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
       "id": 119,
       "company": "SWM ПУЛКОВО ЛЕНДИНГ",
       "responsible": "",
       "site": "swm-beta-kudrovo.tilda.ws",
-      "brand": "Chery",
+      "brand": "SWM",
       "models": [],
       "screens": [],
-      "comment": "Для движка «Tilda» ещё нет шаблона, запасной не нашёл модели",
+      "comment": "Для сайта ещё нет ни сценария, ни шаблона движка",
       "status": "no_scenario",
-      "seconds": 11,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 121,
-      "company": "ЧЕРИ ПУЛКОВО Санкт-Петербург",
-      "responsible": "",
-      "site": "chery-spb-pulkovo.ru",
-      "brand": "Chery",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Не определён» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 22,
-      "pages_opened": 2,
+      "seconds": 0,
+      "pages_opened": 0,
       "change": "Нет сценария",
       "changes": []
     },
@@ -5900,10 +6409,10 @@
       "brand": "Алфавит плюс",
       "models": [],
       "screens": [],
-      "comment": "Для движка «Tilda» ещё нет шаблона, запасной не нашёл модели",
+      "comment": "Для сайта ещё нет ни сценария, ни шаблона движка",
       "status": "no_scenario",
-      "seconds": 35,
-      "pages_opened": 2,
+      "seconds": 0,
+      "pages_opened": 0,
       "change": "Нет сценария",
       "changes": []
     },
@@ -5915,70 +6424,10 @@
       "brand": "Застройщик",
       "models": [],
       "screens": [],
-      "comment": "Для движка «не определён» ещё нет шаблона, запасной не нашёл модели",
+      "comment": "Для движка «1С-Битрикс» ещё нет шаблона, запасной не нашёл модели",
       "status": "no_scenario",
-      "seconds": 90,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 124,
-      "company": "АМ ГРУПП ЗДАНИЯ",
-      "responsible": "",
-      "site": "amg-commerce.ru",
-      "brand": "Застройщик",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Не определён» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 16,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 125,
-      "company": "ЛИДЕР ТОППИНГ",
-      "responsible": "",
-      "site": "lider-topping.ru",
-      "brand": "Застройщик",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Не определён» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 15,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 126,
-      "company": "АМ ГРУПП ФУНДАМЕНТ",
-      "responsible": "",
-      "site": "am-fundament.ru",
-      "brand": "Застройщик",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Не определён» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 20,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 127,
-      "company": "АМ ГРУПП РЕМОНТ",
-      "responsible": "",
-      "site": "amg-remont.ru",
-      "brand": "Застройщик",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Не определён» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 17,
-      "pages_opened": 2,
+      "seconds": 178,
+      "pages_opened": 4,
       "change": "Нет сценария",
       "changes": []
     },
@@ -5990,10 +6439,10 @@
       "brand": "Застройщик",
       "models": [],
       "screens": [],
-      "comment": "Для движка «Tilda» ещё нет шаблона, запасной не нашёл модели",
+      "comment": "Для сайта ещё нет ни сценария, ни шаблона движка",
       "status": "no_scenario",
-      "seconds": 21,
-      "pages_opened": 2,
+      "seconds": 0,
+      "pages_opened": 0,
       "change": "Нет сценария",
       "changes": []
     },
@@ -6005,10 +6454,10 @@
       "brand": "TENET",
       "models": [],
       "screens": [],
-      "comment": "Для движка «Tilda» ещё нет шаблона, запасной не нашёл модели",
+      "comment": "Для сайта ещё нет ни сценария, ни шаблона движка",
       "status": "no_scenario",
-      "seconds": 55,
-      "pages_opened": 2,
+      "seconds": 0,
+      "pages_opened": 0,
       "change": "Нет сценария",
       "changes": []
     },
@@ -6020,190 +6469,10 @@
       "brand": "LADA",
       "models": [],
       "screens": [],
-      "comment": "Для движка «Tilda» ещё нет шаблона, запасной не нашёл модели",
+      "comment": "Для сайта ещё нет ни сценария, ни шаблона движка",
       "status": "no_scenario",
-      "seconds": 22,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 137,
-      "company": "[ct]АМР чат-лендинг Саратов",
-      "responsible": "",
-      "site": "jetour-64.ru",
-      "brand": "Jetour",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Не определён» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 17,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 152,
-      "company": "БОЛИВАР VOYAH Лендинг",
-      "responsible": "",
-      "site": "sales-voyah-bolivar.ru",
-      "brand": "VOYAH",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Не определён» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 10,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 154,
-      "company": "БОЛИВАР ESTEO Лендинг",
-      "responsible": "",
-      "site": "sales-uspehauto-esteo.ru",
-      "brand": "ESTEO",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Не определён» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 9,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 159,
-      "company": "TCM Вилочные погрузчики",
-      "responsible": "",
-      "site": "tcm-russia.ru",
-      "brand": "Спецтехника",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Joomla» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 16,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 160,
-      "company": "HANGCHA Погрузчики",
-      "responsible": "",
-      "site": "hc-russia.ru",
-      "brand": "Спецтехника",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Joomla» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 40,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 161,
-      "company": "Тракторы Великан",
-      "responsible": "",
-      "site": "traktor-velikan.ru",
-      "brand": "Спецтехника",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Joomla» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 25,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 162,
-      "company": "MTZ Спецтехника Великан",
-      "responsible": "",
-      "site": "mtz.ru",
-      "brand": "Спецтехника",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Joomla» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 24,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 163,
-      "company": "Чанган ИЗМАЙЛОВО",
-      "responsible": "",
-      "site": "sales.izmailovo-changanauto.ru",
-      "brand": "Changan",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Не определён» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 15,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 169,
-      "company": "ВипАвто Импортерский Чери",
-      "responsible": "",
-      "site": "vip-auto-tver.ru",
-      "brand": "Chery",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Nuxt» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 13,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 176,
-      "company": "Митсубиши Ижевск промо",
-      "responsible": "",
-      "site": "promo.garant18.ru",
-      "brand": "Митсубиши",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Nuxt» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 8,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 179,
-      "company": "Дав Авто Лада Лендинг",
-      "responsible": "",
-      "site": "lada-davauto.ru",
-      "brand": "LADA",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Nuxt» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 24,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 181,
-      "company": "Дав Авто Джили Витрина",
-      "responsible": "",
-      "site": "cars.geely-davauto.ru",
-      "brand": "Geely",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «Не определён» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 29,
-      "pages_opened": 2,
+      "seconds": 0,
+      "pages_opened": 0,
       "change": "Нет сценария",
       "changes": []
     },
@@ -6215,10 +6484,10 @@
       "brand": "Geely",
       "models": [],
       "screens": [],
-      "comment": "Для движка «Tilda» ещё нет шаблона, запасной не нашёл модели",
+      "comment": "Для сайта ещё нет ни сценария, ни шаблона движка",
       "status": "no_scenario",
-      "seconds": 34,
-      "pages_opened": 2,
+      "seconds": 0,
+      "pages_opened": 0,
       "change": "Нет сценария",
       "changes": []
     },
@@ -6230,10 +6499,10 @@
       "brand": "сайт",
       "models": [],
       "screens": [],
-      "comment": "Для движка «Tilda» ещё нет шаблона, запасной не нашёл модели",
+      "comment": "Для сайта ещё нет ни сценария, ни шаблона движка",
       "status": "no_scenario",
-      "seconds": 19,
-      "pages_opened": 2,
+      "seconds": 0,
+      "pages_opened": 0,
       "change": "Нет сценария",
       "changes": []
     },
@@ -6245,10 +6514,10 @@
       "brand": "Sollers",
       "models": [],
       "screens": [],
-      "comment": "Для движка «Tilda» ещё нет шаблона, запасной не нашёл модели",
+      "comment": "Для сайта ещё нет ни сценария, ни шаблона движка",
       "status": "no_scenario",
-      "seconds": 15,
-      "pages_opened": 2,
+      "seconds": 0,
+      "pages_opened": 0,
       "change": "Нет сценария",
       "changes": []
     },
@@ -6260,10 +6529,10 @@
       "brand": "UNI",
       "models": [],
       "screens": [],
-      "comment": "Для движка «Tilda» ещё нет шаблона, запасной не нашёл модели",
+      "comment": "Для сайта ещё нет ни сценария, ни шаблона движка",
       "status": "no_scenario",
-      "seconds": 34,
-      "pages_opened": 2,
+      "seconds": 0,
+      "pages_opened": 0,
       "change": "Нет сценария",
       "changes": []
     },
@@ -6275,10 +6544,10 @@
       "brand": "TENET",
       "models": [],
       "screens": [],
-      "comment": "Для движка «Tilda» ещё нет шаблона, запасной не нашёл модели",
+      "comment": "Для сайта ещё нет ни сценария, ни шаблона движка",
       "status": "no_scenario",
-      "seconds": 12,
-      "pages_opened": 2,
+      "seconds": 0,
+      "pages_opened": 0,
       "change": "Нет сценария",
       "changes": []
     },
@@ -6290,25 +6559,10 @@
       "brand": "Chery",
       "models": [],
       "screens": [],
-      "comment": "Для движка «Tilda» ещё нет шаблона, запасной не нашёл модели",
+      "comment": "Для сайта ещё нет ни сценария, ни шаблона движка",
       "status": "no_scenario",
-      "seconds": 13,
-      "pages_opened": 2,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 199,
-      "company": "CHERY Демидыч",
-      "responsible": "",
-      "site": "demidich.ru",
-      "brand": "Chery",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «1С-Битрикс» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 15,
-      "pages_opened": 2,
+      "seconds": 0,
+      "pages_opened": 0,
       "change": "Нет сценария",
       "changes": []
     },
@@ -6320,10 +6574,10 @@
       "brand": "JAC",
       "models": [],
       "screens": [],
-      "comment": "Для движка «Tilda» ещё нет шаблона, запасной не нашёл модели",
+      "comment": "Для сайта ещё нет ни сценария, ни шаблона движка",
       "status": "no_scenario",
-      "seconds": 12,
-      "pages_opened": 2,
+      "seconds": 0,
+      "pages_opened": 0,
       "change": "Нет сценария",
       "changes": []
     },
@@ -6335,10 +6589,10 @@
       "brand": "Changan",
       "models": [],
       "screens": [],
-      "comment": "Для движка «Tilda» ещё нет шаблона, запасной не нашёл модели",
+      "comment": "Для сайта ещё нет ни сценария, ни шаблона движка",
       "status": "no_scenario",
-      "seconds": 34,
-      "pages_opened": 2,
+      "seconds": 0,
+      "pages_opened": 0,
       "change": "Нет сценария",
       "changes": []
     }
