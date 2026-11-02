@@ -3,9 +3,9 @@ import { useHistory } from 'react-router-dom';
 import {
   IonContent, IonIcon, IonPage, IonRefresher, IonRefresherContent, IonSpinner, useIonAlert, useIonToast,
 } from '@ionic/react';
-import { play, keyOutline, alertCircle, partlySunny, lockClosed, gridOutline, openOutline } from 'ionicons/icons';
+import { play, keyOutline, alertCircle, lockClosed, gridOutline, openOutline } from 'ionicons/icons';
 import { useApp } from '../lib/AppContext';
-import { ATTENTION, greeting, timeAgo } from '../lib/status';
+import { ATTENTION, timeAgo } from '../lib/status';
 import { HEALTH_PROBLEMS, JOBS, KONGET_PROBLEMS } from '../lib/jobs';
 import { estimateSeconds, progressInfo } from '../lib/estimate';
 
@@ -26,7 +26,7 @@ function resultOf(job, report, run) {
   const count = (list) => sites.filter((s) => list.includes(s[job.field])).length;
   if (job.key === 'health') {
     const bad = count(HEALTH_PROBLEMS);
-    return { main: `Работают ${sites.length - bad} из ${sites.length}`, bad: bad ? `Не работают: ${bad}` : '', when: report.checked_at };
+    return { main: `Работают ${sites.length - bad} из ${sites.length}`, bad: bad ? `Нужно посмотреть: ${bad}` : '', when: report.checked_at };
   }
   if (job.key === 'konget') {
     const ok = count(['Скрипт есть']);
@@ -102,9 +102,7 @@ function JobCard({ job, index }) {
   };
 
   return (
-    <section className={`job-card ${running ? 'is-running' : ''}`}
-      style={{ background: `linear-gradient(135deg, ${job.gradient[0]}, ${job.gradient[1]})` }}>
-      <div className="hero-glow" />
+    <section className={`job-card ${running ? 'is-running' : ''}`}>
       <div className="job-head">
         <span className="job-num">{index + 1}</span>
         <span className="job-icon"><IonIcon icon={job.icon} /></span>
@@ -121,9 +119,8 @@ function JobCard({ job, index }) {
         </span>
       </div>
 
-      <button className={`big-btn ${running ? 'is-stop' : ''}`} onClick={onPress} disabled={isStopping}
-        style={{ color: job.gradient[0] }}>
-        <span className="big-btn-icon" style={{ background: `linear-gradient(135deg, ${job.gradient[0]}, ${job.gradient[1]})` }}>
+      <button className={`big-btn ${running ? 'is-stop' : ''}`} onClick={onPress} disabled={isStopping}>
+        <span className="big-btn-icon">
           {running ? <IonSpinner name="crescent" /> : <IonIcon icon={settings.token ? play : keyOutline} />}
         </span>
         <span className="big-btn-text">
@@ -151,8 +148,8 @@ export default function Home() {
 
         <div className="page wide">
           <header className="greet">
-            <div className="greet-small"><IonIcon icon={partlySunny} /> УТП Конгет</div>
-            <h1>{greeting()}!</h1>
+            <h1>УТП Конгет</h1>
+            <div className="greet-small">Проверка сайтов дилеров</div>
           </header>
 
           {!settings.token && (

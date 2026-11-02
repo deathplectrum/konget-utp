@@ -6,8 +6,9 @@ export const HEALTH = {
   slow: 'Работает медленно',
   stub: 'Заглушка',
   down: 'Не работает',
+  manual: 'Проверить вручную',
 };
-export const HEALTH_ORDER = [HEALTH.down, HEALTH.stub, HEALTH.slow, HEALTH.ok];
+export const HEALTH_ORDER = [HEALTH.down, HEALTH.manual, HEALTH.stub, HEALTH.slow, HEALTH.ok];
 
 export const KONGET = {
   ok: 'Скрипт есть',
@@ -38,16 +39,36 @@ const STUB = [
 const BLOCKED = /web\s+page\s+blocked|access\s+denied|403\s+forbidden|доступ\s+(запрещ[её]н|ограничен)|подтвердите,?\s+что\s+вы\s+не\s+робот|checking\s+your\s+browser/i;
 
 // Итог проверки сайта по тому, что вернул браузер.
-export function healthVerdict({ error, status, seconds, text = '', title = '' }) {
-  if (error) return { health: HEALTH.down, reason: error };
+// Ошибки, после которых точно ясно, что сайт не работает: домена нет или сервер сам отказал.
+// Остальное (долго не отвечал, сертификат, обрыв) может быть закрытым доступом из-за рубежа.
+export const SURE_DOWN = /ERR_NAME_NOT_RESOLVED|ERR_CONNECTION_REFUSED|ERR_ADDRESS_UNREACHABLE/;
+
+// Основной домен адреса: srt.agat.lada.ru и lada.ru считаем одним сайтом, agat.ru и lada.ru разными.
+export function baseDomain(address = '') {
+  let h = String(address).trim();
+  try { h = new URL(/^https?:/i.test(h) ? h : `https://${h}`).hostname; } catch { /* оставляем как есть */ }
+  return h.toLowerCase().split('.').slice(-2).join('.');
+}
+
+export function healthVerdict({ error, status, seconds, text = '', title = '', site = '', finalUrl = '' }) {
+  if (error) {
+    if (SURE_DOWN.test(error)) return { health: HEALTH.down, reason: error };
+    return { health: HEALTH.manual, reason: `Не открылся с серверов проверки (${error}). Людям сайт может открываться, проверьте вручную` };
+  }
   if (BLOCKED.test(`${title}\n${text.slice(0, 2000)}`)) {
-    return { health: HEALTH.down, reason: 'Защита сайта не пустила проверку. Людям сайт может открываться, проверьте вручную' };
+    return { health: HEALTH.manual, reason: 'Защита сайта не пустила проверку. Людям сайт может открываться, проверьте вручную' };
   }
   if (status >= 400) return { health: HEALTH.down, reason: `Сайт ответил ошибкой ${status}` };
+  if (site && finalUrl && baseDomain(site) !== baseDomain(finalUrl)) {
+    let to = finalUrl;
+    try { to = new URL(finalUrl).hostname; } catch { /* как есть */ }
+    return { health: HEALTH.manual, reason: `Адрес перенаправляет на другой сайт: ${to}. Проверьте вручную` };
+  }
   const all = `${title}\n${text}`;
   const stub = STUB.find((re) => re.test(all));
   if (stub) return { health: HEALTH.stub, reason: `На странице: «${all.match(stub)[0]}»` };
   if (text.replace(/\s+/g, ' ').trim().length < MIN_TEXT) return { health: HEALTH.stub, reason: 'Страница почти пустая' };
+  if (!title.trim()) return { health: HEALTH.manual, reason: 'У страницы нет заголовка: возможно, это проверка на робота. Проверьте вручную' };
   if (seconds > SLOW_SECONDS) return { health: HEALTH.slow, reason: `Открывался ${Math.round(seconds)} с` };
   return { health: HEALTH.ok, reason: '' };
 }

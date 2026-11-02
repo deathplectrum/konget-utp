@@ -6,7 +6,7 @@
 
 import { chromium } from 'playwright';
 import {
-  HEALTH_ORDER, changedSince, countBy, detectEngine, healthVerdict, sortBy,
+  HEALTH_ORDER, SURE_DOWN, changedSince, countBy, detectEngine, healthVerdict, sortBy,
 } from './checks.mjs';
 import {
   argValue, keepUnchecked, loadSites, log, previousOf, runQueue, siteBase, siteUrl, store,
@@ -14,13 +14,14 @@ import {
 
 const PARALLEL = Number(process.env.PARALLEL) || 6;
 const TIMEOUT = 30_000;
+const RETRY_TIMEOUT = 60_000;
 
-async function checkSite(browser, site) {
+async function checkOnce(browser, site, timeout) {
   const context = await browser.newContext({ locale: 'ru-RU', viewport: { width: 1366, height: 900 } });
   const page = await context.newPage();
   const started = Date.now();
   try {
-    const res = await page.goto(siteUrl(site), { waitUntil: 'domcontentloaded', timeout: TIMEOUT });
+    const res = await page.goto(siteUrl(site), { waitUntil: 'domcontentloaded', timeout });
     const seconds = (Date.now() - started) / 1000;
     await page.waitForLoadState('load', { timeout: 10_000 }).catch(() => {});
     const text = await page.evaluate(() => document.body?.innerText || '').catch(() => '');
@@ -33,6 +34,13 @@ async function checkSite(browser, site) {
   } finally {
     await context.close();
   }
+}
+
+// Если сайт не ответил, но это может быть временным или закрытым доступом, пробуем ещё раз, подольше.
+async function checkSite(browser, site) {
+  const first = await checkOnce(browser, site, TIMEOUT);
+  if (!first.error || SURE_DOWN.test(first.error)) return first;
+  return checkOnce(browser, site, RETRY_TIMEOUT);
 }
 
 async function main() {
@@ -66,7 +74,7 @@ async function main() {
   await runQueue(sites, PARALLEL, async (site) => {
     const started = Date.now();
     const raw = await checkSite(browser, site);
-    const verdict = healthVerdict(raw);
+    const verdict = healthVerdict({ ...raw, site: site.site, finalUrl: raw.final_url });
     const res = {
       ...siteBase(site),
       ...verdict,

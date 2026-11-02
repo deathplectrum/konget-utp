@@ -347,3 +347,36 @@ ion-alert.nice-alert .alert-button.alert-button-role-destructive { background: v
 .sheet-link > ion-icon:first-child { font-size: 26px; color: #1e8e3e; }
 .sheet-link span { display: flex; flex-direction: column; flex: 1; }
 .sheet-link small { color: var(--muted); font-size: 13px; }
+
+/* Спокойное оформление: белые карточки, один сине-зелёный цвет на всё приложение. */
+:root { --brand-a: #2563eb; --brand-b: #0d9488; --brand: linear-gradient(135deg, var(--brand-a), var(--brand-b)); }
+ion-content.app-bg { --background: var(--bg); }
+:root { --bg: #f5f7fb; --shadow: 0 1px 2px rgba(15, 23, 42, 0.05), 0 6px 18px rgba(15, 23, 42, 0.06); }
+@media (prefers-color-scheme: dark) { :root { --bg: #0f1420; --card: #182030; --shadow: 0 1px 2px rgba(0, 0, 0, 0.3); } }
+.greet { padding: 4px 4px 18px; }
+.greet h1 { font-size: 28px; }
+.greet-small { margin-top: 2px; font-size: 15px; font-weight: 500; }
+.job-grid { gap: 16px; }
+.job-card {
+  background: var(--card); color: var(--text); border-radius: 22px; padding: 20px;
+  box-shadow: var(--shadow); border: 1px solid var(--line);
+}
+.job-num { width: 34px; height: 34px; border-radius: 12px; background: var(--brand); color: #fff; font-size: 15px; }
+.job-icon { font-size: 26px; color: var(--brand-a); opacity: 0.55; }
+.job-title { font-size: 20px; margin: 14px 0 6px; }
+.job-about { color: var(--muted); opacity: 1; font-size: 14px; }
+.job-result { background: var(--bg); color: var(--text); border-radius: 14px; padding: 12px 14px; margin-top: 16px; }
+.job-result b { font-size: 15.5px; }
+.job-result small { color: var(--muted); opacity: 1; }
+.job-result .job-bad { color: var(--amber); }
+.job-card .big-btn {
+  height: 52px; margin-top: 14px; border-radius: 14px; background: var(--brand); color: #fff; box-shadow: none; font-size: 16.5px;
+}
+.job-card .big-btn.is-stop { background: var(--gray-bg); color: var(--text); }
+.job-card .big-btn-icon { width: 28px; height: 28px; background: rgba(255, 255, 255, 0.22); animation: none !important; font-size: 15px; }
+.job-card .big-btn.is-stop .big-btn-icon { background: var(--line); }
+.job-card .big-btn.is-stop .big-btn-icon ion-spinner { color: var(--brand-a); }
+.job-card .progress { background: var(--line); height: 5px; }
+.job-card .progress span { background: var(--brand); }
+.sheet-link { border: 1px solid var(--line); border-radius: 18px; }
+:root { --ion-color-primary: #2563eb; --ion-color-primary-rgb: 37, 99, 235; --ion-color-primary-shade: #2159cf; --ion-color-primary-tint: #3b74ee; }
