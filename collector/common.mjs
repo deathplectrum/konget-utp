@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { load as loadYaml } from 'js-yaml';
 import { historyToDelete } from './lib.mjs';
+import { HEALTH } from './checks.mjs';
 import { connect, hasGoogle, readRange } from './google.mjs';
 import { SITES_SHEET, parseSites } from './sheet.mjs';
 
@@ -48,6 +49,25 @@ export async function loadSites(onlyId) {
     .filter((s) => !onlyId || String(s.id) === String(onlyId))
     .sort((a, b) => a.id - b.id);
 }
+
+// Сайты, которые проверка работы не пропустила (не работает, проверить вручную, заглушка), не проверяем
+// на скрипт Конгет и УТП, пока человек не откроет сайт сам и не поставит «Да» в колонке «Проверено вручную»
+// листа «Сайты». Если сайт и правда не работает, ставят «Проверять: Нет».
+export function splitUnverified(sites) {
+  const bad = new Set([HEALTH.down, HEALTH.manual, HEALTH.stub]);
+  const flagged = new Map((readJson(path.join(DATA, 'health', 'latest.json'))?.sites || [])
+    .filter((s) => bad.has(s.health)).map((s) => [String(s.id), s]));
+  const run = [];
+  const skipped = [];
+  for (const s of sites) {
+    const h = flagged.get(String(s.id));
+    if (h && host(h.site) === host(s.site) && !s.verified) skipped.push({ site: s, health: h.health });
+    else run.push(s);
+  }
+  if (skipped.length) log(`Пропущено сайтов, которые не прошли проверку работы: ${skipped.length}`);
+  return { run, skipped };
+}
+export const SKIP_REASON = (health) => `Пропущен: на проверке работы статус «${health}». Откройте сайт сами и поставьте «Да» в колонке «Проверено вручную» листа «Сайты»`;
 
 // «https://www.Tenet.ru/» → «tenet.ru».
 export function host(site) {

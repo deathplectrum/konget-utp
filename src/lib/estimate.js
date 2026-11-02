@@ -22,9 +22,7 @@ export function progressInfo(startedIso, total, now = Date.now()) {
   const elapsed = Math.max(0, (now - new Date(startedIso).getTime()) / 1000);
   const left = total - elapsed;
   const share = Math.min(elapsed / total, 0.97);
-  let text;
-  if (left <= 15) text = 'Почти готово…';
-  else if (left < 60) text = `Осталось меньше минуты`;
-  else text = `Осталось ≈ ${Math.ceil(left / 60)} мин`;
+  // Точное время не обещаем: оценка по прошлому разу может сильно ошибаться.
+  const text = left <= 60 ? 'Почти готово…' : 'Выполняется проверка…';
   return { share, text };
 }

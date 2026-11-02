@@ -10,12 +10,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 import {
-  host, loadSites, previousOf, siteUrl,
+  SKIP_REASON, host, loadSites, previousOf, siteUrl, splitUnverified,
 } from './common.mjs';
 import { detectEngine } from './checks.mjs';
 import { load as loadYaml } from 'js-yaml';
 import {
-  parsePrices, parseBenefits, parseAmounts, cleanModel, mergeModels, validateModels, decideChange, sortSites, summarize, historyToDelete,
+  CHANGE, parsePrices, parseBenefits, parseAmounts, cleanModel, mergeModels, validateModels, decideChange, sortSites, summarize, historyToDelete,
 } from './lib.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -316,7 +316,7 @@ async function collectSiteWith(browser, site) {
 
 async function main() {
   const onlyId = process.argv.includes('--site') ? process.argv[process.argv.indexOf('--site') + 1] : null;
-  const scenarios = await loadSites(onlyId);
+  const { run: scenarios, skipped } = splitUnverified(await loadSites(onlyId));
   const now = new Date();
   const today = now.toISOString().slice(0, 10);
   const previous = loadPrevious(today);
@@ -325,7 +325,10 @@ async function main() {
 
   // CHROMIUM_PATH: путь к своему браузеру, если Playwright не скачал свой.
   const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined });
-  const results = [];
+  const results = skipped.map(({ site, health }) => ({
+    id: site.id, company: site.company || '', responsible: site.responsible || '', site: site.site, brand: site.brand || '',
+    models: [], status: 'access_error', comment: SKIP_REASON(health), change: CHANGE.error, changes: [], seconds: 0, pages_opened: 0,
+  }));
   const queue = [...scenarios];
 
   // Сохраняет итог. stopped = сбор остановили кнопкой в приложении: пишем то, что успели,
