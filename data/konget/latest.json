@@ -1,15 +1,15 @@
 {
-  "date": "2026-10-30",
-  "checked_at": "2026-10-30T16:02:29.263Z",
-  "total_seconds": 72,
+  "date": "2026-11-02",
+  "checked_at": "2026-11-02T11:37:05.340Z",
+  "total_seconds": 1790,
   "parallel": 6,
   "summary": {
-    "Скрипта нет": 1,
+    "Скрипта нет": 28,
     "Токен не тот": 0,
-    "Скрипт без токена": 1,
-    "Проверить вручную": 0,
-    "Сайт не открылся": 0,
-    "Скрипт есть": 8
+    "Скрипт без токена": 2,
+    "Проверить вручную": 1,
+    "Сайт не открылся": 20,
+    "Скрипт есть": 138
   },
   "sites": [
     {
@@ -22,7 +22,358 @@
       "tokens": [],
       "reason": "В коде сайта и в загруженных файлах нет app.konget",
       "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 17,
+      "company": "АВАНГАРД Джили",
+      "responsible": "",
+      "site": "avangard-geely.ru",
+      "brand": "Geely",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 25,
+      "was": ""
+    },
+    {
+      "id": 30,
+      "company": "Чери Витрина Регион 62",
+      "responsible": "",
+      "site": "cars.chery.region62.ru",
+      "brand": "Chery",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 32,
+      "company": "АВТОЛОЦМАН МОСКВИЧ",
+      "responsible": "",
+      "site": "moskvich-m-autolocman.ru",
+      "brand": "Москвич",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 16,
+      "was": ""
+    },
+    {
+      "id": 43,
+      "company": "Дюк и к Лада Кемерово",
+      "responsible": "",
+      "site": "avtoduk.lada.ru",
+      "brand": "LADA",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 24,
+      "was": ""
+    },
+    {
+      "id": 63,
+      "company": "ТЭНК ВОЛГОГРАД Новые автомобили",
+      "responsible": "",
+      "site": "agat-vlg-tank.ru",
+      "brand": "TANK",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 64,
+      "company": "АГАТ ГРУПП Абакан",
+      "responsible": "",
+      "site": "abakan.agat-group.com",
+      "brand": "Мультибренд",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 24,
+      "was": ""
+    },
+    {
+      "id": 66,
+      "company": "АГАТ ГРУПП Астрахань",
+      "responsible": "",
+      "site": "astrakhan.agat-group.com",
+      "brand": "Мультибренд",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 22,
+      "was": ""
+    },
+    {
+      "id": 68,
+      "company": "АГАТ ГРУПП Владимир",
+      "responsible": "",
+      "site": "vladimir.agat-group.com",
+      "brand": "Мультибренд",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 22,
+      "was": ""
+    },
+    {
+      "id": 70,
+      "company": "АГАТ ГРУПП Екатеринбург",
+      "responsible": "",
+      "site": "ekaterinburg.agat-group.com",
+      "brand": "Мультибренд",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 16,
+      "was": ""
+    },
+    {
+      "id": 80,
+      "company": "АГАТ ГРУПП Ростов",
+      "responsible": "",
+      "site": "rostov.agat-group.com",
+      "brand": "Мультибренд",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 82,
+      "company": "АГАТ ГРУПП Саранск",
+      "responsible": "",
+      "site": "saransk.agat-group.com",
+      "brand": "Мультибренд",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 16,
+      "was": ""
+    },
+    {
+      "id": 84,
+      "company": "АГАТ ГРУПП Ставрополь",
+      "responsible": "",
+      "site": "stavropol.agat-group.com",
+      "brand": "Мультибренд",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 32,
+      "was": ""
+    },
+    {
+      "id": 86,
+      "company": "АГАТ ГРУПП Сыктывкар",
+      "responsible": "",
+      "site": "syktyvkar.agat-group.com",
+      "brand": "Мультибренд",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 16,
+      "was": ""
+    },
+    {
+      "id": 88,
+      "company": "АГАТ ГРУПП Ярославль",
+      "responsible": "",
+      "site": "yaroslavl.agat-group.com",
+      "brand": "Мультибренд",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 97,
+      "company": "Агат Лада Новые автомобили",
+      "responsible": "",
+      "site": "agat.lada.ru",
+      "brand": "LADA",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 98,
+      "company": "Агат Лада Новые автомобили",
+      "responsible": "",
+      "site": "agat64.lada.ru",
+      "brand": "LADA",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
       "seconds": 15,
+      "was": ""
+    },
+    {
+      "id": 99,
+      "company": "Агат Лада Новые автомобили",
+      "responsible": "",
+      "site": "agat34.lada.ru",
+      "brand": "LADA",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 15,
+      "was": ""
+    },
+    {
+      "id": 100,
+      "company": "Агат Лада Новые автомобили",
+      "responsible": "",
+      "site": "agat30.lada.ru",
+      "brand": "LADA",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 116,
+      "company": "ЧЕРИ ЦЕНТР ПУЛКОВО Лендинг 2",
+      "responsible": "",
+      "site": "chery-center-pulkovo.ru",
+      "brand": "Chery",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 16,
+      "was": ""
+    },
+    {
+      "id": 132,
+      "company": "[ct]ЛАДА АМК-ЕКАТЕРИНБУРГ",
+      "responsible": "",
+      "site": "amk-ekt.lada.ru",
+      "brand": "LADA",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 16,
+      "was": ""
+    },
+    {
+      "id": 135,
+      "company": "[ct]Urallada63.lada.ru Самара",
+      "responsible": "",
+      "site": "urallada63.lada.ru",
+      "brand": "LADA",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 16,
+      "was": ""
+    },
+    {
+      "id": 143,
+      "company": "Соуис Артекс",
+      "responsible": "",
+      "site": "soueast-artex.ru",
+      "brand": "Soueast",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 152,
+      "company": "БОЛИВАР VOYAH Лендинг",
+      "responsible": "",
+      "site": "sales-voyah-bolivar.ru",
+      "brand": "VOYAH",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 154,
+      "company": "БОЛИВАР ESTEO Лендинг",
+      "responsible": "",
+      "site": "sales-uspehauto-esteo.ru",
+      "brand": "ESTEO",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 16,
+      "was": ""
+    },
+    {
+      "id": 159,
+      "company": "TCM Вилочные погрузчики",
+      "responsible": "",
+      "site": "tcm-russia.ru",
+      "brand": "Спецтехника",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 22,
+      "was": ""
+    },
+    {
+      "id": 176,
+      "company": "Митсубиши Ижевск промо",
+      "responsible": "",
+      "site": "promo.garant18.ru",
+      "brand": "Митсубиши",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 180,
+      "company": "Лада Дав авто",
+      "responsible": "",
+      "site": "dav-auto.lada.ru",
+      "brand": "LADA",
+      "konget": "Скрипта нет",
+      "tokens": [],
+      "reason": "В коде сайта и в загруженных файлах нет app.konget",
+      "expected": "",
+      "seconds": 16,
       "was": ""
     },
     {
@@ -36,7 +387,294 @@
       "where": "https://avangard-tank.ru/api/konget-allowed",
       "reason": "Конгет на сайте есть, а token не нашёлся",
       "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 145,
+      "company": "Solaris.artexauto.ru",
+      "responsible": "",
+      "site": "solaris.artexauto.ru",
+      "brand": "Solaris",
+      "konget": "Скрипт без токена",
+      "tokens": [],
+      "where": "https://cdn.konget.ru/client?no_cache=1793620936331",
+      "reason": "Конгет на сайте есть, а token не нашёлся",
+      "expected": "",
+      "seconds": 22,
+      "was": ""
+    },
+    {
+      "id": 90,
+      "company": "Вей Красноярск Новые автомобили",
+      "responsible": "",
+      "site": "gwm-wey-agat-krsk.ru",
+      "brand": "WEY",
+      "konget": "Проверить вручную",
+      "tokens": [],
+      "reason": "Скрипт не найден, но на сайте есть контейнер тегов (например, Google Tag Manager). Скрипт может лежать в нём, проверьте сами",
+      "expected": "",
+      "seconds": 29,
+      "was": ""
+    },
+    {
+      "id": 12,
+      "company": "Ли Авто Авангард",
+      "responsible": "",
+      "site": "avangard-liauto.ru",
+      "brand": "Li Auto",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://avangard-liauto.ru/",
+      "expected": "",
+      "seconds": 23,
+      "was": ""
+    },
+    {
+      "id": 36,
+      "company": "АВТОРУСЬ ЧЕРИ",
+      "responsible": "",
+      "site": "avtoruss-chery.ru",
+      "brand": "Chery",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: Timeout 30000ms exceeded.",
+      "expected": "",
+      "seconds": 1077,
+      "was": ""
+    },
+    {
+      "id": 72,
+      "company": "АГАТ ГРУПП Иваново",
+      "responsible": "",
+      "site": "ivanovo.agat-group.com",
+      "brand": "Мультибренд",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://ivanovo.agat-group.com/",
+      "expected": "",
+      "seconds": 1,
+      "was": ""
+    },
+    {
+      "id": 74,
+      "company": "АГАТ ГРУПП Киров",
+      "responsible": "",
+      "site": "kirov.agat-group.com",
+      "brand": "Мультибренд",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://kirov.agat-group.com/",
+      "expected": "",
+      "seconds": 1,
+      "was": ""
+    },
+    {
+      "id": 76,
+      "company": "АГАТ ГРУПП Красноярск",
+      "responsible": "",
+      "site": "krasnoyarsk.agat-group.com",
+      "brand": "Мультибренд",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://krasnoyarsk.agat-group.com/",
+      "expected": "",
+      "seconds": 1,
+      "was": ""
+    },
+    {
+      "id": 78,
+      "company": "АГАТ ГРУПП Мин.Воды",
+      "responsible": "",
+      "site": "minvody.agat-group.com",
+      "brand": "Мультибренд",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://minvody.agat-group.com/",
+      "expected": "",
+      "seconds": 1,
+      "was": ""
+    },
+    {
+      "id": 110,
+      "company": "БЕСТЮН СЕВЕРНАЯ МАРКА",
+      "responsible": "",
+      "site": "bestune-sevmarka.ru",
+      "brand": "Bestune",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: Timeout 30000ms exceeded.",
+      "expected": "",
+      "seconds": 30,
+      "was": ""
+    },
+    {
+      "id": 133,
+      "company": "[ct]ЛАДА АМК-ЕКАТЕРИНБУРГ",
+      "responsible": "",
+      "site": "srv.amk-ekt.lada.ru",
+      "brand": "LADA",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: net::ERR_CERT_DATE_INVALID at https://srv.amk-ekt.lada.ru/",
+      "expected": "",
+      "seconds": 1,
+      "was": ""
+    },
+    {
+      "id": 144,
+      "company": "Belgee-artex.ru",
+      "responsible": "",
+      "site": "belgee-artex.ru",
+      "brand": "Belgee",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: Timeout 30000ms exceeded.",
+      "expected": "",
       "seconds": 31,
+      "was": ""
+    },
+    {
+      "id": 156,
+      "company": "[ct]БОРИСХОФ ТАНК",
+      "responsible": "",
+      "site": "tank-borishof.ru",
+      "brand": "TANK",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://tank-borishof.ru/",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 157,
+      "company": "[ct]БОРИСХОФ ЛЕНДИНГ",
+      "responsible": "",
+      "site": "lp.tank-borishof.ru",
+      "brand": "TANK",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://lp.tank-borishof.ru/",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 158,
+      "company": "[ct]БОРИСХОФ ТАНК ОСНОВНОЙ",
+      "responsible": "",
+      "site": "borishof-tank.ru",
+      "brand": "TANK",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://borishof-tank.ru/",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 164,
+      "company": "ЧАНГАН ВЕЛИКАН",
+      "responsible": "",
+      "site": "i-changanauto.ru",
+      "brand": "Changan",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://i-changanauto.ru/",
+      "expected": "",
+      "seconds": 16,
+      "was": ""
+    },
+    {
+      "id": 165,
+      "company": "Vikingi-tenet.ru Тольятти",
+      "responsible": "",
+      "site": "vikingi-tenet.ru",
+      "brand": "TENET",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: Timeout 30000ms exceeded.",
+      "expected": "",
+      "seconds": 38,
+      "was": ""
+    },
+    {
+      "id": 171,
+      "company": "Ньюстар",
+      "responsible": "",
+      "site": "knewstar-vsk.ru",
+      "brand": "Knewstar",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://knewstar-vsk.ru/",
+      "expected": "",
+      "seconds": 0,
+      "was": ""
+    },
+    {
+      "id": 172,
+      "company": "АВТОМАРКЕТ КАЙЯ",
+      "responsible": "",
+      "site": "automarket-kaiyi.ru",
+      "brand": "Kaiyi",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: net::ERR_CONNECTION_REFUSED at https://automarket-kaiyi.ru/",
+      "expected": "",
+      "seconds": 1,
+      "was": ""
+    },
+    {
+      "id": 173,
+      "company": "ГАРАНТ БАИК",
+      "responsible": "",
+      "site": "garant-baic.ru",
+      "brand": "Baic",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: Timeout 30000ms exceeded.",
+      "expected": "",
+      "seconds": 30,
+      "was": ""
+    },
+    {
+      "id": 177,
+      "company": "Митсубиши Ижевск",
+      "responsible": "",
+      "site": "garant-mitsubishi.ru",
+      "brand": "Митсубиши",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: Timeout 30000ms exceeded.",
+      "expected": "",
+      "seconds": 30,
+      "was": ""
+    },
+    {
+      "id": 178,
+      "company": "Дав Авто Лада Чусовой",
+      "responsible": "",
+      "site": "chusovoy.dav-auto.lada.ru",
+      "brand": "LADA",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: net::ERR_CERT_DATE_INVALID at https://chusovoy.dav-auto.lada.ru/",
+      "expected": "",
+      "seconds": 1,
+      "was": ""
+    },
+    {
+      "id": 185,
+      "company": "Дайнава-Лада",
+      "responsible": "",
+      "site": "daynava-lada.ru",
+      "brand": "LADA",
+      "konget": "Сайт не открылся",
+      "tokens": [],
+      "reason": "page.goto: Timeout 30000ms exceeded.",
+      "expected": "",
+      "seconds": 88,
       "was": ""
     },
     {
@@ -53,7 +691,7 @@
       "where": "https://app.konget.ru/inject?token=21b8cb2f6a89481499f69b159a88eb74",
       "reason": "",
       "expected": "",
-      "seconds": 34,
+      "seconds": 19,
       "was": ""
     },
     {
@@ -70,7 +708,7 @@
       "where": "https://app.konget.ru/inject?token=06c6f39c96e5463ba2470f2e107ff226",
       "reason": "",
       "expected": "",
-      "seconds": 31,
+      "seconds": 21,
       "was": ""
     },
     {
@@ -87,7 +725,7 @@
       "where": "https://app.konget.ru/inject?token=1923ed39a3c343069442a4313476c508",
       "reason": "",
       "expected": "",
-      "seconds": 31,
+      "seconds": 22,
       "was": ""
     },
     {
@@ -104,7 +742,7 @@
       "where": "//app.konget.ru/inject?token=adc5508a0ce0404f8fa75ba26b146741",
       "reason": "",
       "expected": "",
-      "seconds": 33,
+      "seconds": 21,
       "was": ""
     },
     {
@@ -121,7 +759,7 @@
       "where": "https://app.konget.ru/inject?token=c517cb3b80d0428aa46c0039f29b4e12",
       "reason": "",
       "expected": "",
-      "seconds": 21,
+      "seconds": 18,
       "was": ""
     },
     {
@@ -138,7 +776,7 @@
       "where": "https://app.konget.ru/inject?token=624549f7ab724c29bc4310483e8b51b1",
       "reason": "",
       "expected": "",
-      "seconds": 36,
+      "seconds": 27,
       "was": ""
     },
     {
@@ -155,7 +793,7 @@
       "where": "https://app.konget.ru/inject?token=aceca1bc03094f0d9ee22c1b4f6a4388",
       "reason": "",
       "expected": "",
-      "seconds": 41,
+      "seconds": 30,
       "was": ""
     },
     {
@@ -172,7 +810,2218 @@
       "where": "https://app.konget.ru/inject?token=c5ed06a6ed6645b999d5955ebb5543ba",
       "reason": "",
       "expected": "",
-      "seconds": 36,
+      "seconds": 29,
+      "was": ""
+    },
+    {
+      "id": 11,
+      "company": "АВАНГАРД ХОНЧИ",
+      "responsible": "",
+      "site": "hongqi-avangard.ru",
+      "brand": "Хончи",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "e65cb9d66e9e4eac8b4314d4b520201e"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=e65cb9d66e9e4eac8b4314d4b520201e",
+      "reason": "",
+      "expected": "",
+      "seconds": 24,
+      "was": ""
+    },
+    {
+      "id": 13,
+      "company": "БЕЛДЖИ ЛАХТА",
+      "responsible": "",
+      "site": "belgee-lahta.ru",
+      "brand": "Belgee",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "deb618487f2341febe2092b64b7642e7"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=deb618487f2341febe2092b64b7642e7",
+      "reason": "",
+      "expected": "",
+      "seconds": 22,
+      "was": ""
+    },
+    {
+      "id": 14,
+      "company": "АВАНГАРД Белджи",
+      "responsible": "",
+      "site": "belgee-avangard.ru",
+      "brand": "Belgee",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "52f381c7350f40cab2e9ca25693bbe15"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=52f381c7350f40cab2e9ca25693bbe15",
+      "reason": "",
+      "expected": "",
+      "seconds": 30,
+      "was": ""
+    },
+    {
+      "id": 15,
+      "company": "ТАНК АВАНГАРД",
+      "responsible": "",
+      "site": "tank-avangard.ru",
+      "brand": "TANK",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "b8b89f22aa4f46bbaca87cd1ed4187b6"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=b8b89f22aa4f46bbaca87cd1ed4187b6",
+      "reason": "",
+      "expected": "",
+      "seconds": 22,
+      "was": ""
+    },
+    {
+      "id": 16,
+      "company": "АВАНГАРД Танк Санкт-Петербург",
+      "responsible": "",
+      "site": "avangard-spb-tank.ru",
+      "brand": "TANK",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "ed528beca9b8446f973a43bdf2b1e59f"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=ed528beca9b8446f973a43bdf2b1e59f",
+      "reason": "",
+      "expected": "",
+      "seconds": 22,
+      "was": ""
+    },
+    {
+      "id": 18,
+      "company": "Джили Авангард",
+      "responsible": "",
+      "site": "geely-avangard.ru",
+      "brand": "Geely",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "9519e8fa33334f408b0867947ee9db33"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=9519e8fa33334f408b0867947ee9db33",
+      "reason": "",
+      "expected": "",
+      "seconds": 25,
+      "was": ""
+    },
+    {
+      "id": 19,
+      "company": "Автобан Дипал",
+      "responsible": "",
+      "site": "deepal-avtoban.ru",
+      "brand": "Deepal",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "bf2f4bfbb1e54174892c9d4c5a370d30"
+      ],
+      "kind": "отложенный",
+      "where": "https://app.konget.ru/inject?token=bf2f4bfbb1e54174892c9d4c5a370d30",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 20,
+      "company": "Автобан Чанган Лендинг",
+      "responsible": "",
+      "site": "sales.avtoban-changanauto.ru",
+      "brand": "Changan",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "fc2b3c478a4a4e0a95bc82bee906801e"
+      ],
+      "kind": "отложенный",
+      "where": "https://app.konget.ru/inject?token=fc2b3c478a4a4e0a95bc82bee906801e",
+      "reason": "",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 21,
+      "company": "ЧАНГАН АВТОБАН ЕКАТЕРИНБУРГ",
+      "responsible": "",
+      "site": "avtoban-changanauto.ru",
+      "brand": "Changan",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "2914c5d6f3c0480f852dd89bd480fd66"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=2914c5d6f3c0480f852dd89bd480fd66",
+      "reason": "",
+      "expected": "",
+      "seconds": 26,
+      "was": ""
+    },
+    {
+      "id": 22,
+      "company": "АВТОБАН СОЛЯРИС",
+      "responsible": "",
+      "site": "solaris-avtoban.ru",
+      "brand": "Solaris",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "8640cf44896f4b62bf30fb531779845c"
+      ],
+      "kind": "отложенный",
+      "where": "https://app.konget.ru/inject?token=8640cf44896f4b62bf30fb531779845c",
+      "reason": "",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 23,
+      "company": "АВТОБАН ДЖЕТУР",
+      "responsible": "",
+      "site": "avtoban-jetour.ru",
+      "brand": "JETOUR",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "5908c212d5074e1ca9ca16cec2706517"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=5908c212d5074e1ca9ca16cec2706517",
+      "reason": "",
+      "expected": "",
+      "seconds": 22,
+      "was": ""
+    },
+    {
+      "id": 24,
+      "company": "АВТОБАН МОСКВИЧ",
+      "responsible": "",
+      "site": "moskvich-avtoban.ru",
+      "brand": "Москвич",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "918e2cac240946fbbd643b5a177685be"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=918e2cac240946fbbd643b5a177685be",
+      "reason": "",
+      "expected": "",
+      "seconds": 16,
+      "was": ""
+    },
+    {
+      "id": 25,
+      "company": "Hyundai Автодель",
+      "responsible": "",
+      "site": "hyundai-avtocenter.ru",
+      "brand": "Hyundai",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "54b4aec2731243fdb6bab199c8bf1bd3"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=54b4aec2731243fdb6bab199c8bf1bd3",
+      "reason": "",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 26,
+      "company": "Гак Автоимпорт Лендинг Рязань",
+      "responsible": "",
+      "site": "sale.gac-autoimport.ru",
+      "brand": "GAC",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "7250dc41647148c3879930331b8e9f1b"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=7250dc41647148c3879930331b8e9f1b",
+      "reason": "",
+      "expected": "",
+      "seconds": 16,
+      "was": ""
+    },
+    {
+      "id": 27,
+      "company": "АВТОИМПОРТ KGM РЯЗАНЬ",
+      "responsible": "",
+      "site": "kgm-autoimport.ru",
+      "brand": "KGM",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "3ecded705d654c64b7302e747ea90e8b"
+      ],
+      "kind": "обычный",
+      "where": "//app.konget.ru/inject?token=3ecded705d654c64b7302e747ea90e8b",
+      "reason": "",
+      "expected": "",
+      "seconds": 21,
+      "was": ""
+    },
+    {
+      "id": 28,
+      "company": "Джетур Лендинг",
+      "responsible": "",
+      "site": "jetour-ai71.ru",
+      "brand": "JETOUR",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "0f2b93ec7ed14b948c1673ed9ba81021"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=0f2b93ec7ed14b948c1673ed9ba81021",
+      "reason": "",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 29,
+      "company": "Джетур Тула Витрина",
+      "responsible": "",
+      "site": "cars.jetour-ai71.ru",
+      "brand": "JETOUR",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "de3d68dd8cf0443d93d0b3e4dc39d519"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=de3d68dd8cf0443d93d0b3e4dc39d519",
+      "reason": "",
+      "expected": "",
+      "seconds": 19,
+      "was": ""
+    },
+    {
+      "id": 31,
+      "company": "CHERY - РЕГИОН62",
+      "responsible": "",
+      "site": "region62-chery.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "976978764fe04fa19e92c33c1e995ee9"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=976978764fe04fa19e92c33c1e995ee9",
+      "reason": "",
+      "expected": "",
+      "seconds": 19,
+      "was": ""
+    },
+    {
+      "id": 33,
+      "company": "Москвич Автолоцман основной",
+      "responsible": "",
+      "site": "moskvich-autolocman.ru",
+      "brand": "Москвич",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "3bbc86dc502f40b9b6635bbbef50af31"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=3bbc86dc502f40b9b6635bbbef50af31",
+      "reason": "",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 34,
+      "company": "АВТОЛОЦМАН Джили Лендинг",
+      "responsible": "",
+      "site": "geely-autolocman.ru",
+      "brand": "Geely",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "fb96459b09554ca9a35c9f0352ea68ef"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=fb96459b09554ca9a35c9f0352ea68ef",
+      "reason": "",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 35,
+      "company": "УАЗ АВТОМАРКЕТ МУРМАНСК",
+      "responsible": "",
+      "site": "uaz-avtomarket.ru",
+      "brand": "УАЗ",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "5843235006ec489981f0301f9b70f00a"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=5843235006ec489981f0301f9b70f00a",
+      "reason": "",
+      "expected": "",
+      "seconds": 1077,
+      "was": ""
+    },
+    {
+      "id": 37,
+      "company": "ОЛИМП ЗАПАД ТЕНЕТ РОСТОВ НА ДОНУ",
+      "responsible": "",
+      "site": "tenet-olimp.ru",
+      "brand": "TENET",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "d8a3035e4d6d40a58a912b4285403fa1"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=d8a3035e4d6d40a58a912b4285403fa1",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 38,
+      "company": "Автостиль Официальный дилер Чери Ростов-на-Дону",
+      "responsible": "",
+      "site": "chery-don.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "844793081e2c4b9393930747e4832993"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=844793081e2c4b9393930747e4832993",
+      "reason": "",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 39,
+      "company": "ЛАДА ДЮК и К",
+      "responsible": "",
+      "site": "lada42.ru",
+      "brand": "LADA",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "1cd59f233ca04454989fd50a83a626da"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=1cd59f233ca04454989fd50a83a626da",
+      "reason": "",
+      "expected": "",
+      "seconds": 1061,
+      "was": ""
+    },
+    {
+      "id": 40,
+      "company": "ЭКСИД 42",
+      "responsible": "",
+      "site": "exeed42.ru",
+      "brand": "Exeed",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "919fdeb9f0a84bccac71d18f483e4c86"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=919fdeb9f0a84bccac71d18f483e4c86",
+      "reason": "",
+      "expected": "",
+      "seconds": 1079,
+      "was": ""
+    },
+    {
+      "id": 41,
+      "company": "КГМ КЕМЕРОВО",
+      "responsible": "",
+      "site": "kgm-avtoduk.ru",
+      "brand": "KGM",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "c92db85961ce48eb8562115cc981bdf2"
+      ],
+      "kind": "обычный",
+      "where": "//app.konget.ru/inject?token=c92db85961ce48eb8562115cc981bdf2",
+      "reason": "",
+      "expected": "",
+      "seconds": 1056,
+      "was": ""
+    },
+    {
+      "id": 42,
+      "company": "Эксид Кемерово",
+      "responsible": "",
+      "site": "avtoduk-exeed.ru",
+      "brand": "Exeed",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "af1ff2f3ca4647c5bed86f89a96037ff"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=af1ff2f3ca4647c5bed86f89a96037ff",
+      "reason": "",
+      "expected": "",
+      "seconds": 1072,
+      "was": ""
+    },
+    {
+      "id": 44,
+      "company": "Уаз Агас",
+      "responsible": "",
+      "site": "uaz-agas.ru",
+      "brand": "УАЗ",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "a743cb30d17b40249038024d22892e4c"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=a743cb30d17b40249038024d22892e4c",
+      "reason": "",
+      "expected": "",
+      "seconds": 61,
+      "was": ""
+    },
+    {
+      "id": 45,
+      "company": "ХАВЕЙЛ ПРО МИНЕРЕАЛЬНЫЕ ВОДЫ Новые автомобили",
+      "responsible": "",
+      "site": "kmv-havalpro.ru",
+      "brand": "HAVAL PRO",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "3e18e8d6fa5148baa44eee871a20cd4a"
+      ],
+      "kind": "отложенный",
+      "where": "https://app.konget.ru/inject?token=3e18e8d6fa5148baa44eee871a20cd4a",
+      "reason": "",
+      "expected": "",
+      "seconds": 24,
+      "was": ""
+    },
+    {
+      "id": 46,
+      "company": "Tenet Волгоград Новые автомобили",
+      "responsible": "",
+      "site": "agat34-tenet.ru",
+      "brand": "TENET",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "f58d138ae313466cade2f8e349da4621"
+      ],
+      "kind": "отложенный",
+      "where": "https://app.konget.ru/inject?token=f58d138ae313466cade2f8e349da4621",
+      "reason": "",
+      "expected": "",
+      "seconds": 24,
+      "was": ""
+    },
+    {
+      "id": 47,
+      "company": "Tenet Саранск Новые автомобили",
+      "responsible": "",
+      "site": "agat13-tenet.ru",
+      "brand": "TENET",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "48cd712b96634d07a73461e2af633702"
+      ],
+      "kind": "отложенный",
+      "where": "https://app.konget.ru/inject?token=48cd712b96634d07a73461e2af633702",
+      "reason": "",
+      "expected": "",
+      "seconds": 42,
+      "was": ""
+    },
+    {
+      "id": 48,
+      "company": "Tenet Астрахань Новые автомобили",
+      "responsible": "",
+      "site": "agat30-tenet.ru",
+      "brand": "TENET",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "2355780849ba47979bf2ce9fd6c5e88f"
+      ],
+      "kind": "отложенный",
+      "where": "https://app.konget.ru/inject?token=2355780849ba47979bf2ce9fd6c5e88f",
+      "reason": "",
+      "expected": "",
+      "seconds": 41,
+      "was": ""
+    },
+    {
+      "id": 49,
+      "company": "Хавейл Про Саранск Новые автомобили",
+      "responsible": "",
+      "site": "agat-srn-havalpro.ru",
+      "brand": "HAVAL PRO",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "b70b1c1352f1486db94bef6179136f42"
+      ],
+      "kind": "отложенный",
+      "where": "https://app.konget.ru/inject?token=b70b1c1352f1486db94bef6179136f42",
+      "reason": "",
+      "expected": "",
+      "seconds": 40,
+      "was": ""
+    },
+    {
+      "id": 50,
+      "company": "Хавейл Про Киров Новые автомобили",
+      "responsible": "",
+      "site": "agat-krv-havalpro.ru",
+      "brand": "HAVAL PRO",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "c301f0dacd1a4ce29f0b859d9a4b40c8"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=c301f0dacd1a4ce29f0b859d9a4b40c8",
+      "reason": "",
+      "expected": "",
+      "seconds": 50,
+      "was": ""
+    },
+    {
+      "id": 51,
+      "company": "Хавейл Про Екатеринбург Новые автомобили",
+      "responsible": "",
+      "site": "agat-ekb-havalpro.ru",
+      "brand": "HAVAL PRO",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "8a6e830097fa498db27522af7db35e3c"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=8a6e830097fa498db27522af7db35e3c",
+      "reason": "",
+      "expected": "",
+      "seconds": 49,
+      "was": ""
+    },
+    {
+      "id": 52,
+      "company": "Хавейл Про Саратов Новые автомобили",
+      "responsible": "",
+      "site": "agat-srt-havalpro.ru",
+      "brand": "HAVAL PRO",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "35a592a4990b4516b2e10ee3ea53e966"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=35a592a4990b4516b2e10ee3ea53e966",
+      "reason": "",
+      "expected": "",
+      "seconds": 22,
+      "was": ""
+    },
+    {
+      "id": 53,
+      "company": "Хавейл Про Астрахань Новые автомобили",
+      "responsible": "",
+      "site": "agat-ast-havalpro.ru",
+      "brand": "HAVAL PRO",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "dfc2654bf8434c729f600fb99b40ce3f"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=dfc2654bf8434c729f600fb99b40ce3f",
+      "reason": "",
+      "expected": "",
+      "seconds": 25,
+      "was": ""
+    },
+    {
+      "id": 54,
+      "company": "Хавейл Про Красноярск Новые автомобили",
+      "responsible": "",
+      "site": "agat-krsk-havalpro.ru",
+      "brand": "HAVAL PRO",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "dadb9ae19b2e42f7bd1e84e064aa7a8b"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=dadb9ae19b2e42f7bd1e84e064aa7a8b",
+      "reason": "",
+      "expected": "",
+      "seconds": 32,
+      "was": ""
+    },
+    {
+      "id": 55,
+      "company": "Хавейл Про Нижний Новгорд Новые автомобили",
+      "responsible": "",
+      "site": "agat-havalpro.ru",
+      "brand": "HAVAL PRO",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "0a83f0af52954ddb83761945638dd5ae"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=0a83f0af52954ddb83761945638dd5ae",
+      "reason": "",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 56,
+      "company": "Хавейл Про Волгоград Новые автомобили",
+      "responsible": "",
+      "site": "agat-vlg-havalpro.ru",
+      "brand": "HAVAL PRO",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "708c38f6edca44ea9f2dbeffa44b2671"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=708c38f6edca44ea9f2dbeffa44b2671",
+      "reason": "",
+      "expected": "",
+      "seconds": 22,
+      "was": ""
+    },
+    {
+      "id": 57,
+      "company": "Хавейл Сити Красноярск Новые автомобили",
+      "responsible": "",
+      "site": "agat-krsk-haval.ru",
+      "brand": "HAVAL CITY",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "cbfb8977693b4194b714806c5019f4b1"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=cbfb8977693b4194b714806c5019f4b1",
+      "reason": "",
+      "expected": "",
+      "seconds": 30,
+      "was": ""
+    },
+    {
+      "id": 58,
+      "company": "ХАВЕЙЛ ЕКАТЕРИНБУРГ Новые автомобили",
+      "responsible": "",
+      "site": "agat-ekb-haval.ru",
+      "brand": "HAVAL CITY",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "7462d4deed174285bdb3addb1234df52"
+      ],
+      "kind": "отложенный",
+      "where": "https://app.konget.ru/inject?token=7462d4deed174285bdb3addb1234df52",
+      "reason": "",
+      "expected": "",
+      "seconds": 23,
+      "was": ""
+    },
+    {
+      "id": 59,
+      "company": "ХАВЕЙЛ САРАНСК Новые автомобили",
+      "responsible": "",
+      "site": "agat-saransk-haval.ru",
+      "brand": "HAVAL CITY",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "87c8bc5feef5463bba3b54a38ce9a741"
+      ],
+      "kind": "отложенный",
+      "where": "https://app.konget.ru/inject?token=87c8bc5feef5463bba3b54a38ce9a741",
+      "reason": "",
+      "expected": "",
+      "seconds": 22,
+      "was": ""
+    },
+    {
+      "id": 60,
+      "company": "ХАВЕЙЛ НИЖНИЙ НОВГОРОД Новые автомобили",
+      "responsible": "",
+      "site": "agat-haval.ru",
+      "brand": "HAVAL CITY",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "13ae36d4eafb43a182979d88137640e6"
+      ],
+      "kind": "отложенный",
+      "where": "https://app.konget.ru/inject?token=13ae36d4eafb43a182979d88137640e6",
+      "reason": "",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 61,
+      "company": "ХАВЕЙЛ САРАТОВ Новые автомобили",
+      "responsible": "",
+      "site": "agat-srt-haval.ru",
+      "brand": "HAVAL CITY",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "3c6fe17d62334e10ab0bc1dc970ce3c7"
+      ],
+      "kind": "отложенный",
+      "where": "https://app.konget.ru/inject?token=3c6fe17d62334e10ab0bc1dc970ce3c7",
+      "reason": "",
+      "expected": "",
+      "seconds": 21,
+      "was": ""
+    },
+    {
+      "id": 62,
+      "company": "Танк Киров Новые автомобили",
+      "responsible": "",
+      "site": "agat-krv-tank.ru",
+      "brand": "TANK",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "6f9cc71d7cad4b76b1eebb30eff59f74"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=6f9cc71d7cad4b76b1eebb30eff59f74",
+      "reason": "",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 91,
+      "company": "Тэнк Красноярск Новые автомобили",
+      "responsible": "",
+      "site": "agat-krsk-tank.ru",
+      "brand": "TANK",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "d027fcc061034ce1ac5a2cd8f9d4c9ac"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=d027fcc061034ce1ac5a2cd8f9d4c9ac",
+      "reason": "",
+      "expected": "",
+      "seconds": 21,
+      "was": ""
+    },
+    {
+      "id": 92,
+      "company": "Тэнк Саратов Новые автомобили",
+      "responsible": "",
+      "site": "agat-srt-tank.ru",
+      "brand": "TANK",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "da132f603937479498a6c261a960d3de"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=da132f603937479498a6c261a960d3de",
+      "reason": "",
+      "expected": "",
+      "seconds": 21,
+      "was": ""
+    },
+    {
+      "id": 93,
+      "company": "Чери Волгоград Новые автомобили",
+      "responsible": "",
+      "site": "agat34-chery.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "d54fe16b8610495d87200daec48f505f"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=d54fe16b8610495d87200daec48f505f",
+      "reason": "",
+      "expected": "",
+      "seconds": 25,
+      "was": ""
+    },
+    {
+      "id": 94,
+      "company": "Чери Астрахань Новые автомобили",
+      "responsible": "",
+      "site": "agat30-chery.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "d8d85ce7bf4f4b46b9ef47487b40b143"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=d8d85ce7bf4f4b46b9ef47487b40b143",
+      "reason": "",
+      "expected": "",
+      "seconds": 25,
+      "was": ""
+    },
+    {
+      "id": 95,
+      "company": "Чери Красноярск Новые автомобили",
+      "responsible": "",
+      "site": "agat24-chery.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "940e34661fa243f1b4d918a4b59657a7"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=940e34661fa243f1b4d918a4b59657a7",
+      "reason": "",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 96,
+      "company": "Чери Саранск Новые автомобили",
+      "responsible": "",
+      "site": "agat13-chery.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "e03d283aef4947e7adab804465e17a19"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=e03d283aef4947e7adab804465e17a19",
+      "reason": "",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 101,
+      "company": "Тэнк Нижний Новгород Новые автомобили",
+      "responsible": "",
+      "site": "agat-nn-tank.ru",
+      "brand": "TANK",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "c680d38751d14728b119ea15c74900d8"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=c680d38751d14728b119ea15c74900d8",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 102,
+      "company": "Омода Нижний Новгород Новые автомобили",
+      "responsible": "",
+      "site": "omoda-agat-nn.ru",
+      "brand": "Omoda",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "9bba85d4d4584eb999ae7a7ec63831b0"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=9bba85d4d4584eb999ae7a7ec63831b0",
+      "reason": "",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 103,
+      "company": "АЕМ Лендинг Тэнк",
+      "responsible": "",
+      "site": "promo.aem-tank.ru",
+      "brand": "TANK",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "a0404ef98a7048d3a23e9dfeb8633b8d"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=a0404ef98a7048d3a23e9dfeb8633b8d",
+      "reason": "",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 104,
+      "company": "АЕМ Основной сайт Тэнк",
+      "responsible": "",
+      "site": "aem-tank.ru",
+      "brand": "TANK",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "54844306894443cb8d1f2cd65b5e2edc"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=54844306894443cb8d1f2cd65b5e2edc",
+      "reason": "",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 105,
+      "company": "ГАК АЕМ",
+      "responsible": "",
+      "site": "gac-barnaul.ru",
+      "brand": "GAC",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "de86070c7b9248f2829d507db0422f4b"
+      ],
+      "kind": "обычный",
+      "where": "KONGET",
+      "reason": "",
+      "expected": "",
+      "seconds": 22,
+      "was": ""
+    },
+    {
+      "id": 106,
+      "company": "ТЕНЕТ ПЛЮС БЕТА",
+      "responsible": "",
+      "site": "betasever-tenetplus.ru",
+      "brand": "TENET Plus",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "dbde84d0b9da4b70a9193d35fa3915ed"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=dbde84d0b9da4b70a9193d35fa3915ed",
+      "reason": "",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 107,
+      "company": "КГМ БЕТА",
+      "responsible": "",
+      "site": "kgm-betasever.ru",
+      "brand": "KGM",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "558319d5d315425b900d293f195a37aa"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=558319d5d315425b900d293f195a37aa",
+      "reason": "",
+      "expected": "",
+      "seconds": 19,
+      "was": ""
+    },
+    {
+      "id": 108,
+      "company": "ОНЕГА ТЕНЕТ",
+      "responsible": "",
+      "site": "tenet-betaonego.ru",
+      "brand": "TENET",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "6025e582784a42869c936d45d69f899a"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=6025e582784a42869c936d45d69f899a",
+      "reason": "",
+      "expected": "",
+      "seconds": 19,
+      "was": ""
+    },
+    {
+      "id": 109,
+      "company": "ОНЕГА ЧЕРИ",
+      "responsible": "",
+      "site": "chery-betaonego.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "4f00c97e1c204f189b3b8516d2dc0895"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=4f00c97e1c204f189b3b8516d2dc0895",
+      "reason": "",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 111,
+      "company": "ТЕНЕТ БЕТА",
+      "responsible": "",
+      "site": "tenet-beta-pulkovo.ru",
+      "brand": "TENET",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "12878c40f2e54151a73d561cbfb3a889"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=12878c40f2e54151a73d561cbfb3a889",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 112,
+      "company": "ОНЕГА БЕСТЮН",
+      "responsible": "",
+      "site": "bestune-betaonego.ru",
+      "brand": "Bestune",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "4fd6052703f74fb6bff6893bebd1e194"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=4fd6052703f74fb6bff6893bebd1e194",
+      "reason": "",
+      "expected": "",
+      "seconds": 21,
+      "was": ""
+    },
+    {
+      "id": 113,
+      "company": "СЕВЕРНАЯ МАРКА ДЖАК",
+      "responsible": "",
+      "site": "sevmarka-jac.ru",
+      "brand": "JAC",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "aceca1bc03094f0d9ee22c1b4f6a4388"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=aceca1bc03094f0d9ee22c1b4f6a4388",
+      "reason": "",
+      "expected": "",
+      "seconds": 23,
+      "was": ""
+    },
+    {
+      "id": 114,
+      "company": "ПУЛКОВО ЖАК",
+      "responsible": "",
+      "site": "jac-beta.ru",
+      "brand": "JAC",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "1b22d8b6ad5e4a54975257fee4420b0a"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=1b22d8b6ad5e4a54975257fee4420b0a",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 115,
+      "company": "Джетур БЕТА ФИНАНС",
+      "responsible": "",
+      "site": "jetour-beta.ru",
+      "brand": "Jetour",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "6a504f992fa94e9c8f6711b59b1d54ef"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=6a504f992fa94e9c8f6711b59b1d54ef",
+      "reason": "",
+      "expected": "",
+      "seconds": 19,
+      "was": ""
+    },
+    {
+      "id": 117,
+      "company": "ЧЕРИ ЦЕНТР ПУЛКОВО Лендинг",
+      "responsible": "",
+      "site": "chery-center-spb.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "850f81b1ea364d3c8f84f0d1027e6e2d"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=850f81b1ea364d3c8f84f0d1027e6e2d",
+      "reason": "",
+      "expected": "",
+      "seconds": 22,
+      "was": ""
+    },
+    {
+      "id": 118,
+      "company": "Чери-Пулково",
+      "responsible": "",
+      "site": "cherypulkovo.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "01f7c1297f6542d1a09184121c63a612"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=01f7c1297f6542d1a09184121c63a612",
+      "reason": "",
+      "expected": "",
+      "seconds": 19,
+      "was": ""
+    },
+    {
+      "id": 119,
+      "company": "SWM ПУЛКОВО ЛЕНДИНГ",
+      "responsible": "",
+      "site": "swm-beta-kudrovo.tilda.ws",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "82936377b8874058b295dcb3295f6ff8"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=82936377b8874058b295dcb3295f6ff8",
+      "reason": "",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 120,
+      "company": "Чери Пулково Основной сайт",
+      "responsible": "",
+      "site": "chery-beta-pulkovo.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "7499b8b0e330417da273f2640e521421"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=7499b8b0e330417da273f2640e521421",
+      "reason": "",
+      "expected": "",
+      "seconds": 29,
+      "was": ""
+    },
+    {
+      "id": 121,
+      "company": "ЧЕРИ ПУЛКОВО Санкт-Петербург",
+      "responsible": "",
+      "site": "chery-spb-pulkovo.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "998bf2f7dcfa46a7a2d2b24a37114ea9"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=998bf2f7dcfa46a7a2d2b24a37114ea9",
+      "reason": "",
+      "expected": "",
+      "seconds": 32,
+      "was": ""
+    },
+    {
+      "id": 122,
+      "company": "Алфит лендинг",
+      "responsible": "",
+      "site": "promo.alfitplus.ru",
+      "brand": "Алфавит плюс",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "a28347f4df774936bc1ff3e73c9f225e"
+      ],
+      "kind": "отложенный",
+      "where": "https://app.konget.ru/inject?token=a28347f4df774936bc1ff3e73c9f225e",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 123,
+      "company": "АМ ГРУПП ЗАСТРОЙЩИК",
+      "responsible": "",
+      "site": "amg72.ru",
+      "brand": "Застройщик",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "8975ad4e97f041ab996b23a8082b5d91"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=8975ad4e97f041ab996b23a8082b5d91",
+      "reason": "",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 124,
+      "company": "АМ ГРУПП ЗДАНИЯ",
+      "responsible": "",
+      "site": "amg-commerce.ru",
+      "brand": "Застройщик",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "23c10fb1e6c94ad1941c9d27a9072978"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=23c10fb1e6c94ad1941c9d27a9072978",
+      "reason": "",
+      "expected": "",
+      "seconds": 19,
+      "was": ""
+    },
+    {
+      "id": 125,
+      "company": "ЛИДЕР ТОППИНГ",
+      "responsible": "",
+      "site": "lider-topping.ru",
+      "brand": "Застройщик",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "716b0e790c6c4fa1807ba00c063b809c"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=716b0e790c6c4fa1807ba00c063b809c",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 126,
+      "company": "АМ ГРУПП ФУНДАМЕНТ",
+      "responsible": "",
+      "site": "am-fundament.ru",
+      "brand": "Застройщик",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "f0e88ee37b2e46bd8f75c5f32bf20043"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=f0e88ee37b2e46bd8f75c5f32bf20043",
+      "reason": "",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 127,
+      "company": "АМ ГРУПП РЕМОНТ",
+      "responsible": "",
+      "site": "amg-remont.ru",
+      "brand": "Застройщик",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "2424a81c5d8444c4b790075a4e1360f2"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=2424a81c5d8444c4b790075a4e1360f2",
+      "reason": "",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 128,
+      "company": "АМ ГРУПП 72",
+      "responsible": "",
+      "site": "amgroup72.ru",
+      "brand": "Застройщик",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "6e1f111b06134f7fb75750bb504b0326"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=6e1f111b06134f7fb75750bb504b0326",
+      "reason": "",
+      "expected": "",
+      "seconds": 19,
+      "was": ""
+    },
+    {
+      "id": 129,
+      "company": "ЧЕРИ ЦЕНТР АМК ЮГ",
+      "responsible": "",
+      "site": "amkcentr-chery.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "5f98d34e39ea412f82af8101a05c3e24"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=5f98d34e39ea412f82af8101a05c3e24",
+      "reason": "",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 130,
+      "company": "АМК Чери Юг Лендинг",
+      "responsible": "",
+      "site": "amk-chery.ru",
+      "brand": "TENET",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "1ea6b4ef6b4a4e0fbe5bcb122d1aeb17"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=1ea6b4ef6b4a4e0fbe5bcb122d1aeb17",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 131,
+      "company": "ТЕНЕТ АМК ЮГ",
+      "responsible": "",
+      "site": "tenet-amk.ru",
+      "brand": "TENET",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "bd256f963bd24d2f84dd18c26abf1352"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=bd256f963bd24d2f84dd18c26abf1352",
+      "reason": "",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 134,
+      "company": "[ct]Amk-sam.ru Лендинг Самара",
+      "responsible": "",
+      "site": "amk-sam.ru",
+      "brand": "LADA",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "a72d5316dbcd46f48f62b5a7d548b2af"
+      ],
+      "kind": "отложенный",
+      "where": "https://app.konget.ru/inject?token=a72d5316dbcd46f48f62b5a7d548b2af",
+      "reason": "",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 136,
+      "company": "[ct]АМР джетур",
+      "responsible": "",
+      "site": "jetour-amr-saratov.ru",
+      "brand": "Jetour",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "3470a0002ae94ad98e930564d5045862"
+      ],
+      "kind": "обычный",
+      "where": "//app.konget.ru/inject?token=3470a0002ae94ad98e930564d5045862",
+      "reason": "",
+      "expected": "",
+      "seconds": 30,
+      "was": ""
+    },
+    {
+      "id": 137,
+      "company": "[ct]АМР чат-лендинг Саратов",
+      "responsible": "",
+      "site": "jetour-64.ru",
+      "brand": "Jetour",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "9d41209e39194e4b9d55823e2ac238da"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=9d41209e39194e4b9d55823e2ac238da",
+      "reason": "",
+      "expected": "",
+      "seconds": 30,
+      "was": ""
+    },
+    {
+      "id": 138,
+      "company": "[ct]Амр Джетур Саратов",
+      "responsible": "",
+      "site": "jetour-amr.ru",
+      "brand": "Jetour",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "28fe2fec3b4a4994ac52017734c26444"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=28fe2fec3b4a4994ac52017734c26444",
+      "reason": "",
+      "expected": "",
+      "seconds": 30,
+      "was": ""
+    },
+    {
+      "id": 139,
+      "company": "АНТИКОР-СЕРВИС ТЕНЕТ",
+      "responsible": "",
+      "site": "tenet-antikorservis.ru",
+      "brand": "TENET",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "b0878c85a77645ddb133368d0f4ae285"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=b0878c85a77645ddb133368d0f4ae285",
+      "reason": "",
+      "expected": "",
+      "seconds": 24,
+      "was": ""
+    },
+    {
+      "id": 140,
+      "company": "АНТИКОР-СЕРВИС ЧЕРИ",
+      "responsible": "",
+      "site": "antikorservis-chery.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "717e530dad5d4afda2838c063fde4116"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=717e530dad5d4afda2838c063fde4116",
+      "reason": "",
+      "expected": "",
+      "seconds": 27,
+      "was": ""
+    },
+    {
+      "id": 141,
+      "company": "АРТЕКС ЛИСЯН",
+      "responsible": "",
+      "site": "artex-liauto.ru",
+      "brand": "Li Auto",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "f120e3072ad14993924bff7e06eb32b4"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=f120e3072ad14993924bff7e06eb32b4",
+      "reason": "",
+      "expected": "",
+      "seconds": 27,
+      "was": ""
+    },
+    {
+      "id": 142,
+      "company": "Гак Артекс Ростов-На-Дону",
+      "responsible": "",
+      "site": "gac-artex-rnd.ru",
+      "brand": "GAC",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "5f26e4111f91490ca04dc70724f64243"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=5f26e4111f91490ca04dc70724f64243",
+      "reason": "",
+      "expected": "",
+      "seconds": 19,
+      "was": ""
+    },
+    {
+      "id": 146,
+      "company": "Джетур Артекс Ростов-на-Дону",
+      "responsible": "",
+      "site": "jetour-artex.ru",
+      "brand": "Jetour",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "301311cafd744fb9bf5d114987f3571a"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=301311cafd744fb9bf5d114987f3571a",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 147,
+      "company": "Джили Ростов-на-Дону",
+      "responsible": "",
+      "site": "geely-artex.ru",
+      "brand": "Geely",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "51c14cec3d134aa1b2eed04b622fff00"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=51c14cec3d134aa1b2eed04b622fff00",
+      "reason": "",
+      "expected": "",
+      "seconds": 21,
+      "was": ""
+    },
+    {
+      "id": 148,
+      "company": "Эстео Артекс",
+      "responsible": "",
+      "site": "artex-esteo.ru",
+      "brand": "ESTEO",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "a9278ef74c9d4736a5eb396cecafbf24"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=a9278ef74c9d4736a5eb396cecafbf24",
+      "reason": "",
+      "expected": "",
+      "seconds": 16,
+      "was": ""
+    },
+    {
+      "id": 149,
+      "company": "Танк Барс Омск",
+      "responsible": "",
+      "site": "bars-tank.ru",
+      "brand": "TANK",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "7fc0f5aced4f4e8bad7e1abb2c8304b5"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=7fc0f5aced4f4e8bad7e1abb2c8304b5",
+      "reason": "",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 150,
+      "company": "Барс Чери Омск",
+      "responsible": "",
+      "site": "chery-bars.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "28e9242f68be44a5889268385a148365"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=28e9242f68be44a5889268385a148365",
+      "reason": "",
+      "expected": "",
+      "seconds": 21,
+      "was": ""
+    },
+    {
+      "id": 151,
+      "company": "БОЛИВАР EVOLUTE",
+      "responsible": "",
+      "site": "evolute-bolivar.ru",
+      "brand": "EVOLUTE",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "6e838af61bbc4c98bb687071e73e9a06"
+      ],
+      "kind": "обычный",
+      "where": "//app.konget.ru/inject?token=6e838af61bbc4c98bb687071e73e9a06",
+      "reason": "",
+      "expected": "",
+      "seconds": 22,
+      "was": ""
+    },
+    {
+      "id": 153,
+      "company": "БОЛИВАР VOYAH",
+      "responsible": "",
+      "site": "voyah-bolivar.ru",
+      "brand": "VOYAH",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "3ee517bda1f5450aa00584e4261c839e"
+      ],
+      "kind": "обычный",
+      "where": "//app.konget.ru/inject?token=3ee517bda1f5450aa00584e4261c839e",
+      "reason": "",
+      "expected": "",
+      "seconds": 19,
+      "was": ""
+    },
+    {
+      "id": 155,
+      "company": "БОЛИВАР ESTEO",
+      "responsible": "",
+      "site": "uspehauto-esteo.ru",
+      "brand": "ESTEO",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "7042d23b8ccf497f9cb63dde4ec9093b"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=7042d23b8ccf497f9cb63dde4ec9093b",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 160,
+      "company": "HANGCHA Погрузчики",
+      "responsible": "",
+      "site": "hc-russia.ru",
+      "brand": "Спецтехника",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "5f292978dc64484b98021c7c4066a832"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=5f292978dc64484b98021c7c4066a832",
+      "reason": "",
+      "expected": "",
+      "seconds": 25,
+      "was": ""
+    },
+    {
+      "id": 161,
+      "company": "Тракторы Великан",
+      "responsible": "",
+      "site": "traktor-velikan.ru",
+      "brand": "Спецтехника",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "87df7a6e4ca343b18ae6a6252ca80ae5"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=87df7a6e4ca343b18ae6a6252ca80ae5",
+      "reason": "",
+      "expected": "",
+      "seconds": 21,
+      "was": ""
+    },
+    {
+      "id": 162,
+      "company": "MTZ Спецтехника Великан",
+      "responsible": "",
+      "site": "mtz.ru",
+      "brand": "Спецтехника",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "9d59364f896d4394bfb3e3a6d841d856"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=9d59364f896d4394bfb3e3a6d841d856",
+      "reason": "",
+      "expected": "",
+      "seconds": 27,
+      "was": ""
+    },
+    {
+      "id": 163,
+      "company": "Чанган ИЗМАЙЛОВО",
+      "responsible": "",
+      "site": "sales.izmailovo-changanauto.ru",
+      "brand": "Changan",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "aa96e00ab635425fa28553ced238eb56"
+      ],
+      "kind": "отложенный",
+      "where": "https://app.konget.ru/inject?token=aa96e00ab635425fa28553ced238eb56",
+      "reason": "",
+      "expected": "",
+      "seconds": 19,
+      "was": ""
+    },
+    {
+      "id": 166,
+      "company": "Vikingi-chery.ru Тольятти",
+      "responsible": "",
+      "site": "vikingi-chery.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "c28ef56148ec4cfa961014a72cb505a5"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=c28ef56148ec4cfa961014a72cb505a5",
+      "reason": "",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 167,
+      "company": "ВипАвто Витрина Солярис",
+      "responsible": "",
+      "site": "solaris-vip-auto.ru",
+      "brand": "Solaris",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "7b7d3e000fcd4c53933aac3653d45a3f"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=7b7d3e000fcd4c53933aac3653d45a3f",
+      "reason": "",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 168,
+      "company": "ВипАвто Импортерский Билджи",
+      "responsible": "",
+      "site": "belgee-vip.ru",
+      "brand": "Belgee",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "c37f08da80a8444a85922ae5b13cede6"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=c37f08da80a8444a85922ae5b13cede6",
+      "reason": "",
+      "expected": "",
+      "seconds": 26,
+      "was": ""
+    },
+    {
+      "id": 169,
+      "company": "ВипАвто Импортерский Чери",
+      "responsible": "",
+      "site": "vip-auto-tver.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "aeec07fa5d74406193779ae4b06efd47"
+      ],
+      "kind": "отложенный",
+      "where": "https://app.konget.ru/inject?token=aeec07fa5d74406193779ae4b06efd47",
+      "reason": "",
+      "expected": "",
+      "seconds": 25,
+      "was": ""
+    },
+    {
+      "id": 170,
+      "company": "ВипАвто Импортерский Джили",
+      "responsible": "",
+      "site": "geely-vip-auto.ru",
+      "brand": "Geely",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "51e62dbc129e4236b6c38e8ef02137cf"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=51e62dbc129e4236b6c38e8ef02137cf",
+      "reason": "",
+      "expected": "",
+      "seconds": 21,
+      "was": ""
+    },
+    {
+      "id": 174,
+      "company": "ГАРАНТ СОИСТ",
+      "responsible": "",
+      "site": "soueast-automarket.ru",
+      "brand": "Soueast",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "a8e145eb680847fdba9b509e1b3b3f16"
+      ],
+      "kind": "обычный",
+      "where": "//app.konget.ru/inject?token=a8e145eb680847fdba9b509e1b3b3f16",
+      "reason": "",
+      "expected": "",
+      "seconds": 25,
+      "was": ""
+    },
+    {
+      "id": 175,
+      "company": "Джетур Гарант Моторс",
+      "responsible": "",
+      "site": "jetour-automarket.ru",
+      "brand": "Jetour",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "8e2a72e8ed0e406b91d5afb5c0ef7eb9"
+      ],
+      "kind": "обычный",
+      "where": "//app.konget.ru/inject?token=8e2a72e8ed0e406b91d5afb5c0ef7eb9",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 179,
+      "company": "Дав Авто Лада Лендинг",
+      "responsible": "",
+      "site": "lada-davauto.ru",
+      "brand": "LADA",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "1a1439350b3740fa8c073a3fd14feae0"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=1a1439350b3740fa8c073a3fd14feae0",
+      "reason": "",
+      "expected": "",
+      "seconds": 21,
+      "was": ""
+    },
+    {
+      "id": 181,
+      "company": "Дав Авто Джили Витрина",
+      "responsible": "",
+      "site": "cars.geely-davauto.ru",
+      "brand": "Geely",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "4e1e7afe19a9411586426ba4a7f9c6e0"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=4e1e7afe19a9411586426ba4a7f9c6e0",
+      "reason": "",
+      "expected": "",
+      "seconds": 101,
+      "was": ""
+    },
+    {
+      "id": 182,
+      "company": "Дав Авто ЧАТ",
+      "responsible": "",
+      "site": "carsgeely-davauto.rqch.ru",
+      "brand": "Geely",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "e9ed0b4dd2f048588b85856bddca3c9e"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=e9ed0b4dd2f048588b85856bddca3c9e",
+      "reason": "",
+      "expected": "",
+      "seconds": 98,
+      "was": ""
+    },
+    {
+      "id": 183,
+      "company": "Дав Авто Джили Лендинг",
+      "responsible": "",
+      "site": "promo.geely-davauto.ru",
+      "brand": "Geely",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "07c9864c75244467be518bbd2dea0b2a"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=07c9864c75244467be518bbd2dea0b2a",
+      "reason": "",
+      "expected": "",
+      "seconds": 99,
+      "was": ""
+    },
+    {
+      "id": 184,
+      "company": "Джили Пермь",
+      "responsible": "",
+      "site": "geely-davauto.ru",
+      "brand": "Geely",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "14e9e4081afc4b21baec55de291f4acf"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=14e9e4081afc4b21baec55de291f4acf",
+      "reason": "",
+      "expected": "",
+      "seconds": 94,
+      "was": ""
+    },
+    {
+      "id": 186,
+      "company": "Далекс",
+      "responsible": "",
+      "site": "dalex-group.ru",
+      "brand": "сайт",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "c9213682495d4ab680e2b70693fb94ab"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=c9213682495d4ab680e2b70693fb94ab",
+      "reason": "",
+      "expected": "",
+      "seconds": 97,
+      "was": ""
+    },
+    {
+      "id": 187,
+      "company": "ЮНИ ДЕМИДЫЧ УФА",
+      "responsible": "",
+      "site": "uni-demidich02.ru",
+      "brand": "UNI",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "92d9adc0f8a745e79a83c0d42ee45919"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=92d9adc0f8a745e79a83c0d42ee45919",
+      "reason": "",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 188,
+      "company": "Демидыч Тенет Плюс",
+      "responsible": "",
+      "site": "demidich-tenetplus.ru",
+      "brand": "TENET Plus",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "cda03c44b11d42c2bf18ee366c03738a"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=cda03c44b11d42c2bf18ee366c03738a",
+      "reason": "",
+      "expected": "",
+      "seconds": 23,
+      "was": ""
+    },
+    {
+      "id": 189,
+      "company": "Чанган Уфа Импортерский",
+      "responsible": "",
+      "site": "demidich02-changanauto.ru",
+      "brand": "Changan",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "c0319e0742314338884dd0339566ef68"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=c0319e0742314338884dd0339566ef68",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 190,
+      "company": "Чанган Пермь Импортерский",
+      "responsible": "",
+      "site": "demidich-changanauto.ru",
+      "brand": "Changan",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "cbf878fddf5d4ba6967d1d3b88c9f88e"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=cbf878fddf5d4ba6967d1d3b88c9f88e",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 191,
+      "company": "Чанган Юни Пермь Импортерский",
+      "responsible": "",
+      "site": "uni-demidich.ru",
+      "brand": "UNI",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "e17a5fa8f8c94ee08a09c6effa59ac49"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=e17a5fa8f8c94ee08a09c6effa59ac49",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 192,
+      "company": "Тенет Импортерский",
+      "responsible": "",
+      "site": "tenet-demidich.ru",
+      "brand": "TENET",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "bd9bcee46e6c4e4c8bcd483204af80d8"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=bd9bcee46e6c4e4c8bcd483204af80d8",
+      "reason": "",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 193,
+      "company": "Чери Импортерский",
+      "responsible": "",
+      "site": "demidich-chery.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "0e3c348876d6449297200c14e9f75274"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=0e3c348876d6449297200c14e9f75274",
+      "reason": "",
+      "expected": "",
+      "seconds": 21,
+      "was": ""
+    },
+    {
+      "id": 194,
+      "company": "JAC Импортерский",
+      "responsible": "",
+      "site": "demidich-jac.ru",
+      "brand": "JAC",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "a5642699b7b642718d3c8114d051742e"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=a5642699b7b642718d3c8114d051742e",
+      "reason": "",
+      "expected": "",
+      "seconds": 20,
+      "was": ""
+    },
+    {
+      "id": 195,
+      "company": "СОЛЕРС ДЕМИДЫЧ",
+      "responsible": "",
+      "site": "sollers-demidich.ru",
+      "brand": "Sollers",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "0483fa32df904c298c24fc404c1120ee"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=0483fa32df904c298c24fc404c1120ee",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 196,
+      "company": "Perm-uni.ru ДЕМИДЫЧ",
+      "responsible": "",
+      "site": "perm-uni.ru",
+      "brand": "UNI",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "041f7065b6d241098e33e63f15427357"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=041f7065b6d241098e33e63f15427357",
+      "reason": "",
+      "expected": "",
+      "seconds": 21,
+      "was": ""
+    },
+    {
+      "id": 197,
+      "company": "Tenetperm.ru ДЕМИДЫЧ",
+      "responsible": "",
+      "site": "tenetperm.ru",
+      "brand": "TENET",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "69c26d2b2ca14aac9fa952a11f3054d7"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=69c26d2b2ca14aac9fa952a11f3054d7",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 198,
+      "company": "Чери Лендинг 2 Демидыч",
+      "responsible": "",
+      "site": "cheryperm.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "1392223630e24db7be73a6b06f65a065"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=1392223630e24db7be73a6b06f65a065",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 199,
+      "company": "CHERY Демидыч",
+      "responsible": "",
+      "site": "demidich.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "273e2dd635ca4ab9b7c5a2f0a48e8317"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=273e2dd635ca4ab9b7c5a2f0a48e8317",
+      "reason": "",
+      "expected": "",
+      "seconds": 16,
+      "was": ""
+    },
+    {
+      "id": 200,
+      "company": "JAC Пермь",
+      "responsible": "",
+      "site": "jac-perm.ru",
+      "brand": "JAC",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "15656cbebbd044e8b55974ba2cfc303f"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=15656cbebbd044e8b55974ba2cfc303f",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
+      "was": ""
+    },
+    {
+      "id": 201,
+      "company": "ЧЕРИ ПЕРМЬ ЛЕНДИНГ",
+      "responsible": "",
+      "site": "perm-chery.ru",
+      "brand": "Chery",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "d3f2918044414587b969beb6574e9874",
+        "1392223630e24db7be73a6b06f65a065"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=d3f2918044414587b969beb6574e9874",
+      "reason": "",
+      "expected": "",
+      "seconds": 17,
+      "was": ""
+    },
+    {
+      "id": 202,
+      "company": "Changan - лендинг",
+      "responsible": "",
+      "site": "changan-perm.ru",
+      "brand": "Changan",
+      "konget": "Скрипт есть",
+      "tokens": [
+        "27bec918d3d143b78337ffdc8fb8be98"
+      ],
+      "kind": "обычный",
+      "where": "https://app.konget.ru/inject?token=27bec918d3d143b78337ffdc8fb8be98",
+      "reason": "",
+      "expected": "",
+      "seconds": 18,
       "was": ""
     }
   ]
