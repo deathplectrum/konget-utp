@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       site:
-        description: 'ID одного сайта (пусто — все сайты)'
+        description: 'ID сайтов через запятую (пусто — все сайты)'
         required: false
         default: ''
   schedule:

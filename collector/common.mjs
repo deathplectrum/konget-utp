@@ -44,9 +44,11 @@ export async function loadSites(onlyId) {
     log('Список сайтов берём из папки scenarios');
     sites = scenarios.filter((s) => s.site);
   }
+  // onlyId: один ID или несколько через запятую («3,7,12»).
+  const ids = onlyId ? new Set(String(onlyId).split(/[\s,;]+/).filter(Boolean)) : null;
   return sites
     .filter((s) => s.active !== false)
-    .filter((s) => !onlyId || String(s.id) === String(onlyId))
+    .filter((s) => !ids || ids.has(String(s.id)))
     .sort((a, b) => a.id - b.id);
 }
 
