@@ -78,7 +78,7 @@ async function collectPage(context, site, pageCfg, index) {
   const page = await openPage(context, site, pageCfg.url, pageCfg);
   try {
 
-    const hasSelectors = pageCfg.card && pageCfg.model;
+    const hasSelectors = pageCfg.card && (pageCfg.model || pageCfg.model_name);
     let rows = [];
     if (hasSelectors) {
       rows = await page.$$eval(
@@ -107,8 +107,10 @@ async function collectPage(context, site, pageCfg, index) {
       return hit ? hit[1] : raw;
     };
     const models = rows.map((r) => {
-      r.model = mapName(r.model);
-      const prices = parsePrices(r.price);
+      r.model = pageCfg.model_name || mapName(r.model);
+      // У лендингов в цену не берём суммы из фраз про выгоду, скидку, платёж и кредит: «с выгодой от 1 001 000 руб.» — не цена.
+      const priceText = pageCfg.model_name ? String(r.price).replace(/(выгод|скидк|экономи|кредит|рассрочк|платеж|платёж|первоначальн)[^.\n|]{0,70}/gi, ' ') : r.price;
+      const prices = parsePrices(priceText).filter((n) => n >= (pageCfg.min_price || 0));
       const benefits = (pageCfg.benefit_all ? parseAmounts : parseBenefits)(r.benefit);
       return {
         model: cleanModel(r.model.split('\n').map((l) => l.trim()).find(Boolean), site.brand),
@@ -164,7 +166,8 @@ async function collectModelPages(context, site, cfg) {
           benefits: texts(document, benefit),
         };
       }, page);
-      const prices = found.prices.flatMap(parsePrices);
+      // min_price: отсекаем платежи и скидки, которые сайт показывает рядом с ценой (1 754 ₽, 50 000 ₽).
+      const prices = found.prices.flatMap(parsePrices).filter((n) => n >= (page.min_price || 0));
       const benefits = found.benefits.flatMap(page.benefit_all ? parseAmounts : parseBenefits);
       // Текст ссылки «О модели» — не название: тогда берём его из адреса страницы (/models/gs3 → GS3).
       const generic = /^(о модели|подробнее|узнать больше|смотреть)$/i;
@@ -214,8 +217,11 @@ function fromTemplate(site, t) {
   return {
     models: t.models && { ...t.models, list_url: abs(t.models.list_url) },
     pages: (t.pages || []).map((p) => ({ ...p, url: abs(p.url) })),
+    aggregate: t.aggregate,
   };
 }
+
+const AGG_NAME = 'Весь сайт';
 
 async function collectSite(browser, site) {
   if (!site.pages?.length && !site.models) {
@@ -287,6 +293,19 @@ async function collectSiteWith(browser, site) {
         notes.push(`Не открылась ${pageCfg.url}: ${e.message.split('\n')[0]}`);
       }
     }
+    // Лендинг без списка моделей (Tilda и похожие): берём с главной самую низкую цену и самую большую выгоду по всему сайту.
+    // Это не цены по моделям, но по ним видно, когда на сайте поменялось предложение.
+    if (site.aggregate && !rows.some((r) => r.model)) {
+      try {
+        const agg = { url: siteUrl(site), card: 'body', model_name: AGG_NAME, price: 'body', benefit: 'body', min_price: 500000, ...site.aggregate };
+        const res = await collectPage(context, site, agg, 'agg');
+        anyOpened = true;
+        rows.push(...res.models);
+        if (res.screen) base.screens.push(res.screen);
+      } catch (e) {
+        notes.push(`Главная не открылась: ${e.message.split('\n')[0]}`);
+      }
+    }
     if (!anyOpened && site.template === '*') {
       // Запасной шаблон не нашёл на главной ссылок на модели: для этого движка нужен свой шаблон.
       return { ...base, status: 'no_scenario', comment: `Для движка «${site.engine || 'не определён'}» ещё нет шаблона, запасной не нашёл модели` };
@@ -307,7 +326,9 @@ async function collectSiteWith(browser, site) {
       base.template = site.template;
       all.push(`Собрано по общему шаблону движка ${site.template}`);
     }
-    const ok = site.template !== '*' && all.length === (site.template ? 1 : 0);
+    const aggregated = rows.some((r) => r.model === AGG_NAME);
+    if (aggregated) all.push('Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их');
+    const ok = site.template !== '*' && !aggregated && all.length === (site.template ? 1 : 0);
     return { ...base, models, status: ok ? 'ok' : 'needs_check', comment: all.join('; ') };
   } finally {
     await context.close();

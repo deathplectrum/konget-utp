@@ -1,16 +1,17 @@
-# Общий шаблон сверки УТП для дилерских сайтов на платформе TradeDealer (gac-autoimport.ru, volga-avtomarket.ru…).
+# Общий шаблон сверки УТП для дилерских сайтов на платформе TradeDealer (gac-autoimport.ru, volga-avtomarket.ru, Jetour…).
 # Адреса — от корня сайта.
 engine: TradeDealer
 
 # С главной берём ссылки на страницы моделей /models/…, на каждой — название, цены и выгоды.
-# Цены и выгоды берём только из основной части страницы (<main>): в шапке сайта меню
-# со всеми моделями и их ценами «от», они к этой модели не относятся.
-# Выгоды — по тексту основной части: в счёт идут только фразы со словами «выгода», «скидка».
+# Цены только из мест, где сайт пишет «от … ₽» к комплектациям модели; суммы меньше 300 000 ₽
+# (платежи, скидки, цена топлива) отбрасываем. Выгоды только из блоков «Выгода до …» и «Максимальная сумма выгод»,
+# чтобы не принять за выгоду цену «с учётом выгод».
 models:
   list_url: /
   link: a[href^="/models/"]
   page:
     title: h1
     trim: main
-    price: '[class*="price"]'
-    benefit: main
+    min_price: 300000
+    price: .td-complectation-slide__subtitle, .td-about-model__price, .td-slider__btns .h2, h1.td-slider__description
+    benefit: .td-card-widget__description strong, .td-slider__description .h3
