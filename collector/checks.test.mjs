@@ -187,3 +187,13 @@ test('в «Сводке» нет «Токен есть: Нет» у закрыт
   assert.equal(sum.rows[0][7], '');
   assert.equal(sum.rows[0][10], 'ERR_NAME_NOT_RESOLVED');
 });
+
+test('шаблоны движков читаются и у каждого есть движок', async () => {
+  const fs = await import('node:fs');
+  const path = await import('node:path');
+  const { load } = await import('js-yaml');
+  const dir = path.join(import.meta.dirname, '..', 'templates');
+  const files = fs.readdirSync(dir).filter((f) => f.endsWith('.yaml'));
+  assert.ok(files.length >= 4);
+  for (const f of files) assert.ok(load(fs.readFileSync(path.join(dir, f), 'utf8')).engine, f);
+});
