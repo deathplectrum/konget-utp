@@ -218,3 +218,25 @@ test('ИИ: принимаем только числа, которые есть 
   assert.equal(got.length, 2);
   assert.ok(trimPageText('Меню\nTIGGO 9 от 3 635 000 ₽').includes('3 635 000'));
 });
+
+test('ИИ: выбор бесплатных моделей OpenRouter и переход к следующей при ошибке', async () => {
+  const { pickFreeModels, askAi } = await import('./ai.mjs');
+  const list = [
+    { id: 'a/small:free', context_length: 8000 }, { id: 'x/paid', context_length: 100000 },
+    { id: 'google/gemini-2.0-flash:free', context_length: 1000000 }, { id: 'meta/llama-3.3-70b:free', context_length: 128000 },
+    { id: 'z/other:free', context_length: 200000 },
+  ];
+  assert.deepEqual(pickFreeModels(list), ['google/gemini-2.0-flash:free', 'meta/llama-3.3-70b:free', 'z/other:free']);
+  const page = 'TIGGO 9 от 3 635 000 ₽';
+  const used = [];
+  const fake = async (url, init) => {
+    if (url.endsWith('/models')) return { ok: true, json: async () => ({ data: list }) };
+    const model = JSON.parse(init.body).model;
+    used.push(model);
+    if (used.length === 1) return { ok: false, status: 503 };
+    return { ok: true, json: async () => ({ choices: [{ message: { content: '[{"model":"TIGGO 9","price":3635000,"max_benefit":null}]' } }] }) };
+  };
+  const got = await askAi({ brand: 'Chery', site: 'a.ru', pageText: page }, { env: { AI_API_KEY: 'k', AI_BASE_URL: 'https://openrouter.ai/api/v1' }, fetchImpl: fake });
+  assert.equal(got[0].price, 3635000);
+  assert.deepEqual(used, ['google/gemini-2.0-flash:free', 'meta/llama-3.3-70b:free']);
+});

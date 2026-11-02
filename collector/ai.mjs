@@ -67,24 +67,53 @@ export function parseAiAnswer(answer, pageText, { minPrice = 300_000 } = {}) {
   return out;
 }
 
+// Бесплатные модели OpenRouter меняются: список берём у сервиса в момент запуска и выбираем самые подходящие.
+const PREFER = /gemini|llama-3\.3|llama-4|qwen|deepseek|mistral|gpt-oss|gemma/i;
+export function pickFreeModels(list, count = 4) {
+  const free = (list || []).filter((m) => String(m.id).endsWith(':free') && (m.context_length || 0) >= 16_000);
+  const score = (m) => (PREFER.test(m.id) ? 1_000_000 : 0) + (m.context_length || 0) / 1000;
+  return free.sort((a, b) => score(b) - score(a)).slice(0, count).map((m) => m.id);
+}
+
+async function modelList(base, env, fetchImpl) {
+  if (env.AI_MODEL && env.AI_MODEL !== 'auto-free') return [env.AI_MODEL];
+  if (/openrouter/i.test(base) || env.AI_MODEL === 'auto-free') {
+    const res = await fetchImpl(`${base}/models`, { headers: { authorization: `Bearer ${env.AI_API_KEY}` } });
+    const found = res.ok ? pickFreeModels((await res.json()).data) : [];
+    if (found.length) return found;
+    throw new Error('Не нашлось бесплатных моделей у сервиса');
+  }
+  return [DEFAULT_MODEL];
+}
+
 export async function askAi({ brand, site, pageText }, { env = process.env, fetchImpl = fetch } = {}) {
   const base = (env.AI_BASE_URL || DEFAULT_URL).replace(/\/+$/, '');
-  const send = () => fetchImpl(`${base}/chat/completions`, {
+  const send = (model) => fetchImpl(`${base}/chat/completions`, {
     method: 'POST',
     headers: { 'content-type': 'application/json', authorization: `Bearer ${env.AI_API_KEY}` },
     body: JSON.stringify({
-      model: env.AI_MODEL || DEFAULT_MODEL,
+      model,
       temperature: 0,
       messages: [{ role: 'user', content: buildPrompt({ brand, site, pageText }) }],
     }),
   });
-  // Бесплатный тариф ограничивает число запросов в минуту: при ответе 429 ждём и пробуем ещё раз.
-  let res = await send();
-  for (let i = 1; i <= 3 && res.status === 429; i += 1) {
-    await new Promise((r) => setTimeout(r, (env.AI_RETRY_MS ? Number(env.AI_RETRY_MS) : 20_000) * i));
-    res = await send();
+  const wait = (i) => new Promise((r) => setTimeout(r, (env.AI_RETRY_MS ? Number(env.AI_RETRY_MS) : 20_000) * i));
+  let lastError = 'нет ответа';
+  // Пробуем модели по очереди: у бесплатных бывают перебои. При лимите (429) ждём и повторяем.
+  for (const model of await modelList(base, env, fetchImpl)) {
+    let res = await send(model);
+    for (let i = 1; i <= 2 && res.status === 429; i += 1) {
+      await wait(i);
+      res = await send(model);
+    }
+    if (!res.ok) {
+      lastError = `ИИ ответил ошибкой ${res.status}`;
+      continue;
+    }
+    const data = await res.json();
+    const answer = data?.choices?.[0]?.message?.content;
+    if (answer) return parseAiAnswer(answer, pageText);
+    lastError = 'ИИ вернул пустой ответ';
   }
-  if (!res.ok) throw new Error(`ИИ ответил ошибкой ${res.status}`);
-  const data = await res.json();
-  return parseAiAnswer(data?.choices?.[0]?.message?.content, pageText);
+  throw new Error(lastError);
 }
