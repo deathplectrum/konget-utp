@@ -113,7 +113,7 @@ export async function askAi({ brand, site, pageText }, { env = process.env, fetc
       res = await send(model);
     }
     if (!res.ok) {
-      const body = (await res.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 160);
+      const body = (await res.text?.().catch(() => '') ?? '').replace(/\s+/g, ' ').slice(0, 160);
       lastError = `ИИ ответил ошибкой ${res.status}${body ? `: ${body}` : ''}`;
       continue;
     }
