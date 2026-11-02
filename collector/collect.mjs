@@ -13,6 +13,7 @@ import {
   SKIP_REASON, host, loadSites, previousOf, siteUrl, splitUnverified,
 } from './common.mjs';
 import { detectEngine } from './checks.mjs';
+import { aiConfigured, askAi, trimPageText } from './ai.mjs';
 import { load as loadYaml } from 'js-yaml';
 import {
   CHANGE, parsePrices, parseBenefits, parseAmounts, cleanModel, mergeModels, validateModels, decideChange, sortSites, summarize, historyToDelete,
@@ -295,6 +296,24 @@ async function collectSiteWith(browser, site) {
     }
     // Лендинг без списка моделей (Tilda и похожие): берём с главной самую низкую цену и самую большую выгоду по всему сайту.
     // Это не цены по моделям, но по ним видно, когда на сайте поменялось предложение.
+    let byAi = false;
+    // Если подключён ИИ, сначала просим его выписать модели и цены с главной: это точнее общей цены по сайту.
+    if (site.aggregate && !rows.some((r) => r.model) && aiConfigured()) {
+      try {
+        const page = await openPage(context, site, siteUrl(site), {});
+        try {
+          const text = await page.evaluate(() => document.body?.innerText || '');
+          const found = await askAi({ brand: site.brand, site: site.site, pageText: trimPageText(text) });
+          rows.push(...found.map((m) => ({ ...m, source_url: siteUrl(site) })));
+          anyOpened = true;
+          byAi = found.length > 0;
+        } finally {
+          await page.close();
+        }
+      } catch (e) {
+        notes.push(`ИИ не помог: ${e.message.split('\n')[0]}`);
+      }
+    }
     if (site.aggregate && !rows.some((r) => r.model)) {
       try {
         const agg = { url: siteUrl(site), card: 'body', model_name: AGG_NAME, price: 'body', benefit: 'body', min_price: 500000, ...site.aggregate };
@@ -326,9 +345,10 @@ async function collectSiteWith(browser, site) {
       base.template = site.template;
       all.push(`Собрано по общему шаблону движка ${site.template}`);
     }
+    if (byAi) all.push('Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте');
     const aggregated = rows.some((r) => r.model === AGG_NAME);
     if (aggregated) all.push('Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их');
-    const ok = site.template !== '*' && !aggregated && all.length === (site.template ? 1 : 0);
+    const ok = site.template !== '*' && !aggregated && !byAi && all.length === (site.template ? 1 : 0);
     return { ...base, models, status: ok ? 'ok' : 'needs_check', comment: all.join('; ') };
   } finally {
     await context.close();
