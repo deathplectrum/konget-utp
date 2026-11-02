@@ -86,8 +86,14 @@ async function modelList(base, env, fetchImpl) {
   return [DEFAULT_MODEL];
 }
 
+// Адрес сервиса: из переменной AI_BASE_URL, а для ключей OpenRouter (sk-or-…) он известен сам.
+export function baseUrl(env) {
+  const given = env.AI_BASE_URL || (String(env.AI_API_KEY || '').startsWith('sk-or-') ? 'https://openrouter.ai/api/v1' : DEFAULT_URL);
+  return given.replace(/\/+$/, '');
+}
+
 export async function askAi({ brand, site, pageText }, { env = process.env, fetchImpl = fetch } = {}) {
-  const base = (env.AI_BASE_URL || DEFAULT_URL).replace(/\/+$/, '');
+  const base = baseUrl(env);
   const send = (model) => fetchImpl(`${base}/chat/completions`, {
     method: 'POST',
     headers: { 'content-type': 'application/json', authorization: `Bearer ${env.AI_API_KEY}` },

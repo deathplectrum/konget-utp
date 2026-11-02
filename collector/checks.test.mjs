@@ -240,3 +240,10 @@ test('ИИ: выбор бесплатных моделей OpenRouter и пер�
   assert.equal(got[0].price, 3635000);
   assert.deepEqual(used, ['google/gemini-2.0-flash:free', 'meta/llama-3.3-70b:free']);
 });
+
+test('ИИ: адрес OpenRouter определяется по ключу', async () => {
+  const { baseUrl } = await import('./ai.mjs');
+  assert.equal(baseUrl({ AI_API_KEY: 'sk-or-v1-abc' }), 'https://openrouter.ai/api/v1');
+  assert.equal(baseUrl({ AI_API_KEY: 'x', AI_BASE_URL: 'https://a.b/v1/' }), 'https://a.b/v1');
+  assert.match(baseUrl({ AI_API_KEY: 'AIza' }), /generativelanguage/);
+});
