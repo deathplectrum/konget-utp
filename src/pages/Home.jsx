@@ -10,6 +10,10 @@ import { HEALTH_PROBLEMS, JOBS, KONGET_PROBLEMS } from '../lib/jobs';
 import { estimateSeconds, progressInfo } from '../lib/estimate';
 
 
+function minutesSince(iso) {
+  return Math.max(0, Math.round((Date.now() - new Date(iso).getTime()) / 60_000));
+}
+
 // Короткий итог последней проверки для карточки кнопки: главная цифра и что требует внимания.
 function resultOf(job, report, run) {
   if (job.key === 'export') {
@@ -109,7 +113,7 @@ function JobCard({ job, index }) {
 
       <div className="job-result">
         <span>
-          <b>{running ? progress?.text || 'Выполняется проверка…' : res.main}</b>
+          <b>{running ? `Идёт ${minutesSince(run.created_at)} мин · ${progress?.text || 'Выполняется проверка…'}` : res.main}</b>
           {!running && res.when && <small>{timeAgo(res.when)}</small>}
           {!running && res.bad && <small className="job-bad"><IonIcon icon={alertCircle} /> {res.bad}</small>}
           {failed && job.key !== 'export' && <small className="job-bad"><IonIcon icon={alertCircle} /> Последний запуск сломался</small>}
