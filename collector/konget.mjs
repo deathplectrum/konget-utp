@@ -33,7 +33,7 @@ async function checkOnce(browser, site, timeout) {
     await page.waitForTimeout(SETTLE_MS);
     // Плюс код страницы после загрузки: туда попадают скрипты, добавленные позже.
     const dom = await page.content().catch(() => '');
-    return { html, dom, requests };
+    return { html, dom, requests, status: res?.status() || 0 };
   } catch (e) {
     return { error: e.message.split('\n')[0] };
   } finally {

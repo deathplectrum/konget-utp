@@ -24,6 +24,8 @@ async function checkOnce(browser, site, timeout) {
     const res = await page.goto(siteUrl(site), { waitUntil: 'domcontentloaded', timeout });
     const seconds = (Date.now() - started) / 1000;
     await page.waitForLoadState('load', { timeout: 10_000 }).catch(() => {});
+    // Страницы, которые рисуются скриптом, появляются не сразу: ждём текст до 8 с, прежде чем назвать страницу пустой.
+    await page.waitForFunction(() => (document.body?.innerText || '').replace(/\s+/g, ' ').trim().length >= 80, null, { timeout: 8_000 }).catch(() => {});
     const text = await page.evaluate(() => document.body?.innerText || '').catch(() => '');
     const html = await page.content().catch(() => '');
     return {

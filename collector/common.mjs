@@ -57,7 +57,12 @@ export async function loadSites(onlyId) {
 // листа «Сайты». Если сайт и правда не работает, ставят «Проверять: Нет».
 export function splitUnverified(sites) {
   const bad = new Set([HEALTH.down, HEALTH.manual, HEALTH.stub]);
-  const flagged = new Map((readJson(path.join(DATA, 'health', 'latest.json'))?.sites || [])
+  const health = readJson(path.join(DATA, 'health', 'latest.json'));
+  // Остановленная проверка работы сохраняет неполный результат: по нему нельзя решать, кого пропускать.
+  if (health?.stopped) {
+    throw new Error(`Проверка работы сайтов была остановлена (проверено ${health.checked} из ${health.planned}). Запустите её заново до конца и дождитесь результата, потом запускайте эту проверку`);
+  }
+  const flagged = new Map((health?.sites || [])
     .filter((s) => bad.has(s.health)).map((s) => [String(s.id), s]));
   const run = [];
   const skipped = [];
