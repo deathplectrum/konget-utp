@@ -9,7 +9,7 @@ aggregate:
 
 models:
   list_url: /
-  link: a[href*="/models/"], a[href*="/model/"]
+  link: a[href*="/models/"], a[href*="/model/"], a[href^="/cars/"]
   max_links: 30
   page:
     title: h1
