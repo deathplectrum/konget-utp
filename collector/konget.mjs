@@ -13,7 +13,7 @@ import {
   SKIP_REASON, argValue, keepUnchecked, loadSites, splitUnverified, log, previousOf, runQueue, siteBase, siteUrl, store,
 } from './common.mjs';
 
-const PARALLEL = Number(process.env.PARALLEL) || 6;
+const PARALLEL = Number(process.env.PARALLEL) || 10;
 const TIMEOUT = 30_000;
 const RETRY_TIMEOUT = 60_000;
 // Отложенный скрипт добавляется через N секунд после загрузки (обычно около 9 с),
@@ -25,12 +25,19 @@ async function checkOnce(browser, site, timeout) {
   const page = await context.newPage();
   const requests = [];
   page.on('request', (req) => requests.push(req.url()));
+  // Картинки, видео и шрифты для поиска скрипта не нужны: без них страницы грузятся заметно быстрее.
+  await page.route('**/*', (route) => (['image', 'media', 'font'].includes(route.request().resourceType()) ? route.abort() : route.continue()));
   try {
     const res = await page.goto(siteUrl(site), { waitUntil: 'domcontentloaded', timeout });
     // Код страницы, как его отдал сервер: по нему видно, обычный скрипт или отложенный.
     const html = await res?.text().catch(() => '') || '';
     await page.waitForLoadState('load', { timeout: 15_000 }).catch(() => {});
-    await page.waitForTimeout(SETTLE_MS);
+    // Ждём отложенный скрипт, но как только Конгет заметен (в запросах или в коде страницы), дальше не ждём.
+    const until = Date.now() + SETTLE_MS;
+    while (Date.now() < until) {
+      if (requests.some((u) => /konget/i.test(u)) || /konget/i.test(await page.content().catch(() => ''))) break;
+      await page.waitForTimeout(500);
+    }
     // Плюс код страницы после загрузки: туда попадают скрипты, добавленные позже.
     const dom = await page.content().catch(() => '');
     return { html, dom, requests, status: res?.status() || 0 };
