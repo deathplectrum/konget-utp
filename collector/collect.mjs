@@ -135,14 +135,41 @@ async function collectModelPages(context, site, cfg) {
   try {
     links = await list.$$eval(cfg.link, (els, nameSel) => els.map((a) => {
       const nameEl = nameSel ? a.querySelector(nameSel) : null;
-      return { href: a.href, name: ((nameEl || a).innerText || (nameEl || a).textContent || '').trim() };
+      // Ближайший блок вокруг ссылки, где уже написана цена («TIVOLI от 3 095 000 ₽»).
+      let n = a;
+      let around = '';
+      for (let i = 0; i < 5 && n; i += 1, n = n.parentElement) {
+        const t = (n.innerText || '').replace(/\s+/g, ' ');
+        if (/\d[\d\s\u00a0]{4,}\s*₽/.test(t)) { around = t; break; }
+      }
+      return { href: a.href, name: ((nameEl || a).innerText || (nameEl || a).textContent || '').trim(), around };
     }), cfg.name);
+    // Меню в разметке сайта: "name": "T1 от 3 520 000 ₽", "url": "/models/t1".
+    const html = await list.content();
+    for (const m of html.matchAll(/"name":\s*"([^"]*?от[^"]*?₽)"\s*,\s*"url":\s*"([^"]+)"/g)) {
+      links.push({ href: new URL(m[2], list.url()).href, name: '', around: m[1], onlyPrice: true });
+    }
   } finally {
     await list.close();
   }
   // Одна и та же страница бывает в меню с разными хвостами: …/gs4?mobile, …/gs4?main_menu, …/gs4/.
   const seen = new Set();
   const key = (href) => href.split(/[?#]/)[0].replace(/\/+$/, '');
+  // Цены моделей с самой главной: запасной путь, если на странице модели цены нет.
+  // Одна модель бывает в меню с хвостом (?main_menu) и без: цену из адреса без хвоста считаем главной.
+  const plainPrice = new Map();
+  const menuPrice = new Map();
+  const minPrice = (cfg.page || {}).min_price || 0;
+  for (const l of links) {
+    const prices = parsePrices(l.around || '').filter((n) => n >= minPrice);
+    // Блок с несколькими разными ценами — не карточка одной модели: такую цену не берём.
+    if (!prices.length || (!l.onlyPrice && new Set(prices).size > 1)) continue;
+    const target = /[?#]/.test(l.href) ? menuPrice : plainPrice;
+    const k = key(l.href);
+    target.set(k, Math.min(...prices, target.get(k) ?? Infinity));
+  }
+  const listPrice = { get: (k) => plainPrice.get(k) ?? menuPrice.get(k) };
+  links = links.filter((l) => !l.onlyPrice);
   links = links.filter((l) => l.href && !seen.has(key(l.href)) && seen.add(key(l.href)));
   if (!links.length) throw new Error(`На ${cfg.list_url} не нашлось ссылок на модели`);
   if (cfg.max_links) links = links.slice(0, cfg.max_links);
@@ -176,10 +203,11 @@ async function collectModelPages(context, site, cfg) {
       const raw = (found.title || link.name).split('\n').map((l) => l.trim()).find(Boolean) || '';
       const name = cleanModel(generic.test(raw) ? fromUrl() : raw, site.brand);
       // Снимок: если сценарий не дописан, или на странице модели не нашлось цены (один на сайт).
-      if (!hasSelectors || (!prices.length && !screens.length)) screens.push(await snapshot(p, site, `model-${i}`));
+      if (!hasSelectors || (!prices.length && listPrice.get(key(link.href)) == null && !screens.length)) screens.push(await snapshot(p, site, `model-${i}`));
+      const fromList = listPrice.get(key(link.href));
       models.push({
         model: name,
-        price: prices.length ? Math.min(...prices) : '-',
+        price: prices.length ? Math.min(...prices) : (fromList ?? '-'),
         max_benefit: benefits.length ? Math.max(...benefits) : '-',
         source_url: link.href,
       });
@@ -297,6 +325,10 @@ async function collectSiteWith(browser, site) {
     // Лендинг без списка моделей (Tilda и похожие): берём с главной самую низкую цену и самую большую выгоду по всему сайту.
     // Это не цены по моделям, но по ним видно, когда на сайте поменялось предложение.
     let byAi = false;
+    // У части сайтов движка нет страниц моделей, но на главной цены «от» есть: это нормальный результат, а не замечание.
+    if (site.template && site.template !== '*' && rows.some((r) => r.model && r.price !== '-')) {
+      for (let i = notes.length - 1; i >= 0; i -= 1) if (/не нашлось ссылок на модели/.test(notes[i])) notes.splice(i, 1);
+    }
     // Если подключён ИИ, сначала просим его выписать модели и цены с главной: это точнее общей цены по сайту.
     if (site.aggregate && !rows.some((r) => r.model) && aiConfigured()) {
       try {
