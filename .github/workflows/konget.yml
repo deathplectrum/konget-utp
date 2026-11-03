@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  actions: read # узнать, идёт ли проверка работы
 
 concurrency:
   group: konget
@@ -30,6 +31,10 @@ jobs:
           cache: npm
 
       - run: npm ci
+      - name: Дождаться окончания проверки работы сайтов
+        run: node collector/wait-health.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - uses: actions/cache@v4
         with:
           path: ~/.cache/ms-playwright
