@@ -21,6 +21,7 @@ export const KONGET = {
 export const KONGET_ORDER = [KONGET.missing, KONGET.wrong, KONGET.noToken, KONGET.manual, KONGET.down, KONGET.ok];
 
 export const SLOW_SECONDS = 10;
+export const PROTECTED_CODES = [401, 403, 429];
 const MIN_TEXT = 80; // на живой странице дилера текста точно больше
 
 // Страница-заглушка вместо сайта: «сайт в разработке», «домен продаётся», хостинг не оплачен.
@@ -36,7 +37,7 @@ const STUB = [
 
 // Защита сайта не пускает проверку (часто закрыт доступ из-за рубежа, откуда работает GitHub).
 // Людям сайт может открываться, но проверить его программа не может.
-const BLOCKED = /web\s+page\s+blocked|access\s+denied|403\s+forbidden|доступ\s+(запрещ[её]н|ограничен)|подтвердите,?\s+что\s+вы\s+не\s+робот|checking\s+your\s+browser/i;
+export const BLOCKED = /web\s+page\s+blocked|access\s+denied|403\s+forbidden|доступ\s+(запрещ[её]н|ограничен)|подтвердите,?\s+что\s+вы\s+не\s+робот|checking\s+your\s+browser/i;
 
 // Итог проверки сайта по тому, что вернул браузер.
 // Ошибки, после которых точно ясно, что сайт не работает: домена нет или сервер сам отказал.
@@ -58,19 +59,25 @@ export function healthVerdict({ error, status, seconds, text = '', title = '', s
   if (BLOCKED.test(`${title}\n${text.slice(0, 2000)}`)) {
     return { health: HEALTH.manual, reason: 'Защита сайта не пустила проверку. Людям сайт может открываться, проверьте вручную' };
   }
+  // 401, 403 и 429 чаще всего значат защиту от роботов: людям сайт открывается.
+  if (PROTECTED_CODES.includes(status)) {
+    return { health: HEALTH.manual, reason: `Сайт ответил кодом ${status}: похоже на защиту от роботов. Людям сайт может открываться, проверьте вручную` };
+  }
   if (status >= 400) return { health: HEALTH.down, reason: `Сайт ответил ошибкой ${status}` };
+  // Редирект на другой домен (например, филиал ведёт на сайт группы) — это нормально, просто отмечаем.
+  let redirect = '';
   if (site && finalUrl && baseDomain(site) !== baseDomain(finalUrl)) {
     let to = finalUrl;
     try { to = new URL(finalUrl).hostname; } catch { /* как есть */ }
-    return { health: HEALTH.manual, reason: `Адрес перенаправляет на другой сайт: ${to}. Проверьте вручную` };
+    redirect = `Перенаправляет на ${to}`;
   }
   const all = `${title}\n${text}`;
   const stub = STUB.find((re) => re.test(all));
   if (stub) return { health: HEALTH.stub, reason: `На странице: «${all.match(stub)[0]}»` };
   if (text.replace(/\s+/g, ' ').trim().length < MIN_TEXT) return { health: HEALTH.stub, reason: 'Страница почти пустая' };
   if (!title.trim()) return { health: HEALTH.manual, reason: 'У страницы нет заголовка: возможно, это проверка на робота. Проверьте вручную' };
-  if (seconds > SLOW_SECONDS) return { health: HEALTH.slow, reason: `Открывался ${Math.round(seconds)} с` };
-  return { health: HEALTH.ok, reason: '' };
+  if (seconds > SLOW_SECONDS) return { health: HEALTH.slow, reason: [`Открывался ${Math.round(seconds)} с`, redirect].filter(Boolean).join('. ') };
+  return { health: HEALTH.ok, reason: redirect };
 }
 
 // Движок сайта: по нему подбираем общий шаблон для сверки УТП (у сайтов на одном движке
@@ -134,7 +141,7 @@ function kindOf(html, token) {
 
 // html — код страницы, как его отдал сервер; dom — код после загрузки и ожидания; requests — адреса всех файлов, которые загрузил браузер
 // (включая те, что появились через несколько секунд или из контейнера).
-export function kongetVerdict({ error, html = '', dom = '', requests = [], expected = '' }) {
+export function kongetVerdict({ error, html = '', dom = '', requests = [], expected = '', status = 0 }) {
   if (error) return { konget: KONGET.down, tokens: [], reason: error };
   const loaded = requests.filter((u) => /konget/i.test(u));
   const inCode = [...`${html}\n${dom}`.matchAll(/[^\s"'<>]*konget[^\s"'<>]*/gi)].map((m) => m[0]);
@@ -142,6 +149,10 @@ export function kongetVerdict({ error, html = '', dom = '', requests = [], expec
   const where = loaded[0] || inCode[0] || '';
   const container = CONTAINER.test(`${html}\n${dom}`) || requests.some((u) => CONTAINER.test(u));
   if (!loaded.length && !inCode.length) {
+    // Сайт ответил защитой от роботов: настоящей страницы программа не видела, «скрипта нет» утверждать нельзя.
+    if (PROTECTED_CODES.includes(status) || BLOCKED.test(dom.replace(/<[^>]+>/g, ' ').slice(0, 2000))) {
+      return { konget: KONGET.manual, tokens, reason: `Сайт ответил защитой от роботов${status ? ` (код ${status})` : ''}, страницу программа не увидела. Проверьте вручную` };
+    }
     return container
       ? { konget: KONGET.manual, tokens, reason: 'Скрипт не найден, но на сайте есть контейнер тегов (например, Google Tag Manager). Скрипт может лежать в нём, проверьте сами' }
       : { konget: KONGET.missing, tokens, reason: 'В коде сайта и в загруженных файлах нет app.konget' };

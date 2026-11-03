@@ -22,9 +22,9 @@ test('сайт работает, медленный, сломан или заг�
   assert.equal(healthVerdict({ status: 200, seconds: 1, title: 'Домен example.ru продаётся', text: LIVE }).health, HEALTH.stub);
 });
 
-test('переадресация на другой сайт и страница без заголовка просят проверить вручную', () => {
+test('редирект на другой домен не ошибка, страница без заголовка просит проверить вручную', () => {
   const ok = { status: 200, seconds: 1, text: LIVE, title: 'Дилер' };
-  assert.equal(healthVerdict({ ...ok, site: 'a.agat-group.com', finalUrl: 'https://xn--80aai5d.xn--p1ai/' }).health, HEALTH.manual);
+  assert.equal(healthVerdict({ ...ok, site: 'a.agat-group.com', finalUrl: 'https://xn--80aai5d.xn--p1ai/' }).health, HEALTH.ok);
   assert.equal(healthVerdict({ ...ok, site: 'lada42.ru', finalUrl: 'https://www.lada42.ru/' }).health, HEALTH.ok);
   assert.equal(healthVerdict({ ...ok, title: '' }).health, HEALTH.manual);
 });
@@ -270,4 +270,16 @@ test('шапка ищется в первых строках, данные не 
   const sites = parseSites([[], ['', 'ID', 'Сайт', 'Проверять'], ['', '5', 'a.ru', 'Да']]);
   assert.equal(sites.length, 1);
   assert.equal(sites[0].id, 5);
+});
+
+test('проверка работы: 403 — защита, редирект на другой домен — не ошибка', async () => {
+  const { healthVerdict, kongetVerdict, HEALTH, KONGET } = await import('./checks.mjs');
+  const page = { title: 'Сайт', text: 'текст '.repeat(40), seconds: 1 };
+  assert.equal(healthVerdict({ ...page, status: 403 }).health, HEALTH.manual);
+  assert.equal(healthVerdict({ ...page, status: 404 }).health, HEALTH.down);
+  const redirect = healthVerdict({ ...page, status: 200, site: 'a.agat-group.com', finalUrl: 'https://xn--80aai5d.xn--p1ai/' });
+  assert.equal(redirect.health, HEALTH.ok);
+  assert.match(redirect.reason, /Перенаправляет/);
+  assert.equal(kongetVerdict({ html: '<html>403</html>', dom: '', status: 403 }).konget, KONGET.manual);
+  assert.equal(kongetVerdict({ html: '<html>ok</html>', dom: '', status: 200 }).konget, KONGET.missing);
 });
