@@ -99,6 +99,26 @@ export const FALLBACK = {
 
 const norm = (v) => String(v ?? '').trim().toLowerCase();
 
+// Данные в листах начинаются не выше 3-й строки (B3): выше человек держит шапку и оформление.
+export const FIRST_DATA_ROW = 3;
+const HEADER_SEARCH_ROWS = 6;
+
+// Строка заголовков — та из первых строк листа, где больше всего наших заголовков (нужно хотя бы два).
+// rows — массив строк листа сверху (индексы с нуля). Возвращает индекс строки или -1.
+export function findHeaderRow(rows, titles) {
+  const want = new Set(titles.map(norm));
+  let best = -1;
+  let bestCount = 1;
+  rows.slice(0, HEADER_SEARCH_ROWS).forEach((r, i) => {
+    const n = (r || []).filter((c) => want.has(norm(c))).length;
+    if (n > bestCount) {
+      best = i;
+      bestCount = n;
+    }
+  });
+  return best;
+}
+
 // Раскладывает колонки листа по заголовкам, которые стоят в таблице (строка 1).
 // Сначала точное совпадение, потом по началу: «Статус» найдёт «Статус на 2026-10-29».
 // lists — значения выпадающих списков по номеру колонки таблицы: значение не из списка
@@ -142,7 +162,11 @@ export const SITES_SHEET = 'Сайты';
 // Лист «Сайты» целиком (строка 1 — заголовки) → список сайтов для проверок.
 // Колонки ищем по заголовкам, поэтому их можно переставлять и удалять ненужные.
 // Пустые строки и строки без ID или адреса пропускаем; «Проверять: Нет» — сайт временно не проверяем.
-export function parseSites([header = [], ...rows]) {
+export function parseSites(grid) {
+  const found = findHeaderRow(grid, ['ID', 'Сайт', 'Бренд', 'Компания', 'Проверять']);
+  const at0 = found < 0 ? 0 : found;
+  const header = grid[at0] || [];
+  const rows = grid.slice(at0 + 1);
   const at = (title) => header.findIndex((h) => norm(h) === norm(title));
   const idx = {
     id: at('ID'), company: at('Компания'), site: at('Сайт'), brand: at('Бренд'), responsible: at('Ответственный'),
