@@ -32,11 +32,18 @@ jobs:
           cache: npm
 
       - run: npm ci
+      # Браузер Playwright берём из кэша: так не качаем его заново при каждом запуске.
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+
       - run: npx playwright install --with-deps chromium
 
       - name: Собрать цены и выгоды
         env:
           SITE: ${{ inputs.site }}
+          PARALLEL: 6 # сайтов одновременно (раньше 3)
           # Список сайтов — из листа «Сайты» Google-таблицы.
           GOOGLE_SERVICE_ACCOUNT: ${{ secrets.GOOGLE_SERVICE_ACCOUNT }}
           SHEET_ID: ${{ secrets.SHEET_ID }}
