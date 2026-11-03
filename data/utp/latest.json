@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-02",
-  "checked_at": "2026-11-02T16:42:12.527Z",
-  "previous_date": "2026-11-01",
-  "total_seconds": 1933,
+  "date": "2026-11-03",
+  "checked_at": "2026-11-03T11:01:30.245Z",
+  "previous_date": "2026-11-02",
+  "total_seconds": 592,
   "parallel": 3,
   "summary": {
-    "Не изменилось": 2,
-    "Изменилось": 1,
-    "Требует проверки": 63,
-    "Ошибка доступа": 44,
+    "Не изменилось": 7,
+    "Изменилось": 9,
+    "Требует проверки": 51,
+    "Ошибка доступа": 43,
     "Первая проверка": 57,
     "Нет сценария": 20
   },
@@ -449,21 +449,6 @@
       "screens": []
     },
     {
-      "id": 153,
-      "company": "БОЛИВАР VOYAH",
-      "responsible": "",
-      "site": "voyah-bolivar.ru",
-      "brand": "VOYAH",
-      "models": [],
-      "screens": [],
-      "comment": "Обход моделей: На https://voyah-bolivar.ru/ не нашлось ссылок на модели",
-      "status": "access_error",
-      "seconds": 9,
-      "pages_opened": 1,
-      "change": "Ошибка доступа",
-      "changes": []
-    },
-    {
       "id": 156,
       "company": "[ct]БОРИСХОФ ТАНК",
       "responsible": "",
@@ -756,120 +741,6 @@
       "changes": []
     },
     {
-      "id": 6,
-      "company": "",
-      "responsible": "",
-      "site": "gac-autoimport.ru",
-      "brand": "GAC",
-      "models": [
-        {
-          "model": "GS4",
-          "price": 2999000,
-          "max_benefit": "-",
-          "source_url": "https://gac-autoimport.ru/models/gs4?mobile"
-        },
-        {
-          "model": "GS8",
-          "price": 4049000,
-          "max_benefit": "-",
-          "source_url": "https://gac-autoimport.ru/models/new-gs8?mobile"
-        },
-        {
-          "model": "НОВЫЙ AION V",
-          "price": 4099000,
-          "max_benefit": "-",
-          "source_url": "https://gac-autoimport.ru/models/aion-v?mobile"
-        },
-        {
-          "model": "S7",
-          "price": 5699000,
-          "max_benefit": "-",
-          "source_url": "https://gac-autoimport.ru/models/s7?mobile"
-        },
-        {
-          "model": "НОВЫЙ GAC HYPTEC HT",
-          "price": 5699000,
-          "max_benefit": "-",
-          "source_url": "https://gac-autoimport.ru/models/hyptec-ht?mobile"
-        },
-        {
-          "model": "НОВЫЙ GAC S9",
-          "price": 6599000,
-          "max_benefit": "-",
-          "source_url": "https://gac-autoimport.ru/models/s9?mobile"
-        },
-        {
-          "model": "Empow",
-          "price": 2799000,
-          "max_benefit": "-",
-          "source_url": "https://gac-autoimport.ru/models/empow?mobile"
-        },
-        {
-          "model": "M8",
-          "price": 6249999,
-          "max_benefit": "-",
-          "source_url": "https://gac-autoimport.ru/models/m8?mobile"
-        },
-        {
-          "model": "GS3",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://gac-autoimport.ru/models/gs3?main_menu"
-        }
-      ],
-      "screens": [
-        "data/screens/6/model-8.jpg"
-      ],
-      "comment": "Не нашлась цена: GS3; Собрано по общему шаблону движка TradeDealer",
-      "template": "TradeDealer",
-      "status": "needs_check",
-      "seconds": 104,
-      "pages_opened": 11,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
-      "id": 8,
-      "company": "",
-      "responsible": "",
-      "site": "belgee-aem.ru",
-      "brand": "Belgee",
-      "models": [
-        {
-          "model": "Новый X50",
-          "price": 2099990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-aem.ru/"
-        },
-        {
-          "model": "X50+",
-          "price": 2169990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-aem.ru/"
-        },
-        {
-          "model": "S50",
-          "price": 1729990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-aem.ru/"
-        },
-        {
-          "model": "X70",
-          "price": 2529990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-aem.ru/"
-        }
-      ],
-      "screens": [],
-      "comment": "Обход моделей: На https://belgee-aem.ru/ не нашлось ссылок на модели; Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "needs_check",
-      "seconds": 13,
-      "pages_opened": 2,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
       "id": 9,
       "company": "",
       "responsible": "",
@@ -989,47 +860,6 @@
       "status": "needs_check",
       "seconds": 204,
       "pages_opened": 3,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
-      "id": 14,
-      "company": "АВАНГАРД Белджи",
-      "responsible": "",
-      "site": "belgee-avangard.ru",
-      "brand": "Belgee",
-      "models": [
-        {
-          "model": "Новый X50",
-          "price": 2099990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-avangard.ru/"
-        },
-        {
-          "model": "X50+",
-          "price": 2169990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-avangard.ru/"
-        },
-        {
-          "model": "S50",
-          "price": 1729990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-avangard.ru/"
-        },
-        {
-          "model": "X70",
-          "price": 2529990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-avangard.ru/"
-        }
-      ],
-      "screens": [],
-      "comment": "Обход моделей: На https://belgee-avangard.ru/ не нашлось ссылок на модели; Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "needs_check",
-      "seconds": 13,
-      "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1235,148 +1065,36 @@
       "brand": "JETOUR",
       "models": [
         {
-          "model": "T1 ГИБРИД",
-          "price": "-",
-          "max_benefit": 200000,
-          "source_url": "https://avtoban-jetour.ru/models/t1-hybrid"
-        },
-        {
-          "model": "T1",
-          "price": "-",
+          "model": "JETOUR T1",
+          "price": 4499900,
           "max_benefit": 300000,
-          "source_url": "https://avtoban-jetour.ru/models/t1"
+          "source_url": "https://avtoban-jetour.ru"
         },
         {
-          "model": "T2",
-          "price": "-",
+          "model": "JETOUR T2",
+          "price": 3520000,
           "max_benefit": 440000,
-          "source_url": "https://avtoban-jetour.ru/models/t2"
+          "source_url": "https://avtoban-jetour.ru"
         },
         {
-          "model": "DASHING",
-          "price": "-",
+          "model": "JETOUR DASHING",
+          "price": 3699000,
           "max_benefit": 600000,
-          "source_url": "https://avtoban-jetour.ru/models/dashing"
+          "source_url": "https://avtoban-jetour.ru"
         },
         {
-          "model": "X70+",
-          "price": "-",
+          "model": "JETOUR X70+",
+          "price": 2159900,
           "max_benefit": 560000,
-          "source_url": "https://avtoban-jetour.ru/models/x70plus"
-        },
-        {
-          "model": "X90+",
-          "price": "-",
-          "max_benefit": 200000,
-          "source_url": "https://avtoban-jetour.ru/models/x90plus"
+          "source_url": "https://avtoban-jetour.ru"
         }
       ],
-      "screens": [
-        "data/screens/23/model-0.jpg"
-      ],
-      "comment": "Не нашлась цена: T1 ГИБРИД, T1, T2, DASHING, X70+, X90+; Собрано по общему шаблону движка TradeDealer",
+      "screens": [],
+      "comment": "Обход моделей: page.goto: Timeout 45000ms exceeded.; Собрано по общему шаблону движка TradeDealer; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 54,
-      "pages_opened": 7,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
-      "id": 27,
-      "company": "АВТОИМПОРТ KGM РЯЗАНЬ",
-      "responsible": "",
-      "site": "kgm-autoimport.ru",
-      "brand": "KGM",
-      "models": [
-        {
-          "model": "TIVOLI",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://kgm-autoimport.ru/models/tivoli"
-        },
-        {
-          "model": "KORANDO",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://kgm-autoimport.ru/models/korando"
-        },
-        {
-          "model": "TORRES",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://kgm-autoimport.ru/models/torres"
-        },
-        {
-          "model": "REXTON",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://kgm-autoimport.ru/models/rexton"
-        }
-      ],
-      "screens": [
-        "data/screens/27/model-0.jpg"
-      ],
-      "comment": "Не нашлась цена: TIVOLI, KORANDO, TORRES, REXTON; Собрано по общему шаблону движка TradeDealer",
-      "template": "TradeDealer",
-      "status": "needs_check",
-      "seconds": 50,
-      "pages_opened": 5,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
-      "id": 28,
-      "company": "Джетур Лендинг",
-      "responsible": "",
-      "site": "jetour-ai71.ru",
-      "brand": "JETOUR",
-      "models": [
-        {
-          "model": "T1 ГИБРИД",
-          "price": "-",
-          "max_benefit": 200000,
-          "source_url": "https://jetour-ai71.ru/models/t1-hybrid"
-        },
-        {
-          "model": "T1",
-          "price": "-",
-          "max_benefit": 300000,
-          "source_url": "https://jetour-ai71.ru/models/t1"
-        },
-        {
-          "model": "T2",
-          "price": "-",
-          "max_benefit": 440000,
-          "source_url": "https://jetour-ai71.ru/models/t2"
-        },
-        {
-          "model": "DASHING",
-          "price": "-",
-          "max_benefit": 600000,
-          "source_url": "https://jetour-ai71.ru/models/dashing"
-        },
-        {
-          "model": "X70+",
-          "price": "-",
-          "max_benefit": 560000,
-          "source_url": "https://jetour-ai71.ru/models/x70plus"
-        },
-        {
-          "model": "X90+",
-          "price": "-",
-          "max_benefit": 200000,
-          "source_url": "https://jetour-ai71.ru/models/x90plus"
-        }
-      ],
-      "screens": [
-        "data/screens/28/model-0.jpg"
-      ],
-      "comment": "Не нашлась цена: T1 ГИБРИД, T1, T2, DASHING, X70+, X90+; Собрано по общему шаблону движка TradeDealer",
-      "template": "TradeDealer",
-      "status": "needs_check",
-      "seconds": 57,
-      "pages_opened": 7,
+      "seconds": 142,
+      "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1424,49 +1142,6 @@
       "status": "needs_check",
       "seconds": 201,
       "pages_opened": 3,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
-      "id": 41,
-      "company": "КГМ КЕМЕРОВО",
-      "responsible": "",
-      "site": "kgm-avtoduk.ru",
-      "brand": "KGM",
-      "models": [
-        {
-          "model": "TIVOLI",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://kgm-avtoduk.ru/models/tivoli"
-        },
-        {
-          "model": "KORANDO",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://kgm-avtoduk.ru/models/korando"
-        },
-        {
-          "model": "TORRES",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://kgm-avtoduk.ru/models/torres"
-        },
-        {
-          "model": "REXTON",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://kgm-avtoduk.ru/models/rexton"
-        }
-      ],
-      "screens": [
-        "data/screens/41/model-0.jpg"
-      ],
-      "comment": "Не нашлась цена: TIVOLI, KORANDO, TORRES, REXTON; Собрано по общему шаблону движка TradeDealer",
-      "template": "TradeDealer",
-      "status": "needs_check",
-      "seconds": 50,
-      "pages_opened": 5,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1583,151 +1258,6 @@
       "status": "needs_check",
       "seconds": 161,
       "pages_opened": 4,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
-      "id": 105,
-      "company": "ГАК АЕМ",
-      "responsible": "",
-      "site": "gac-barnaul.ru",
-      "brand": "GAC",
-      "models": [
-        {
-          "model": "GS4",
-          "price": 2999000,
-          "max_benefit": "-",
-          "source_url": "https://gac-barnaul.ru/models/gs4?mobile"
-        },
-        {
-          "model": "GS8",
-          "price": 4049000,
-          "max_benefit": "-",
-          "source_url": "https://gac-barnaul.ru/models/new-gs8?mobile"
-        },
-        {
-          "model": "НОВЫЙ AION V",
-          "price": 4099000,
-          "max_benefit": "-",
-          "source_url": "https://gac-barnaul.ru/models/aion-v?mobile"
-        },
-        {
-          "model": "S7",
-          "price": 5699000,
-          "max_benefit": "-",
-          "source_url": "https://gac-barnaul.ru/models/s7?mobile"
-        },
-        {
-          "model": "НОВЫЙ GAC HYPTEC HT",
-          "price": 5699000,
-          "max_benefit": "-",
-          "source_url": "https://gac-barnaul.ru/models/hyptec-ht?mobile"
-        },
-        {
-          "model": "НОВЫЙ GAC S9",
-          "price": 6599000,
-          "max_benefit": "-",
-          "source_url": "https://gac-barnaul.ru/models/s9?mobile"
-        },
-        {
-          "model": "Empow",
-          "price": 2799000,
-          "max_benefit": "-",
-          "source_url": "https://gac-barnaul.ru/models/empow?mobile"
-        },
-        {
-          "model": "M8",
-          "price": 6249999,
-          "max_benefit": "-",
-          "source_url": "https://gac-barnaul.ru/models/m8?mobile"
-        },
-        {
-          "model": "GS3",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://gac-barnaul.ru/models/gs3?main_menu"
-        }
-      ],
-      "screens": [
-        "data/screens/105/model-8.jpg"
-      ],
-      "comment": "Не нашлась цена: GS3; Собрано по общему шаблону движка TradeDealer",
-      "template": "TradeDealer",
-      "status": "needs_check",
-      "seconds": 108,
-      "pages_opened": 11,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
-      "id": 106,
-      "company": "ТЕНЕТ ПЛЮС БЕТА",
-      "responsible": "",
-      "site": "betasever-tenetplus.ru",
-      "brand": "TENET Plus",
-      "models": [
-        {
-          "model": "L4",
-          "price": 2390000,
-          "max_benefit": "-",
-          "source_url": "https://betasever-tenetplus.ru/"
-        },
-        {
-          "model": "L6",
-          "price": 2790000,
-          "max_benefit": "-",
-          "source_url": "https://betasever-tenetplus.ru/"
-        }
-      ],
-      "screens": [],
-      "comment": "Обход моделей: На https://betasever-tenetplus.ru/ не нашлось ссылок на модели; Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "needs_check",
-      "seconds": 12,
-      "pages_opened": 2,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
-      "id": 107,
-      "company": "КГМ БЕТА",
-      "responsible": "",
-      "site": "kgm-betasever.ru",
-      "brand": "KGM",
-      "models": [
-        {
-          "model": "TIVOLI",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://kgm-betasever.ru/models/tivoli"
-        },
-        {
-          "model": "KORANDO",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://kgm-betasever.ru/models/korando"
-        },
-        {
-          "model": "TORRES",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://kgm-betasever.ru/models/torres"
-        },
-        {
-          "model": "REXTON",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://kgm-betasever.ru/models/rexton"
-        }
-      ],
-      "screens": [
-        "data/screens/107/model-0.jpg"
-      ],
-      "comment": "Не нашлась цена: TIVOLI, KORANDO, TORRES, REXTON; Собрано по общему шаблону движка TradeDealer",
-      "template": "TradeDealer",
-      "status": "needs_check",
-      "seconds": 55,
-      "pages_opened": 5,
       "change": "Требует проверки",
       "changes": []
     },
@@ -2053,61 +1583,6 @@
       "changes": []
     },
     {
-      "id": 136,
-      "company": "[ct]АМР джетур",
-      "responsible": "",
-      "site": "jetour-amr-saratov.ru",
-      "brand": "Jetour",
-      "models": [
-        {
-          "model": "T1 ГИБРИД",
-          "price": "-",
-          "max_benefit": 200000,
-          "source_url": "https://jetour-amr-saratov.ru/models/t1-hybrid"
-        },
-        {
-          "model": "T1",
-          "price": "-",
-          "max_benefit": 300000,
-          "source_url": "https://jetour-amr-saratov.ru/models/t1"
-        },
-        {
-          "model": "T2",
-          "price": "-",
-          "max_benefit": 440000,
-          "source_url": "https://jetour-amr-saratov.ru/models/t2"
-        },
-        {
-          "model": "DASHING",
-          "price": "-",
-          "max_benefit": 600000,
-          "source_url": "https://jetour-amr-saratov.ru/models/dashing"
-        },
-        {
-          "model": "X70+",
-          "price": "-",
-          "max_benefit": 560000,
-          "source_url": "https://jetour-amr-saratov.ru/models/x70plus"
-        },
-        {
-          "model": "X90+",
-          "price": "-",
-          "max_benefit": 200000,
-          "source_url": "https://jetour-amr-saratov.ru/models/x90plus"
-        }
-      ],
-      "screens": [
-        "data/screens/136/model-0.jpg"
-      ],
-      "comment": "Не нашлась цена: T1 ГИБРИД, T1, T2, DASHING, X70+, X90+; Собрано по общему шаблону движка TradeDealer",
-      "template": "TradeDealer",
-      "status": "needs_check",
-      "seconds": 48,
-      "pages_opened": 7,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
       "id": 137,
       "company": "[ct]АМР чат-лендинг Саратов",
       "responsible": "",
@@ -2173,12 +1648,6 @@
       "brand": "GAC",
       "models": [
         {
-          "model": "GS4",
-          "price": 2999000,
-          "max_benefit": "-",
-          "source_url": "https://gac-artex-rnd.ru/models/gs4?mobile"
-        },
-        {
           "model": "GS8",
           "price": 4049000,
           "max_benefit": "-",
@@ -2219,13 +1688,19 @@
           "price": 6249999,
           "max_benefit": "-",
           "source_url": "https://gac-artex-rnd.ru/models/m8?mobile"
+        },
+        {
+          "model": "GS3",
+          "price": 2449000,
+          "max_benefit": "-",
+          "source_url": "https://gac-artex-rnd.ru/models/gs3?main_menu"
         }
       ],
       "screens": [],
-      "comment": "Не открылась https://gac-artex-rnd.ru/models/gs3?main_menu: page.goto: Timeout 45000ms exceeded.; Собрано по общему шаблону движка TradeDealer",
+      "comment": "Не открылась https://gac-artex-rnd.ru/models/gs4?mobile: page.goto: Timeout 45000ms exceeded.; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 160,
+      "seconds": 143,
       "pages_opened": 11,
       "change": "Требует проверки",
       "changes": []
@@ -2280,48 +1755,40 @@
       "models": [
         {
           "model": "T1 ГИБРИД",
-          "price": "-",
+          "price": 4499900,
           "max_benefit": 200000,
           "source_url": "https://jetour-artex.ru/models/t1-hybrid"
         },
         {
           "model": "T1",
-          "price": "-",
+          "price": 3520000,
           "max_benefit": 300000,
           "source_url": "https://jetour-artex.ru/models/t1"
         },
         {
           "model": "T2",
-          "price": "-",
+          "price": 3699000,
           "max_benefit": 440000,
           "source_url": "https://jetour-artex.ru/models/t2"
         },
         {
           "model": "DASHING",
-          "price": "-",
+          "price": 2159900,
           "max_benefit": 600000,
           "source_url": "https://jetour-artex.ru/models/dashing"
         },
         {
           "model": "X70+",
-          "price": "-",
+          "price": 2489900,
           "max_benefit": 560000,
           "source_url": "https://jetour-artex.ru/models/x70plus"
-        },
-        {
-          "model": "X90+",
-          "price": "-",
-          "max_benefit": 200000,
-          "source_url": "https://jetour-artex.ru/models/x90plus"
         }
       ],
-      "screens": [
-        "data/screens/146/model-0.jpg"
-      ],
-      "comment": "Не нашлась цена: T1 ГИБРИД, T1, T2, DASHING, X70+, X90+; Собрано по общему шаблону движка TradeDealer",
+      "screens": [],
+      "comment": "Не открылась https://jetour-artex.ru/models/x90plus: page.goto: Timeout 45000ms exceeded.; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 58,
+      "seconds": 96,
       "pages_opened": 7,
       "change": "Требует проверки",
       "changes": []
@@ -2335,7 +1802,7 @@
       "models": [
         {
           "model": "Обновленный EVOLUTE i‑JOY",
-          "price": "-",
+          "price": 2199000,
           "max_benefit": "-",
           "source_url": "https://evolute-bolivar.ru/models/i-joy-new"
         },
@@ -2347,18 +1814,18 @@
         },
         {
           "model": "Новый i‑SKY",
-          "price": "-",
+          "price": 2950000,
           "max_benefit": "-",
           "source_url": "https://evolute-bolivar.ru/models/i-sky-new"
         }
       ],
       "screens": [
-        "data/screens/151/model-0.jpg"
+        "data/screens/151/model-1.jpg"
       ],
-      "comment": "Не нашлась цена: Обновленный EVOLUTE i‑JOY, Гибридный кроссовер EVOLUTE I-SPACE, Новый i‑SKY; Собрано по общему шаблону движка TradeDealer",
+      "comment": "Не нашлась цена: Гибридный кроссовер EVOLUTE I-SPACE; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 25,
+      "seconds": 26,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -2383,6 +1850,41 @@
       "status": "needs_check",
       "seconds": 158,
       "pages_opened": 4,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 153,
+      "company": "БОЛИВАР VOYAH",
+      "responsible": "",
+      "site": "voyah-bolivar.ru",
+      "brand": "VOYAH",
+      "models": [
+        {
+          "model": "TAISHAN",
+          "price": 9275000,
+          "max_benefit": 500000,
+          "source_url": "https://voyah-bolivar.ru"
+        },
+        {
+          "model": "DREAM",
+          "price": 7990000,
+          "max_benefit": 500000,
+          "source_url": "https://voyah-bolivar.ru"
+        },
+        {
+          "model": "FREE",
+          "price": 5590000,
+          "max_benefit": 500000,
+          "source_url": "https://voyah-bolivar.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Обход моделей: На https://voyah-bolivar.ru/ не нашлось ссылок на модели; Собрано по общему шаблону движка TradeDealer; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
+      "template": "TradeDealer",
+      "status": "needs_check",
+      "seconds": 303,
+      "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
     },
@@ -2658,47 +2160,6 @@
       "changes": []
     },
     {
-      "id": 168,
-      "company": "ВипАвто Импортерский Билджи",
-      "responsible": "",
-      "site": "belgee-vip.ru",
-      "brand": "Belgee",
-      "models": [
-        {
-          "model": "Новый X50",
-          "price": 2099990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-vip.ru/"
-        },
-        {
-          "model": "X50+",
-          "price": 2169990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-vip.ru/"
-        },
-        {
-          "model": "S50",
-          "price": 1729990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-vip.ru/"
-        },
-        {
-          "model": "X70",
-          "price": 2529990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-vip.ru/"
-        }
-      ],
-      "screens": [],
-      "comment": "Обход моделей: На https://belgee-vip.ru/ не нашлось ссылок на модели; Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "needs_check",
-      "seconds": 13,
-      "pages_opened": 2,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
       "id": 169,
       "company": "ВипАвто Импортерский Чери",
       "responsible": "",
@@ -2802,7 +2263,7 @@
       "models": [
         {
           "model": "S06",
-          "price": "-",
+          "price": 2589000,
           "max_benefit": "-",
           "source_url": "https://soueast-automarket.ru/models/s06"
         },
@@ -2820,68 +2281,13 @@
         }
       ],
       "screens": [
-        "data/screens/174/model-0.jpg"
+        "data/screens/174/model-2.jpg"
       ],
-      "comment": "Не нашлась цена: S06, S09; Собрано по общему шаблону движка TradeDealer",
+      "comment": "Не нашлась цена: S09; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 40,
+      "seconds": 41,
       "pages_opened": 4,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
-      "id": 175,
-      "company": "Джетур Гарант Моторс",
-      "responsible": "",
-      "site": "jetour-automarket.ru",
-      "brand": "Jetour",
-      "models": [
-        {
-          "model": "T1 ГИБРИД",
-          "price": "-",
-          "max_benefit": 200000,
-          "source_url": "https://jetour-automarket.ru/models/t1-hybrid"
-        },
-        {
-          "model": "T1",
-          "price": "-",
-          "max_benefit": 300000,
-          "source_url": "https://jetour-automarket.ru/models/t1"
-        },
-        {
-          "model": "T2",
-          "price": "-",
-          "max_benefit": 440000,
-          "source_url": "https://jetour-automarket.ru/models/t2"
-        },
-        {
-          "model": "DASHING",
-          "price": "-",
-          "max_benefit": 600000,
-          "source_url": "https://jetour-automarket.ru/models/dashing"
-        },
-        {
-          "model": "X70+",
-          "price": "-",
-          "max_benefit": 560000,
-          "source_url": "https://jetour-automarket.ru/models/x70plus"
-        },
-        {
-          "model": "X90+",
-          "price": "-",
-          "max_benefit": 200000,
-          "source_url": "https://jetour-automarket.ru/models/x90plus"
-        }
-      ],
-      "screens": [
-        "data/screens/175/model-0.jpg"
-      ],
-      "comment": "Не нашлась цена: T1 ГИБРИД, T1, T2, DASHING, X70+, X90+; Собрано по общему шаблону движка TradeDealer",
-      "template": "TradeDealer",
-      "status": "needs_check",
-      "seconds": 48,
-      "pages_opened": 7,
       "change": "Требует проверки",
       "changes": []
     },
@@ -3186,35 +2592,6 @@
       "status": "needs_check",
       "seconds": 118,
       "pages_opened": 21,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
-      "id": 188,
-      "company": "Демидыч Тенет Плюс",
-      "responsible": "",
-      "site": "demidich-tenetplus.ru",
-      "brand": "TENET Plus",
-      "models": [
-        {
-          "model": "L4",
-          "price": 2390000,
-          "max_benefit": "-",
-          "source_url": "https://demidich-tenetplus.ru/"
-        },
-        {
-          "model": "L6",
-          "price": 2790000,
-          "max_benefit": "-",
-          "source_url": "https://demidich-tenetplus.ru/"
-        }
-      ],
-      "screens": [],
-      "comment": "Обход моделей: На https://demidich-tenetplus.ru/ не нашлось ссылок на модели; Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "needs_check",
-      "seconds": 12,
-      "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
     },
@@ -3635,6 +3012,93 @@
       "changes": []
     },
     {
+      "id": 6,
+      "company": "",
+      "responsible": "",
+      "site": "gac-autoimport.ru",
+      "brand": "GAC",
+      "models": [
+        {
+          "model": "GS4",
+          "price": 2999000,
+          "max_benefit": "-",
+          "source_url": "https://gac-autoimport.ru/models/gs4?mobile"
+        },
+        {
+          "model": "GS8",
+          "price": 4049000,
+          "max_benefit": "-",
+          "source_url": "https://gac-autoimport.ru/models/new-gs8?mobile"
+        },
+        {
+          "model": "НОВЫЙ AION V",
+          "price": 4099000,
+          "max_benefit": "-",
+          "source_url": "https://gac-autoimport.ru/models/aion-v?mobile"
+        },
+        {
+          "model": "S7",
+          "price": 5699000,
+          "max_benefit": "-",
+          "source_url": "https://gac-autoimport.ru/models/s7?mobile"
+        },
+        {
+          "model": "НОВЫЙ GAC HYPTEC HT",
+          "price": 5699000,
+          "max_benefit": "-",
+          "source_url": "https://gac-autoimport.ru/models/hyptec-ht?mobile"
+        },
+        {
+          "model": "НОВЫЙ GAC S9",
+          "price": 6599000,
+          "max_benefit": "-",
+          "source_url": "https://gac-autoimport.ru/models/s9?mobile"
+        },
+        {
+          "model": "Empow",
+          "price": 2799000,
+          "max_benefit": "-",
+          "source_url": "https://gac-autoimport.ru/models/empow?mobile"
+        },
+        {
+          "model": "M8",
+          "price": 6249999,
+          "max_benefit": "-",
+          "source_url": "https://gac-autoimport.ru/models/m8?mobile"
+        },
+        {
+          "model": "GS3",
+          "price": 2449000,
+          "max_benefit": "-",
+          "source_url": "https://gac-autoimport.ru/models/gs3?main_menu"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка TradeDealer",
+      "template": "TradeDealer",
+      "status": "ok",
+      "seconds": 139,
+      "pages_opened": 11,
+      "change": "Изменилось",
+      "changes": [
+        "GS3: -/- → 2 449 000 ₽/-"
+      ],
+      "diff": [
+        {
+          "type": "changed",
+          "model": "GS3",
+          "was": {
+            "price": "-",
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 2449000,
+            "max_benefit": "-"
+          }
+        }
+      ]
+    },
+    {
       "id": 7,
       "company": "",
       "responsible": "",
@@ -3694,6 +3158,783 @@
           "now": {
             "price": 2959000,
             "max_benefit": "-"
+          }
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "company": "АВТОИМПОРТ KGM РЯЗАНЬ",
+      "responsible": "",
+      "site": "kgm-autoimport.ru",
+      "brand": "KGM",
+      "models": [
+        {
+          "model": "TIVOLI",
+          "price": 3095000,
+          "max_benefit": "-",
+          "source_url": "https://kgm-autoimport.ru/models/tivoli"
+        },
+        {
+          "model": "KORANDO",
+          "price": 2995000,
+          "max_benefit": "-",
+          "source_url": "https://kgm-autoimport.ru/models/korando"
+        },
+        {
+          "model": "TORRES",
+          "price": 3290000,
+          "max_benefit": "-",
+          "source_url": "https://kgm-autoimport.ru/models/torres"
+        },
+        {
+          "model": "REXTON",
+          "price": 4340000,
+          "max_benefit": "-",
+          "source_url": "https://kgm-autoimport.ru/models/rexton"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка TradeDealer",
+      "template": "TradeDealer",
+      "status": "ok",
+      "seconds": 52,
+      "pages_opened": 5,
+      "change": "Изменилось",
+      "changes": [
+        "TIVOLI: -/- → 3 095 000 ₽/-",
+        "KORANDO: -/- → 2 995 000 ₽/-",
+        "TORRES: -/- → 3 290 000 ₽/-",
+        "REXTON: -/- → 4 340 000 ₽/-"
+      ],
+      "diff": [
+        {
+          "type": "changed",
+          "model": "TIVOLI",
+          "was": {
+            "price": "-",
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 3095000,
+            "max_benefit": "-"
+          }
+        },
+        {
+          "type": "changed",
+          "model": "KORANDO",
+          "was": {
+            "price": "-",
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 2995000,
+            "max_benefit": "-"
+          }
+        },
+        {
+          "type": "changed",
+          "model": "TORRES",
+          "was": {
+            "price": "-",
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 3290000,
+            "max_benefit": "-"
+          }
+        },
+        {
+          "type": "changed",
+          "model": "REXTON",
+          "was": {
+            "price": "-",
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 4340000,
+            "max_benefit": "-"
+          }
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "company": "Джетур Лендинг",
+      "responsible": "",
+      "site": "jetour-ai71.ru",
+      "brand": "JETOUR",
+      "models": [
+        {
+          "model": "T1 ГИБРИД",
+          "price": 4499900,
+          "max_benefit": 200000,
+          "source_url": "https://jetour-ai71.ru/models/t1-hybrid"
+        },
+        {
+          "model": "T1",
+          "price": 3520000,
+          "max_benefit": 300000,
+          "source_url": "https://jetour-ai71.ru/models/t1"
+        },
+        {
+          "model": "T2",
+          "price": 3699000,
+          "max_benefit": 440000,
+          "source_url": "https://jetour-ai71.ru/models/t2"
+        },
+        {
+          "model": "DASHING",
+          "price": 2159900,
+          "max_benefit": 600000,
+          "source_url": "https://jetour-ai71.ru/models/dashing"
+        },
+        {
+          "model": "X70+",
+          "price": 2489900,
+          "max_benefit": 560000,
+          "source_url": "https://jetour-ai71.ru/models/x70plus"
+        },
+        {
+          "model": "X90+",
+          "price": 3999000,
+          "max_benefit": 200000,
+          "source_url": "https://jetour-ai71.ru/models/x90plus"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка TradeDealer",
+      "template": "TradeDealer",
+      "status": "ok",
+      "seconds": 58,
+      "pages_opened": 7,
+      "change": "Изменилось",
+      "changes": [
+        "T1 ГИБРИД: -/200 000 ₽ → 4 499 900 ₽/200 000 ₽",
+        "T1: -/300 000 ₽ → 3 520 000 ₽/300 000 ₽",
+        "T2: -/440 000 ₽ → 3 699 000 ₽/440 000 ₽",
+        "DASHING: -/600 000 ₽ → 2 159 900 ₽/600 000 ₽",
+        "X70+: -/560 000 ₽ → 2 489 900 ₽/560 000 ₽",
+        "X90+: -/200 000 ₽ → 3 999 000 ₽/200 000 ₽"
+      ],
+      "diff": [
+        {
+          "type": "changed",
+          "model": "T1 ГИБРИД",
+          "was": {
+            "price": "-",
+            "max_benefit": 200000
+          },
+          "now": {
+            "price": 4499900,
+            "max_benefit": 200000
+          }
+        },
+        {
+          "type": "changed",
+          "model": "T1",
+          "was": {
+            "price": "-",
+            "max_benefit": 300000
+          },
+          "now": {
+            "price": 3520000,
+            "max_benefit": 300000
+          }
+        },
+        {
+          "type": "changed",
+          "model": "T2",
+          "was": {
+            "price": "-",
+            "max_benefit": 440000
+          },
+          "now": {
+            "price": 3699000,
+            "max_benefit": 440000
+          }
+        },
+        {
+          "type": "changed",
+          "model": "DASHING",
+          "was": {
+            "price": "-",
+            "max_benefit": 600000
+          },
+          "now": {
+            "price": 2159900,
+            "max_benefit": 600000
+          }
+        },
+        {
+          "type": "changed",
+          "model": "X70+",
+          "was": {
+            "price": "-",
+            "max_benefit": 560000
+          },
+          "now": {
+            "price": 2489900,
+            "max_benefit": 560000
+          }
+        },
+        {
+          "type": "changed",
+          "model": "X90+",
+          "was": {
+            "price": "-",
+            "max_benefit": 200000
+          },
+          "now": {
+            "price": 3999000,
+            "max_benefit": 200000
+          }
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "company": "КГМ КЕМЕРОВО",
+      "responsible": "",
+      "site": "kgm-avtoduk.ru",
+      "brand": "KGM",
+      "models": [
+        {
+          "model": "TIVOLI",
+          "price": 3095000,
+          "max_benefit": "-",
+          "source_url": "https://kgm-avtoduk.ru/models/tivoli"
+        },
+        {
+          "model": "KORANDO",
+          "price": 2995000,
+          "max_benefit": "-",
+          "source_url": "https://kgm-avtoduk.ru/models/korando"
+        },
+        {
+          "model": "TORRES",
+          "price": 3290000,
+          "max_benefit": "-",
+          "source_url": "https://kgm-avtoduk.ru/models/torres"
+        },
+        {
+          "model": "REXTON",
+          "price": 4340000,
+          "max_benefit": "-",
+          "source_url": "https://kgm-avtoduk.ru/models/rexton"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка TradeDealer",
+      "template": "TradeDealer",
+      "status": "ok",
+      "seconds": 51,
+      "pages_opened": 5,
+      "change": "Изменилось",
+      "changes": [
+        "TIVOLI: -/- → 3 095 000 ₽/-",
+        "KORANDO: -/- → 2 995 000 ₽/-",
+        "TORRES: -/- → 3 290 000 ₽/-",
+        "REXTON: -/- → 4 340 000 ₽/-"
+      ],
+      "diff": [
+        {
+          "type": "changed",
+          "model": "TIVOLI",
+          "was": {
+            "price": "-",
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 3095000,
+            "max_benefit": "-"
+          }
+        },
+        {
+          "type": "changed",
+          "model": "KORANDO",
+          "was": {
+            "price": "-",
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 2995000,
+            "max_benefit": "-"
+          }
+        },
+        {
+          "type": "changed",
+          "model": "TORRES",
+          "was": {
+            "price": "-",
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 3290000,
+            "max_benefit": "-"
+          }
+        },
+        {
+          "type": "changed",
+          "model": "REXTON",
+          "was": {
+            "price": "-",
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 4340000,
+            "max_benefit": "-"
+          }
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "company": "ГАК АЕМ",
+      "responsible": "",
+      "site": "gac-barnaul.ru",
+      "brand": "GAC",
+      "models": [
+        {
+          "model": "GS4",
+          "price": 2999000,
+          "max_benefit": "-",
+          "source_url": "https://gac-barnaul.ru/models/gs4?mobile"
+        },
+        {
+          "model": "GS8",
+          "price": 4049000,
+          "max_benefit": "-",
+          "source_url": "https://gac-barnaul.ru/models/new-gs8?mobile"
+        },
+        {
+          "model": "НОВЫЙ AION V",
+          "price": 4099000,
+          "max_benefit": "-",
+          "source_url": "https://gac-barnaul.ru/models/aion-v?mobile"
+        },
+        {
+          "model": "S7",
+          "price": 5699000,
+          "max_benefit": "-",
+          "source_url": "https://gac-barnaul.ru/models/s7?mobile"
+        },
+        {
+          "model": "НОВЫЙ GAC HYPTEC HT",
+          "price": 5699000,
+          "max_benefit": "-",
+          "source_url": "https://gac-barnaul.ru/models/hyptec-ht?mobile"
+        },
+        {
+          "model": "НОВЫЙ GAC S9",
+          "price": 6599000,
+          "max_benefit": "-",
+          "source_url": "https://gac-barnaul.ru/models/s9?mobile"
+        },
+        {
+          "model": "Empow",
+          "price": 2799000,
+          "max_benefit": "-",
+          "source_url": "https://gac-barnaul.ru/models/empow?mobile"
+        },
+        {
+          "model": "M8",
+          "price": 6249999,
+          "max_benefit": "-",
+          "source_url": "https://gac-barnaul.ru/models/m8?mobile"
+        },
+        {
+          "model": "GS3",
+          "price": 2449000,
+          "max_benefit": "-",
+          "source_url": "https://gac-barnaul.ru/models/gs3?main_menu"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка TradeDealer",
+      "template": "TradeDealer",
+      "status": "ok",
+      "seconds": 122,
+      "pages_opened": 11,
+      "change": "Изменилось",
+      "changes": [
+        "GS3: -/- → 2 449 000 ₽/-"
+      ],
+      "diff": [
+        {
+          "type": "changed",
+          "model": "GS3",
+          "was": {
+            "price": "-",
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 2449000,
+            "max_benefit": "-"
+          }
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "company": "КГМ БЕТА",
+      "responsible": "",
+      "site": "kgm-betasever.ru",
+      "brand": "KGM",
+      "models": [
+        {
+          "model": "TIVOLI",
+          "price": 3095000,
+          "max_benefit": "-",
+          "source_url": "https://kgm-betasever.ru/models/tivoli"
+        },
+        {
+          "model": "KORANDO",
+          "price": 2995000,
+          "max_benefit": "-",
+          "source_url": "https://kgm-betasever.ru/models/korando"
+        },
+        {
+          "model": "TORRES",
+          "price": 3290000,
+          "max_benefit": "-",
+          "source_url": "https://kgm-betasever.ru/models/torres"
+        },
+        {
+          "model": "REXTON",
+          "price": 4340000,
+          "max_benefit": "-",
+          "source_url": "https://kgm-betasever.ru/models/rexton"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка TradeDealer",
+      "template": "TradeDealer",
+      "status": "ok",
+      "seconds": 62,
+      "pages_opened": 5,
+      "change": "Изменилось",
+      "changes": [
+        "TIVOLI: -/- → 3 095 000 ₽/-",
+        "KORANDO: -/- → 2 995 000 ₽/-",
+        "TORRES: -/- → 3 290 000 ₽/-",
+        "REXTON: -/- → 4 340 000 ₽/-"
+      ],
+      "diff": [
+        {
+          "type": "changed",
+          "model": "TIVOLI",
+          "was": {
+            "price": "-",
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 3095000,
+            "max_benefit": "-"
+          }
+        },
+        {
+          "type": "changed",
+          "model": "KORANDO",
+          "was": {
+            "price": "-",
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 2995000,
+            "max_benefit": "-"
+          }
+        },
+        {
+          "type": "changed",
+          "model": "TORRES",
+          "was": {
+            "price": "-",
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 3290000,
+            "max_benefit": "-"
+          }
+        },
+        {
+          "type": "changed",
+          "model": "REXTON",
+          "was": {
+            "price": "-",
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 4340000,
+            "max_benefit": "-"
+          }
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "company": "[ct]АМР джетур",
+      "responsible": "",
+      "site": "jetour-amr-saratov.ru",
+      "brand": "Jetour",
+      "models": [
+        {
+          "model": "T1 ГИБРИД",
+          "price": 4499900,
+          "max_benefit": 200000,
+          "source_url": "https://jetour-amr-saratov.ru/models/t1-hybrid"
+        },
+        {
+          "model": "T1",
+          "price": 3520000,
+          "max_benefit": 300000,
+          "source_url": "https://jetour-amr-saratov.ru/models/t1"
+        },
+        {
+          "model": "T2",
+          "price": 3699000,
+          "max_benefit": 440000,
+          "source_url": "https://jetour-amr-saratov.ru/models/t2"
+        },
+        {
+          "model": "DASHING",
+          "price": 2159900,
+          "max_benefit": 600000,
+          "source_url": "https://jetour-amr-saratov.ru/models/dashing"
+        },
+        {
+          "model": "X70+",
+          "price": 2489900,
+          "max_benefit": 560000,
+          "source_url": "https://jetour-amr-saratov.ru/models/x70plus"
+        },
+        {
+          "model": "X90+",
+          "price": 3999000,
+          "max_benefit": 200000,
+          "source_url": "https://jetour-amr-saratov.ru/models/x90plus"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка TradeDealer",
+      "template": "TradeDealer",
+      "status": "ok",
+      "seconds": 65,
+      "pages_opened": 7,
+      "change": "Изменилось",
+      "changes": [
+        "T1 ГИБРИД: -/200 000 ₽ → 4 499 900 ₽/200 000 ₽",
+        "T1: -/300 000 ₽ → 3 520 000 ₽/300 000 ₽",
+        "T2: -/440 000 ₽ → 3 699 000 ₽/440 000 ₽",
+        "DASHING: -/600 000 ₽ → 2 159 900 ₽/600 000 ₽",
+        "X70+: -/560 000 ₽ → 2 489 900 ₽/560 000 ₽",
+        "X90+: -/200 000 ₽ → 3 999 000 ₽/200 000 ₽"
+      ],
+      "diff": [
+        {
+          "type": "changed",
+          "model": "T1 ГИБРИД",
+          "was": {
+            "price": "-",
+            "max_benefit": 200000
+          },
+          "now": {
+            "price": 4499900,
+            "max_benefit": 200000
+          }
+        },
+        {
+          "type": "changed",
+          "model": "T1",
+          "was": {
+            "price": "-",
+            "max_benefit": 300000
+          },
+          "now": {
+            "price": 3520000,
+            "max_benefit": 300000
+          }
+        },
+        {
+          "type": "changed",
+          "model": "T2",
+          "was": {
+            "price": "-",
+            "max_benefit": 440000
+          },
+          "now": {
+            "price": 3699000,
+            "max_benefit": 440000
+          }
+        },
+        {
+          "type": "changed",
+          "model": "DASHING",
+          "was": {
+            "price": "-",
+            "max_benefit": 600000
+          },
+          "now": {
+            "price": 2159900,
+            "max_benefit": 600000
+          }
+        },
+        {
+          "type": "changed",
+          "model": "X70+",
+          "was": {
+            "price": "-",
+            "max_benefit": 560000
+          },
+          "now": {
+            "price": 2489900,
+            "max_benefit": 560000
+          }
+        },
+        {
+          "type": "changed",
+          "model": "X90+",
+          "was": {
+            "price": "-",
+            "max_benefit": 200000
+          },
+          "now": {
+            "price": 3999000,
+            "max_benefit": 200000
+          }
+        }
+      ]
+    },
+    {
+      "id": 175,
+      "company": "Джетур Гарант Моторс",
+      "responsible": "",
+      "site": "jetour-automarket.ru",
+      "brand": "Jetour",
+      "models": [
+        {
+          "model": "T1 ГИБРИД",
+          "price": 4499900,
+          "max_benefit": 200000,
+          "source_url": "https://jetour-automarket.ru/models/t1-hybrid"
+        },
+        {
+          "model": "T1",
+          "price": 3520000,
+          "max_benefit": 300000,
+          "source_url": "https://jetour-automarket.ru/models/t1"
+        },
+        {
+          "model": "T2",
+          "price": 3699000,
+          "max_benefit": 440000,
+          "source_url": "https://jetour-automarket.ru/models/t2"
+        },
+        {
+          "model": "DASHING",
+          "price": 2159900,
+          "max_benefit": 600000,
+          "source_url": "https://jetour-automarket.ru/models/dashing"
+        },
+        {
+          "model": "X70+",
+          "price": 2489900,
+          "max_benefit": 560000,
+          "source_url": "https://jetour-automarket.ru/models/x70plus"
+        },
+        {
+          "model": "X90+",
+          "price": 3999000,
+          "max_benefit": 200000,
+          "source_url": "https://jetour-automarket.ru/models/x90plus"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка TradeDealer",
+      "template": "TradeDealer",
+      "status": "ok",
+      "seconds": 42,
+      "pages_opened": 7,
+      "change": "Изменилось",
+      "changes": [
+        "T1 ГИБРИД: -/200 000 ₽ → 4 499 900 ₽/200 000 ₽",
+        "T1: -/300 000 ₽ → 3 520 000 ₽/300 000 ₽",
+        "T2: -/440 000 ₽ → 3 699 000 ₽/440 000 ₽",
+        "DASHING: -/600 000 ₽ → 2 159 900 ₽/600 000 ₽",
+        "X70+: -/560 000 ₽ → 2 489 900 ₽/560 000 ₽",
+        "X90+: -/200 000 ₽ → 3 999 000 ₽/200 000 ₽"
+      ],
+      "diff": [
+        {
+          "type": "changed",
+          "model": "T1 ГИБРИД",
+          "was": {
+            "price": "-",
+            "max_benefit": 200000
+          },
+          "now": {
+            "price": 4499900,
+            "max_benefit": 200000
+          }
+        },
+        {
+          "type": "changed",
+          "model": "T1",
+          "was": {
+            "price": "-",
+            "max_benefit": 300000
+          },
+          "now": {
+            "price": 3520000,
+            "max_benefit": 300000
+          }
+        },
+        {
+          "type": "changed",
+          "model": "T2",
+          "was": {
+            "price": "-",
+            "max_benefit": 440000
+          },
+          "now": {
+            "price": 3699000,
+            "max_benefit": 440000
+          }
+        },
+        {
+          "type": "changed",
+          "model": "DASHING",
+          "was": {
+            "price": "-",
+            "max_benefit": 600000
+          },
+          "now": {
+            "price": 2159900,
+            "max_benefit": 600000
+          }
+        },
+        {
+          "type": "changed",
+          "model": "X70+",
+          "was": {
+            "price": "-",
+            "max_benefit": 560000
+          },
+          "now": {
+            "price": 2489900,
+            "max_benefit": 560000
+          }
+        },
+        {
+          "type": "changed",
+          "model": "X90+",
+          "was": {
+            "price": "-",
+            "max_benefit": 200000
+          },
+          "now": {
+            "price": 3999000,
+            "max_benefit": 200000
           }
         }
       ]
@@ -6740,6 +6981,48 @@
       "diff": []
     },
     {
+      "id": 8,
+      "company": "",
+      "responsible": "",
+      "site": "belgee-aem.ru",
+      "brand": "Belgee",
+      "models": [
+        {
+          "model": "Новый X50",
+          "price": 2099990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-aem.ru/"
+        },
+        {
+          "model": "X50+",
+          "price": 2169990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-aem.ru/"
+        },
+        {
+          "model": "S50",
+          "price": 1729990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-aem.ru/"
+        },
+        {
+          "model": "X70",
+          "price": 2529990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-aem.ru/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 14,
+      "pages_opened": 2,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
       "id": 10,
       "company": "",
       "responsible": "",
@@ -6803,6 +7086,150 @@
       "status": "ok",
       "seconds": 53,
       "pages_opened": 10,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 14,
+      "company": "АВАНГАРД Белджи",
+      "responsible": "",
+      "site": "belgee-avangard.ru",
+      "brand": "Belgee",
+      "models": [
+        {
+          "model": "Новый X50",
+          "price": 2099990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-avangard.ru/"
+        },
+        {
+          "model": "X50+",
+          "price": 2169990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-avangard.ru/"
+        },
+        {
+          "model": "S50",
+          "price": 1729990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-avangard.ru/"
+        },
+        {
+          "model": "X70",
+          "price": 2529990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-avangard.ru/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 14,
+      "pages_opened": 2,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 106,
+      "company": "ТЕНЕТ ПЛЮС БЕТА",
+      "responsible": "",
+      "site": "betasever-tenetplus.ru",
+      "brand": "TENET Plus",
+      "models": [
+        {
+          "model": "L4",
+          "price": 2390000,
+          "max_benefit": "-",
+          "source_url": "https://betasever-tenetplus.ru/"
+        },
+        {
+          "model": "L6",
+          "price": 2790000,
+          "max_benefit": "-",
+          "source_url": "https://betasever-tenetplus.ru/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 11,
+      "pages_opened": 2,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 168,
+      "company": "ВипАвто Импортерский Билджи",
+      "responsible": "",
+      "site": "belgee-vip.ru",
+      "brand": "Belgee",
+      "models": [
+        {
+          "model": "Новый X50",
+          "price": 2099990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-vip.ru/"
+        },
+        {
+          "model": "X50+",
+          "price": 2169990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-vip.ru/"
+        },
+        {
+          "model": "S50",
+          "price": 1729990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-vip.ru/"
+        },
+        {
+          "model": "X70",
+          "price": 2529990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-vip.ru/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 13,
+      "pages_opened": 2,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 188,
+      "company": "Демидыч Тенет Плюс",
+      "responsible": "",
+      "site": "demidich-tenetplus.ru",
+      "brand": "TENET Plus",
+      "models": [
+        {
+          "model": "L4",
+          "price": 2390000,
+          "max_benefit": "-",
+          "source_url": "https://demidich-tenetplus.ru/"
+        },
+        {
+          "model": "L6",
+          "price": 2790000,
+          "max_benefit": "-",
+          "source_url": "https://demidich-tenetplus.ru/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 10,
+      "pages_opened": 2,
       "change": "Не изменилось",
       "changes": [],
       "diff": []
