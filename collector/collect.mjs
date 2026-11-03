@@ -25,7 +25,7 @@ const UTP = path.join(DATA, 'utp');
 const HISTORY = path.join(UTP, 'history');
 const SCREENS = path.join(DATA, 'screens');
 const PAGE_TIMEOUT = 45_000;
-const PARALLEL = Number(process.env.PARALLEL) || 3; // сколько сайтов проверять одновременно
+const PARALLEL = Number(process.env.PARALLEL) || 6; // сколько сайтов проверять одновременно
 
 function log(...args) {
   console.log(new Date().toISOString().slice(11, 19), ...args);
