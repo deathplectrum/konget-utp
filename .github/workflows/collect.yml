@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  actions: read # узнать, идёт ли проверка работы
 
 concurrency:
   group: collect
@@ -32,6 +33,10 @@ jobs:
           cache: npm
 
       - run: npm ci
+      - name: Дождаться окончания проверки работы сайтов
+        run: node collector/wait-health.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       # Браузер Playwright берём из кэша: так не качаем его заново при каждом запуске.
       - uses: actions/cache@v4
         with:
