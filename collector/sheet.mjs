@@ -146,7 +146,7 @@ export function parseSites([header = [], ...rows]) {
   const at = (title) => header.findIndex((h) => norm(h) === norm(title));
   const idx = {
     id: at('ID'), company: at('Компания'), site: at('Сайт'), brand: at('Бренд'), responsible: at('Ответственный'),
-    active: at('Проверять'), token: at('Токен Конгет'), verified: at('Проверено вручную'),
+    active: at('Проверять'), token: at('Токен Конгет'), verified: at('Проверено вручную'), utp: at('Проверять УТП'),
   };
   const get = (r, i) => {
     const v = i < 0 ? '' : String(r[i] ?? '').trim();
@@ -168,6 +168,8 @@ export function parseSites([header = [], ...rows]) {
       active: get(r, idx.active).toLowerCase() !== 'нет',
       konget_token: get(r, idx.token),
       verified: get(r, idx.verified).toLowerCase() === 'да',
+      // «Проверять УТП: Нет» — сайт остаётся в проверке работы и Конгета, но УТП не сверяем.
+      utp: get(r, idx.utp).toLowerCase() !== 'нет',
     });
   }
   return out;
