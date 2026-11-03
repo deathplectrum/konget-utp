@@ -389,7 +389,11 @@ async function collectSiteWith(browser, site) {
 
 async function main() {
   const onlyId = process.argv.includes('--site') ? process.argv[process.argv.indexOf('--site') + 1] : null;
-  const { run: scenarios, skipped } = splitUnverified(await loadSites(onlyId));
+  const allSites = await loadSites(onlyId);
+  // Сайты с «Проверять УТП: Нет» в лист УТП не попадают и не сверяются.
+  const noUtp = new Set(allSites.filter((s) => s.utp === false).map((s) => String(s.id)));
+  if (noUtp.size) log(`УТП отключено для сайтов: ${noUtp.size}`);
+  const { run: scenarios, skipped } = splitUnverified(allSites.filter((s) => !noUtp.has(String(s.id))));
   const now = new Date();
   const today = now.toISOString().slice(0, 10);
   const previous = loadPrevious(today);
@@ -415,7 +419,7 @@ async function main() {
     if (onlyId || stopped) {
       const latest = readJson(path.join(UTP, 'latest.json'));
       // У непроверенных сайтов оставляем только снимки, которые ещё лежат на месте.
-      const kept = (latest?.sites || []).filter((s) => !done.has(String(s.id)))
+      const kept = (latest?.sites || []).filter((s) => !done.has(String(s.id)) && !noUtp.has(String(s.id)))
         .map((s) => ({ ...s, screens: (s.screens || []).filter((f) => fs.existsSync(path.join(ROOT, f))) }));
       sites = [...kept, ...results];
     }

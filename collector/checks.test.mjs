@@ -247,3 +247,16 @@ test('ИИ: адрес OpenRouter определяется по ключу', asy
   assert.equal(baseUrl({ AI_API_KEY: 'x', AI_BASE_URL: 'https://a.b/v1/' }), 'https://a.b/v1');
   assert.match(baseUrl({ AI_API_KEY: 'AIza' }), /generativelanguage/);
 });
+
+test('«Проверять УТП: Нет» отключает только УТП, сайт остаётся активным', () => {
+  const [off, on, none] = parseSites([
+    ['ID', 'Сайт', 'Проверять', 'Проверять УТП'],
+    ['1', 'a.ru', 'Да', 'Нет'],
+    ['2', 'b.ru', 'Да', 'Да'],
+    ['3', 'c.ru', 'Да', ''],
+  ]);
+  assert.equal(off.active, true);
+  assert.equal(off.utp, false);
+  assert.equal(on.utp, true);
+  assert.equal(none.utp, true);
+});
