@@ -260,3 +260,14 @@ test('«Проверять УТП: Нет» отключает только УТ
   assert.equal(on.utp, true);
   assert.equal(none.utp, true);
 });
+
+test('шапка ищется в первых строках, данные не выше строки 3', async () => {
+  const { findHeaderRow, FIRST_DATA_ROW } = await import('./sheet.mjs');
+  assert.equal(FIRST_DATA_ROW, 3);
+  assert.equal(findHeaderRow([[], ['', 'ID', 'Сайт', 'Статус']], ['ID', 'Сайт']), 1);
+  assert.equal(findHeaderRow([['', 'ID', 'Сайт']], ['ID', 'Сайт']), 0);
+  assert.equal(findHeaderRow([['x'], ['y']], ['ID', 'Сайт']), -1);
+  const sites = parseSites([[], ['', 'ID', 'Сайт', 'Проверять'], ['', '5', 'a.ru', 'Да']]);
+  assert.equal(sites.length, 1);
+  assert.equal(sites[0].id, 5);
+});

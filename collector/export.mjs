@@ -4,7 +4,7 @@
 //
 // Таблицу оформляет человек: листы, заголовки, ширину колонок, выпадающие списки, цвета,
 // условное форматирование. Программа ничего из этого не меняет. Она находит свои колонки
-// по заголовкам в строке 1, стирает в них старые значения со второй строки и пишет новые,
+// по заголовкам (шапка в первых строках листа), стирает в них старые значения ниже шапки, но не выше строки 3 и пишет новые,
 // выбирая статусы из выпадающего списка колонки. Лист «Сайты» только читается (в common.mjs).
 //
 // Нужны два секрета репозитория (Settings → Secrets and variables → Actions):
@@ -14,7 +14,7 @@
 import path from 'node:path';
 import { DATA, log, readJson } from './common.mjs';
 import { SHEETS_API, api, connect } from './google.mjs';
-import { buildSheets, placeColumns } from './sheet.mjs';
+import { FIRST_DATA_ROW, buildSheets, findHeaderRow, placeColumns } from './sheet.mjs';
 
 // 0 → A, 25 → Z, 26 → AA.
 export function letter(i) {
@@ -40,7 +40,8 @@ async function main() {
   });
   if (!titles.length) throw new Error('В таблице нет ни одного листа для выгрузки');
 
-  const ranges = titles.map((t) => `'${t}'!1:2`);
+  // Шапка ищется в первых строках листа, данные пишутся под ней, но не выше строки 3 (B3).
+  const ranges = titles.map((t) => `'${t}'!1:8`);
   const fields = 'sheets(properties.title,data(rowData.values(formattedValue,dataValidation.condition.values)))';
   const grid = await api(token, `${SHEETS_API}/${id}?${ranges.map((r) => `ranges=${encodeURIComponent(r)}`).join('&')}&fields=${encodeURIComponent(fields)}`);
 
@@ -49,18 +50,25 @@ async function main() {
   for (const sheet of grid.sheets || []) {
     const title = sheet.properties.title;
     const rows = sheet.data?.[0]?.rowData || [];
-    const headers = (rows[0]?.values || []).map((c) => c.formattedValue || '');
-    const lists = (rows[1]?.values || []).map((c) => (c.dataValidation?.condition?.values || []).map((v) => v.userEnteredValue));
     const spec = sheets[title];
+    const cells = rows.map((r) => (r.values || []).map((c) => c.formattedValue || ''));
+    const found = findHeaderRow(cells, spec.columns.map((c) => c.title));
+    if (found < 0) {
+      log(`«${title}»: не нашёл строку с заголовками в первых строках, пропускаю лист`);
+      continue;
+    }
+    const headers = cells[found];
+    const first = Math.max(found + 2, FIRST_DATA_ROW); // номер первой строки данных в таблице
+    const lists = (rows[first - 1]?.values || []).map((c) => (c.dataValidation?.condition?.values || []).map((v) => v.userEnteredValue));
     const { placed, missing, unknown } = placeColumns(spec, headers, lists);
     if (missing.length) log(`«${title}»: нет колонок ${missing.map((m) => `«${m}»`).join(', ')}, их пропускаю`);
     if (unknown.length) log(`«${title}»: значений нет в выпадающем списке: ${unknown.join('; ')}`);
-    const fit = Math.max(0, rowCount.get(title) - 1);
+    const fit = Math.max(0, rowCount.get(title) - first + 1);
     if (spec.rows.length > fit) log(`«${title}»: строк ${spec.rows.length}, а в листе места на ${fit}. Добавьте строки в таблице`);
     for (const { index, values } of placed) {
       const c = letter(index);
-      clear.push(`'${title}'!${c}2:${c}`);
-      if (values.length && fit) data.push({ range: `'${title}'!${c}2:${c}${Math.min(values.length, fit) + 1}`, majorDimension: 'COLUMNS', values: [values.slice(0, fit)] });
+      clear.push(`'${title}'!${c}${first}:${c}`);
+      if (values.length && fit) data.push({ range: `'${title}'!${c}${first}:${c}${first + Math.min(values.length, fit) - 1}`, majorDimension: 'COLUMNS', values: [values.slice(0, fit)] });
     }
     log(`«${title}»: строк ${spec.rows.length}, колонок ${placed.length}`);
   }
