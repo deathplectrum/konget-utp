@@ -1,16 +1,19 @@
 {
   "date": "2026-11-03",
-  "checked_at": "2026-11-03T13:20:52.951Z",
+  "checked_at": "2026-11-03T16:21:42.420Z",
   "previous_date": null,
-  "total_seconds": 1458,
+  "total_seconds": 246,
   "parallel": 6,
+  "stopped": true,
+  "checked": 21,
+  "planned": 88,
   "summary": {
     "Не изменилось": 0,
     "Изменилось": 0,
     "Требует проверки": 31,
-    "Ошибка доступа": 2,
+    "Ошибка доступа": 5,
     "Первая проверка": 41,
-    "Нет сценария": 18
+    "Нет сценария": 16
   },
   "sites": [
     {
@@ -33,6 +36,48 @@
       "responsible": "Савастьянов А.А.",
       "site": "cars.chery.region62.ru",
       "brand": "Chery",
+      "models": [],
+      "status": "access_error",
+      "comment": "Пропущен: на проверке работы статус «Не работает». Откройте сайт сами и поставьте «Да» в колонке «Проверено вручную» листа «Сайты»",
+      "change": "Ошибка доступа",
+      "changes": [],
+      "seconds": 0,
+      "pages_opened": 0
+    },
+    {
+      "id": 197,
+      "company": "Vikingi-chery.ru Тольятти",
+      "responsible": "Савастьянов А.А.",
+      "site": "vikingi-chery.ru",
+      "brand": "Chery",
+      "models": [],
+      "status": "access_error",
+      "comment": "Пропущен: на проверке работы статус «Не работает». Откройте сайт сами и поставьте «Да» в колонке «Проверено вручную» листа «Сайты»",
+      "change": "Ошибка доступа",
+      "changes": [],
+      "seconds": 0,
+      "pages_opened": 0
+    },
+    {
+      "id": 203,
+      "company": "Ньюстар",
+      "responsible": "Савастьянов А.А.",
+      "site": "knewstar-vsk.ru",
+      "brand": "Knewstar",
+      "models": [],
+      "status": "access_error",
+      "comment": "Пропущен: на проверке работы статус «Не работает». Откройте сайт сами и поставьте «Да» в колонке «Проверено вручную» листа «Сайты»",
+      "change": "Ошибка доступа",
+      "changes": [],
+      "seconds": 0,
+      "pages_opened": 0
+    },
+    {
+      "id": 205,
+      "company": "АВТОМАРКЕТ КАЙЯ",
+      "responsible": "Савастьянов А.А.",
+      "site": "automarket-kaiyi.ru",
+      "brand": "Kaiyi",
       "models": [],
       "status": "access_error",
       "comment": "Пропущен: на проверке работы статус «Не работает». Откройте сайт сами и поставьте «Да» в колонке «Проверено вручную» листа «Сайты»",
@@ -95,7 +140,7 @@
       "comment": "Обход моделей: На https://hongqi-avangard.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 202,
+      "seconds": 157,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -114,12 +159,6 @@
           "source_url": "https://lixiang-avangard.ru"
         },
         {
-          "model": "Ли Л6 Макс / Li L6 Max",
-          "price": 7200000,
-          "max_benefit": "-",
-          "source_url": "https://lixiang-avangard.ru"
-        },
-        {
           "model": "Ли Л7 / Li L7",
           "price": 8990000,
           "max_benefit": "-",
@@ -130,13 +169,19 @@
           "price": 10200000,
           "max_benefit": "-",
           "source_url": "https://lixiang-avangard.ru"
+        },
+        {
+          "model": "Ли Л6 Макс / Li L6 Max",
+          "price": 7200000,
+          "max_benefit": "-",
+          "source_url": "https://lixiang-avangard.ru"
         }
       ],
       "screens": [],
       "comment": "Обход моделей: На https://lixiang-avangard.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 174,
+      "seconds": 158,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -177,7 +222,7 @@
       "comment": "Обход моделей: На https://belgee-lahta.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 166,
+      "seconds": 165,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -218,8 +263,31 @@
       "comment": "Обход моделей: На https://avangard-spb-tank.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 153,
+      "seconds": 168,
       "pages_opened": 3,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 10,
+      "company": "АВАНГАРД Джили",
+      "responsible": "Савастьянов А.А.",
+      "site": "avangard-geely.ru",
+      "brand": "Geely",
+      "models": [
+        {
+          "model": "Обзор",
+          "price": 781401001,
+          "max_benefit": "-",
+          "source_url": "https://avangard-geely.ru/models/ex5-em-i"
+        }
+      ],
+      "screens": [],
+      "comment": "Обзор: странная цена 781 401 001 ₽; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
+      "template": "*",
+      "status": "needs_check",
+      "seconds": 48,
+      "pages_opened": 11,
       "change": "Требует проверки",
       "changes": []
     },
@@ -330,7 +398,7 @@
       "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 58,
+      "seconds": 68,
       "pages_opened": 12,
       "change": "Требует проверки",
       "changes": []
@@ -343,18 +411,36 @@
       "brand": "Solaris",
       "models": [
         {
-          "model": "Solaris HS",
+          "model": "HC",
           "price": 2470000,
+          "max_benefit": "-",
+          "source_url": "https://solaris-avtoban.ru/models/solaris-hc"
+        },
+        {
+          "model": "KRX",
+          "price": 2465000,
+          "max_benefit": 120000,
+          "source_url": "https://solaris-avtoban.ru/models/solaris-krx"
+        },
+        {
+          "model": "KRS",
+          "price": 2245000,
           "max_benefit": 200000,
-          "source_url": "https://solaris-avtoban.ru"
+          "source_url": "https://solaris-avtoban.ru/models/solaris-krs"
+        },
+        {
+          "model": "HS",
+          "price": 2440000,
+          "max_benefit": "-",
+          "source_url": "https://solaris-avtoban.ru/models/solaris-hs"
         }
       ],
       "screens": [],
-      "comment": "Обход моделей: page.goto: Timeout 45000ms exceeded.; Собрано запасным шаблоном (движок: Next.js), цифры надо проверить; Модели и цены разобрал ИИ по тексту главной страницы, цифры проверьте",
+      "comment": "Собрано запасным шаблоном (движок: Next.js), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 239,
-      "pages_opened": 3,
+      "seconds": 51,
+      "pages_opened": 6,
       "change": "Требует проверки",
       "changes": []
     },
@@ -892,29 +978,6 @@
       "changes": []
     },
     {
-      "id": 197,
-      "company": "Vikingi-chery.ru Тольятти",
-      "responsible": "Савастьянов А.А.",
-      "site": "vikingi-chery.ru",
-      "brand": "Chery",
-      "models": [
-        {
-          "model": "Весь сайт",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://vikingi-chery.ru"
-        }
-      ],
-      "screens": [],
-      "comment": "Не нашлась цена: Весь сайт; Обход моделей: На https://vikingi-chery.ru/ не нашлось ссылок на модели; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их",
-      "template": "*",
-      "status": "needs_check",
-      "seconds": 128,
-      "pages_opened": 4,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
       "id": 200,
       "company": "ВипАвто Витрина Солярис",
       "responsible": "Савастьянов А.А.",
@@ -1242,7 +1305,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 35,
+      "seconds": 39,
       "pages_opened": 7,
       "change": "Первая проверка",
       "changes": [
@@ -1285,7 +1348,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 14,
+      "seconds": 17,
       "pages_opened": 2,
       "change": "Первая проверка",
       "changes": [
@@ -1354,7 +1417,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 92,
+      "seconds": 96,
       "pages_opened": 10,
       "change": "Первая проверка",
       "changes": [
@@ -1423,7 +1486,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 57,
+      "seconds": 62,
       "pages_opened": 10,
       "change": "Первая проверка",
       "changes": [
@@ -1478,7 +1541,7 @@
       "comment": "Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "ok",
-      "seconds": 60,
+      "seconds": 65,
       "pages_opened": 7,
       "change": "Первая проверка",
       "changes": [
@@ -1529,7 +1592,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 56,
+      "seconds": 49,
       "pages_opened": 7,
       "change": "Первая проверка",
       "changes": [
@@ -1704,7 +1767,7 @@
         },
         {
           "model": "М90",
-          "price": 3855000,
+          "price": 3965000,
           "max_benefit": "-",
           "source_url": "https://moskvich-m-autolocman.ru/models/m90/"
         }
@@ -1715,7 +1778,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 15,
+      "seconds": 16,
       "pages_opened": 4,
       "change": "Первая проверка",
       "changes": [
@@ -1760,9 +1823,7 @@
           "source_url": "https://moskvich-autolocman.ru/models/moskvich-8/"
         }
       ],
-      "screens": [
-        "data/screens/41/model-0.jpg"
-      ],
+      "screens": [],
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
@@ -3567,36 +3628,6 @@
       "comment": "Для движка «не определён» ещё нет шаблона, запасной не нашёл модели",
       "status": "no_scenario",
       "seconds": 179,
-      "pages_opened": 4,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 203,
-      "company": "Ньюстар",
-      "responsible": "Савастьянов А.А.",
-      "site": "knewstar-vsk.ru",
-      "brand": "Knewstar",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «не определён» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 1,
-      "pages_opened": 4,
-      "change": "Нет сценария",
-      "changes": []
-    },
-    {
-      "id": 205,
-      "company": "АВТОМАРКЕТ КАЙЯ",
-      "responsible": "Савастьянов А.А.",
-      "site": "automarket-kaiyi.ru",
-      "brand": "Kaiyi",
-      "models": [],
-      "screens": [],
-      "comment": "Для движка «не определён» ещё нет шаблона, запасной не нашёл модели",
-      "status": "no_scenario",
-      "seconds": 1,
       "pages_opened": 4,
       "change": "Нет сценария",
       "changes": []
