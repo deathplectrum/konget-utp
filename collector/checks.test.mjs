@@ -283,3 +283,9 @@ test('проверка работы: 403 — защита, редирект на
   assert.equal(kongetVerdict({ html: '<html>403</html>', dom: '', status: 403 }).konget, KONGET.manual);
   assert.equal(kongetVerdict({ html: '<html>ok</html>', dom: '', status: 200 }).konget, KONGET.missing);
 });
+
+test('движки Каскад и УАЗ-дилер определяются по коду страницы', () => {
+  assert.equal(detectEngine('<style>:root{--siteUi: kaskad}</style><script src="/_nuxt/a.js"></script>', 'https://x.ru/'), 'Каскад');
+  assert.equal(detectEngine('<div class="main-cars-nav-item"></div><script src="/_nuxt/a.js"></script>', 'https://x.ru/'), 'УАЗ-дилер');
+  assert.equal(detectEngine('<script src="/_nuxt/a.js"></script>', 'https://x.ru/'), 'Nuxt');
+});

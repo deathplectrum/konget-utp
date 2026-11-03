@@ -93,6 +93,8 @@ const ENGINES = [
   ['MODX', /content=["']MODX|\/assets\/components\/minishop/i],
   ['OpenCart', /catalog\/view\/theme\//i],
   ['Wix', /wixstatic\.com|static\.parastorage\.com/i],
+  ['Каскад', /--siteUi:\s*kaskad/i],
+  ['УАЗ-дилер', /available-cars-item|main-cars-nav-item/],
   ['Nuxt', /window\.__NUXT__|\/_nuxt\//],
   ['Next.js', /__NEXT_DATA__|\/_next\/static\//],
 ];
