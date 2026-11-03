@@ -15,17 +15,18 @@ import {
 
 const PARALLEL = Number(process.env.PARALLEL) || 6;
 const TIMEOUT = 30_000;
+const RETRY_TIMEOUT = 60_000;
 // Отложенный скрипт добавляется через N секунд после загрузки (обычно около 9 с),
 // а из контейнера тегов — когда тот сработает. Ждём с запасом.
 const SETTLE_MS = Number(process.env.SETTLE_MS) || 12_000;
 
-async function checkSite(browser, site) {
+async function checkOnce(browser, site, timeout) {
   const context = await browser.newContext({ locale: 'ru-RU', viewport: { width: 1366, height: 900 } });
   const page = await context.newPage();
   const requests = [];
   page.on('request', (req) => requests.push(req.url()));
   try {
-    const res = await page.goto(siteUrl(site), { waitUntil: 'domcontentloaded', timeout: TIMEOUT });
+    const res = await page.goto(siteUrl(site), { waitUntil: 'domcontentloaded', timeout });
     // Код страницы, как его отдал сервер: по нему видно, обычный скрипт или отложенный.
     const html = await res?.text().catch(() => '') || '';
     await page.waitForLoadState('load', { timeout: 15_000 }).catch(() => {});
@@ -38,6 +39,13 @@ async function checkSite(browser, site) {
   } finally {
     await context.close();
   }
+}
+
+// Сайт не открылся за 30 с — пробуем ещё раз за 60 с: с зарубежных серверов часть сайтов отвечает медленно.
+async function checkSite(browser, site) {
+  const first = await checkOnce(browser, site, TIMEOUT);
+  if (first.error && /Timeout/i.test(first.error)) return checkOnce(browser, site, RETRY_TIMEOUT);
+  return first;
 }
 
 async function main() {

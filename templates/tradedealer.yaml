@@ -13,5 +13,8 @@ models:
     title: h1
     trim: main
     min_price: 300000
-    price: .td-complectation-slide__subtitle, .td-about-model__price, .td-slider__btns .h2, h1.td-slider__description
+    price: .td-complectation-slide__subtitle, .td-about-model__price, .td-slider__btns .h2, h1.td-slider__description, .adaptive-text h3
     benefit: .td-card-widget__description strong, .td-slider__description .h3
+
+# Если у сайта нет списка моделей (лендинг на этой платформе), берём цену и выгоды со всей главной страницы (или ИИ разберёт текст).
+aggregate: {}
