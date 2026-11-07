@@ -16,7 +16,7 @@ import { detectEngine } from './checks.mjs';
 import { aiConfigured, askAi, trimPageText } from './ai.mjs';
 import { load as loadYaml } from 'js-yaml';
 import {
-  CHANGE, parsePrices, parseBenefits, parseAmounts, cleanModel, mergeModels, validateModels, decideChange, sortSites, summarize, historyToDelete,
+  CHANGE, extractPromoLines, parsePrices, parseBenefits, parseAmounts, cleanModel, mergeModels, validateModels, decideChange, sortSites, summarize, historyToDelete,
 } from './lib.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -381,7 +381,25 @@ async function collectSiteWith(browser, site) {
     const aggregated = rows.some((r) => r.model === AGG_NAME);
     if (aggregated) all.push('Лендинг без списка моделей: цена и выгода взяты со всей главной страницы, проверьте их');
     const ok = site.template !== '*' && !aggregated && !byAi && all.length === (site.template ? 1 : 0);
-    return { ...base, models, status: ok ? 'ok' : 'needs_check', comment: all.join('; ') };
+    const result = { ...base, models, status: ok ? 'ok' : 'needs_check', comment: all.join('; ') };
+    // Цены по моделям тут ненадёжны: сравниваем сайт по тексту акций с главной страницы.
+    if (site.template === '*' || aggregated || byAi) {
+      try {
+        const page = await openPage(context, site, siteUrl(site), {});
+        try {
+          result.promo_lines = extractPromoLines(await page.evaluate(() => document.body?.innerText || ''));
+        } finally {
+          await page.close();
+        }
+        if (result.promo_lines.length) {
+          result.text_mode = true;
+          result.comment += `${result.comment ? '; ' : ''}Сравнение по тексту акций главной страницы`;
+        }
+      } catch (e) {
+        result.comment += `${result.comment ? '; ' : ''}Текст главной не прочитан: ${e.message.split('\n')[0]}`;
+      }
+    }
+    return result;
   } finally {
     await context.close();
   }

@@ -143,3 +143,21 @@ test('ловушки: выгоды', () => {
   ];
   for (const [text, want] of cases) assert.equal(max(text), want, text);
 });
+
+import { extractPromoLines, diffLines, decideChange as decide } from './lib.mjs';
+import test2 from 'node:test';
+import assert2 from 'node:assert/strict';
+
+test2('extractPromoLines: берёт акции и цены, пропускает таймеры и мусор', () => {
+  const text = 'Меню\nВыгода до 300 000 ₽ на все модели\nДо конца акции осталось 3 дня\nМодель от 2 199 000 ₽\nВыгода до 300 000 ₽ на все модели\nО компании';
+  assert2.deepEqual(extractPromoLines(text), ['Выгода до 300 000 ₽ на все модели', 'Модель от 2 199 000 ₽']);
+});
+
+test2('diffLines и decideChange: сравнение по тексту', () => {
+  assert2.deepEqual(diffLines(['а акция 1 ₽ от 100'], ['а акция 1 ₽ от 100']), []);
+  assert2.deepEqual(diffLines(['старая скидка'], ['новая скидка']), ['Добавилось: новая скидка', 'Пропало: старая скидка']);
+  const site = { status: 'needs_check', text_mode: true, promo_lines: ['новая скидка'] };
+  assert2.equal(decide(site, { promo_lines: ['старая скидка'] }).change, 'Изменилось');
+  assert2.equal(decide(site, { promo_lines: ['новая скидка'] }).change, 'Не изменилось');
+  assert2.equal(decide(site, null).change, 'Первая проверка');
+});

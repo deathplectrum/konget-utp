@@ -182,8 +182,47 @@ export function diffDetails(prev, curr) {
   return out;
 }
 
+// Сравнение по тексту: для сайтов, где цены по моделям не разобрать (запасной шаблон, лендинги).
+// Из видимого текста страницы берём строки про акции, выгоды и цены. Поменялись строки — предложение поменялось.
+const PROMO_LINE = /выгод|скидк|акци|спецпредложен|преимуществ|подарок|бонус|рассрочк|кредит|трейд-?ин|\d[\d\s\u00a0]{3,}\s*(₽|руб)|\bот\s+\d|до\s+\d[\d\s\u00a0]*(₽|руб|%)/i;
+// Строки с таймерами, датами и счётчиками меняются каждый день сами по себе, их не сравниваем.
+const NOISE_LINE = /осталось|до конца акции|\d{1,2}:\d{2}(:\d{2})?|\b\d+\s*(дн|час|мин|сек)\S*\s*\d*|©|cookie|куки|политик/i;
+export const MAX_PROMO_LINES = 30;
+
+export function extractPromoLines(text) {
+  const seen = new Set();
+  const out = [];
+  for (const raw of String(text || '').split(/\n+/)) {
+    const line = raw.replace(/[\u00a0\u202f\u2009]/g, ' ').replace(/\s+/g, ' ').trim();
+    if (line.length < 8 || line.length > 300) continue;
+    if (!PROMO_LINE.test(line) || NOISE_LINE.test(line)) continue;
+    const short = line.slice(0, 140);
+    if (seen.has(short.toLowerCase())) continue;
+    seen.add(short.toLowerCase());
+    out.push(short);
+    if (out.length >= MAX_PROMO_LINES) break;
+  }
+  return out;
+}
+
+// Что добавилось и что пропало между двумя сборами текста.
+export function diffLines(prev, curr) {
+  const key = (l) => l.toLowerCase();
+  const prevSet = new Set(prev.map(key));
+  const currSet = new Set(curr.map(key));
+  return [
+    ...curr.filter((l) => !prevSet.has(key(l))).map((l) => `Добавилось: ${l}`),
+    ...prev.filter((l) => !currSet.has(key(l))).map((l) => `Пропало: ${l}`),
+  ];
+}
+
 // Решает, какой статус получит сайт, и что написать в «Что изменилось».
 export function decideChange(site, prevSite) {
+  if (site.status === 'needs_check' && site.text_mode && site.promo_lines?.length) {
+    if (!prevSite?.promo_lines?.length) return { change: CHANGE.first, changes: [`Записан текст акций: строк ${site.promo_lines.length}`] };
+    const changes = diffLines(prevSite.promo_lines, site.promo_lines);
+    return { change: changes.length ? CHANGE.changed : CHANGE.same, changes };
+  }
   if (site.status === 'no_scenario') return { change: CHANGE.noScenario, changes: [] };
   if (site.status === 'access_error') return { change: CHANGE.error, changes: [] };
   if (site.status === 'needs_check') return { change: CHANGE.check, changes: [] };
