@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="ru"><head>
+<meta charset="UTF-8">
+<title>503 — Service Unavailable</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--orange:#f15a22;--bg:#ffffff;--dark:#1a1a1a;--muted:#888;--border:#e8e8e8}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--dark);min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;height:4px;background:var(--orange);z-index:10}
+body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(rgba(241,90,34,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(241,90,34,0.03) 1px,transparent 1px);background-size:48px 48px;pointer-events:none}
+body::after{content:'';position:fixed;bottom:-200px;right:-200px;width:600px;height:600px;background:radial-gradient(circle,rgba(241,90,34,0.07) 0%,transparent 65%);pointer-events:none}
+.wrapper{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:40px 24px;width:min(560px,92vw)}
+.icon-wrap{margin-bottom:32px}
+.icon-svg{width:72px;height:72px}
+.icon-anim{animation:spinGear 6s linear infinite;transform-origin:36px 36px}
+@keyframes spinGear{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+h1{font-family:Arial Narrow,Arial,sans-serif;font-weight:700;font-size:clamp(2.8rem,8vw,4.2rem);color:var(--dark);letter-spacing:0.02em;line-height:1;margin-bottom:16px}
+h1 span{color:var(--orange)}
+.sub{font-size:15px;color:var(--muted);line-height:1.7;margin-bottom:44px;max-width:380px}
+.divider{width:100%;height:1px;background:var(--border);margin:32px 0}
+.status-line{font-size:12px;color:#bbb;letter-spacing:0.05em}
+.status-code{color:var(--orange);font-weight:600}
+</style>
+</head>
+<body>
+<div class="top-bar"></div>
+<div class="wrapper">
+<div class="icon-wrap">
+<svg class="icon-svg" viewBox="0 0 72 72" fill="none">
+<g class="icon-anim">
+<path d="M33 6h6l1.5 6a22 22 0 015 2.1l5.2-3.1 4.2 4.3-3.1 5.2A22 22 0 0154 26l6 1.5v6L54 35a22 22 0 01-2.1 5l3.1 5.2-4.2 4.3-5.2-3.1A22 22 0 0141 48.4l-1.5 6h-6l-1.5-6a22 22 0 01-5-2.1l-5.2 3.1-4.2-4.3 3.1-5.2A22 22 0 0118 35l-6-1.5v-6L18 26a22 22 0 012.1-5l-3.1-5.2 4.2-4.3 5.2 3.1A22 22 0 0131.5 12.4L33 6z" fill="rgba(241,90,34,0.1)" stroke="#f15a22" stroke-width="1.5" stroke-linejoin="round"></path>
+<circle cx="36" cy="36" r="10" stroke="#f15a22" stroke-width="1.5" fill="rgba(241,90,34,0.08)"></circle>
+<circle cx="36" cy="36" r="4" fill="#f15a22" opacity="0.6"></circle>
+</g>
+</svg>
+</div>
+<h1>503<br><span>Service Unavailable</span></h1>
+<p class="sub">Сервис временно недоступен.<br>Мы уже работаем над восстановлением.</p>
+<div class="divider"></div>
+<div class="status-line"><span class="status-code">503</span> &nbsp;·&nbsp; Service Unavailable</div>
+</div>
+
+</body></html>
